@@ -1,0 +1,18 @@
+# Recharge le texte des amendements depuis eLiasse toutes les 15 minutes, du lundi au vendredi.
+name: Rafraîchir les amendements
+on:
+  schedule: [{cron: '*/15 6-23 * * 1-5'}]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: OUT=fiches.js python code/build_fiches.py
+      - run: |
+          git config user.name "refresh-bot"; git config user.email "actions@users.noreply.github.com"
+          git add fiches.js && git commit -m "Amendements : mise à jour automatique" || echo "rien de neuf"
+          git push
