@@ -33,3 +33,5 @@
 {"t": "2026-11-30T17:21:21", "prev": "2026-11-30T17:20:49", "k": "ligne", "type": "ADT", "who": "Adt n° 5 de Mme YADAN (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3494P0D1N000005", "phase": "DA", "lib": "ÉQUITÉ EN MATIÈRE DE PENSION ALIMENTAIRE POUR LES FAMILLES MONOPARENTALES (scrutin public)", "bib": "3494"}
 {"t": "2026-11-30T17:21:22", "prev": "2026-11-30T17:20:49", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3494P0D1", "am": "AMANR5L17PO838901BTC3494P0D1N000005"}
 {"t": "2026-11-30T17:21:23", "prev": "2026-11-30T17:20:49", "k": "sort", "ex": "EXANR5L17PO838901BTC3494P0D1", "am": "AMANR5L17PO838901BTC3494P0D1N000001", "num": "1", "sort": "Rejeté"}
+{"t": "2026-11-30T17:21:38", "prev": "2026-11-30T17:21:23", "k": "etape-close", "phase": "DA", "lib": "ÉQUITÉ EN MATIÈRE DE PENSION ALIMENTAIRE POUR LES FAMILLES MONOPARENTALES (scrutin public)"}
+{"t": "2026-11-30T17:21:39", "prev": "2026-11-30T17:21:23", "k": "sort", "ex": "EXANR5L17PO838901BTC3494P0D1", "am": "AMANR5L17PO838901BTC3494P0D1N000005", "num": "5", "sort": "Adopté"}
