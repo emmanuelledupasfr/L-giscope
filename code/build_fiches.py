@@ -35,9 +35,12 @@ def clean_html(h):  # dispositif / exposé : on ne garde que des paragraphes de 
 examens = g('examens')
 target = examens
 A, R = {}, {}
+PER = {}
 for e in target:
+    mine = PER.setdefault(e['uid'], [])
     d = g('examens/%s/derouleur' % e['uid'])
     uids = [a['uid'] for p in d['places'] for a in p['amendements']]
+    mine.extend(uids)
     for u in uids:
         if u in A: continue
         try: r = g('textes/%s/examens/%s/amendements/%s/with_neighbors' % (e['texte']['uid'], e['uid'], u))
@@ -53,3 +56,20 @@ for e in target:
 out = 'window.FICHES=' + json.dumps(dict(a=A, r=R, built=time.strftime('%Y-%m-%dT%H:%M')), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';'
 open(os.environ.get('OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app', 'fiches.js'), 'w').write(out)
 print(len(A), len(R), len(out))
+
+# Un fichier par texte (chargé par l'application seulement quand on ouvre ce texte) + un index des versions
+import hashlib
+SPLIT = os.environ.get('SPLIT')
+if SPLIT:
+    os.makedirs(SPLIT, exist_ok=True)
+    built = time.strftime('%Y-%m-%dT%H:%M'); idx = {}
+    for ex, uids in PER.items():
+        a = {u: A[u] for u in uids if u in A}
+        r = {k: v for k, v in R.items() if k.startswith(ex + '|')}
+        body = json.dumps(dict(a=a, r=r), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+        fn = os.path.join(SPLIT, ex + '.json')
+        old = open(fn, encoding='utf-8').read() if os.path.exists(fn) else None
+        if old != body: open(fn, 'w', encoding='utf-8').write(body)
+        idx[ex] = {'n': len(a), 'h': hashlib.md5(body.encode()).hexdigest()[:10]}
+    json.dump({'built': built, 'ex': idx}, open(os.path.join(SPLIT, 'index.json'), 'w'), separators=(',', ':'))
+    print('split', len(idx), file=sys.stderr)

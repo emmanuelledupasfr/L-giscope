@@ -574,12 +574,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796055670"></script>
-<script src="consolide.js?v=1796055670"></script>
-<script src="fiches.js?v=1796055670"></script>
-<script src="agenda.js?v=1796055670"></script>
-<script src="feuille.js?v=1796055670"></script>
-<script src="orateurs.js?v=1796055670"></script>
+<script src="data.js?v=1796055791"></script>
+<script src="consolide.js?v=1796055791"></script>
+<script src="agenda.js?v=1796055791"></script>
+<script src="feuille.js?v=1796055791"></script>
+<script src="orateurs.js?v=1796055791"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -653,6 +652,7 @@ function fillEx(){
 }
 async function refreshDer(){
   if(!S.ex){S.flat=[];render();return;}
+  await fichesIndex(); const lf=loadFiches(S.ex); if(!FL.p['_w'+S.ex]){FL.p['_w'+S.ex]=1; await lf;} else lf.then(()=>{});
   const [der,st,p]=await Promise.all([j('examens/'+S.ex+'/derouleur'),j('examens/'+S.ex+'/statistiques').catch(()=>null),j('prochainadiscuter')]);
   S.prochains=p;
   const flat=flatten(der), key=S.ex, prev=S.prev[key]||{};
@@ -673,6 +673,14 @@ function setDetail(uid,f){
     cosRap:f.c.some(c=>raps.has(norm(c[2]))),expose:f.x||'',dispositif:f.d||'',ref:f.ref||'',div:{titre:f.t,avantApres:f.aa},
     cosList:f.c.map(c=>({l:c[1],g:(DEPI[c[0]]||{}).g})),parent:f.p};
 }
+
+// ---------- fiches d'amendements : chargées texte par texte ----------
+window.FICHES=window.FICHES||{a:{},r:{},built:''};
+const FL={idx:null,p:{}};
+async function fichesIndex(){if(FL.idx)return FL.idx;try{const r=await fetch('fiches/index.json?t='+Date.now(),{cache:'no-store'});FL.idx=r.ok?await r.json():{ex:{}};}catch(e){FL.idx={ex:{}};}
+  if(FL.idx.built)window.FICHES.built=FL.idx.built; return FL.idx;}
+function loadFiches(ex){if(!ex)return Promise.resolve();const k=ex+'|'+(((FL.idx||{}).ex||{})[ex]||{}).h; if(FL.p[k])return FL.p[k];
+  return FL.p[k]=fetch('fiches/'+ex+'.json?h='+encodeURIComponent((((FL.idx||{}).ex||{})[ex]||{}).h||'0')).then(r=>r.ok?r.json():null).then(d=>{if(d){Object.assign(FICHES.a,d.a);Object.assign(FICHES.r,d.r);}}).catch(()=>{});}
 function fiche(uid){ // synchronous: preloaded fiche or already fetched detail
   const d=S.detail[uid]; if(d&&d.dispositif!==undefined)return d;
   const FI=window.FICHES; if(FI&&FI.a[uid]){const f=Object.assign({},FI.a[uid]);f.ref=FI.r[f.r]||'';setDetail(uid,f);return S.detail[uid];}
@@ -1092,6 +1100,11 @@ function rowHtml(a,i,ctx){
     <span class="stt">${sortChip}</span>
     <span class="tm">${etaHtml(a)}</span></article>`;
 }
+function patchHTML(el,html){ // mise à jour partielle : seules les lignes qui ont changé sont remplacées (pas de rechargement de la liste)
+  if(el._h===html)return; el._h=html; const t=document.createElement('div'); t.innerHTML=html; const nw=[...t.children], old=[...el.children];
+  const key=n=>n.dataset.uid||n.tagName+'.'+(n.className||'').split(' ')[0];
+  if(nw.length!==old.length||nw.some((n,i)=>key(n)!==key(old[i]))){el.replaceChildren(...nw);return;}
+  nw.forEach((n,i)=>{if(!n.isEqualNode(old[i]))old[i].replaceWith(n);});}
 function renderList(){
   const curIdx=S.flat.findIndex(a=>a.uid===S.cur), ctx={pc:pace().v,off:dgOffsetH(),firstTodo:curIdx>=0?curIdx:S.flat.findIndex(a=>!DONE(a.sort))}, q=norm(S.q);
   const L=$('#list'); L.classList.toggle('compact',S.view==='compact');
@@ -1108,7 +1121,7 @@ function renderList(){
   const why=S.filter==='done'&&!nDone?`Aucun amendement de ce texte n'a encore été examiné${S.org===AN?' en séance':''} : ils sont tous en attente.${st?` Prochaine réunion : ${st.t.slice(0,10)===parisNow().slice(0,10)?'aujourd\'hui':new Date(st.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${st.t.slice(11,16).replace(':','h')}.`:''} Les sorts apparaîtront ici en direct.`:(S.filter==='fol'&&!S.fol.length?'Vous ne suivez encore personne : ajoutez un député ou un groupe dans « Mes suivis ».':'Aucun amendement ne correspond.');
   document.querySelectorAll('[data-f]').forEach(b=>{const n={all:S.flat.length,todo:S.flat.length-nDone,done:nDone}[b.dataset.f];b.textContent=b.textContent.replace(/ \(\d+\)$/,'')+(n!=null?` (${n})`:'');});
   const stt=L.scrollTop;
-  L.innerHTML=(S.filter==='all'&&!S.q&&S.fg===''&&!S.fa?stepsHtml():'')+(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?dgHtml():'')+(shown?html+(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?evHtml():''):`<div class="empty">${S.flat.length?why:'Pas d\'amendement publié pour ce texte.'}</div>`);
+  patchHTML(L,(S.filter==='all'&&!S.q&&S.fg===''&&!S.fa?stepsHtml():'')+(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?dgHtml():'')+(shown?html+(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?evHtml():''):`<div class="empty">${S.flat.length?why:'Pas d\'amendement publié pour ce texte.'}</div>`));
   L.scrollTop=stt;
   const tgt=S.cur||(S.flat.some(x=>DONE(x.sort))?(S.flat[ctx.firstTodo]||{}).uid:null), tk=S.ex+'|'+tgt;
   if($('#autoScroll').checked&&tgt&&tk!==S.lastCur){S.lastCur=tk;scrollToUid(tgt,!S.cur);}
