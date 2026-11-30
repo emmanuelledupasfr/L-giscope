@@ -180,6 +180,23 @@ del{background:var(--ko-soft);color:var(--ko)}
 .curam{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:start}
 .curam .big{font-family:var(--mono);font-size:1.8rem;line-height:1}
 #video a{color:var(--accent)}
+.doc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
+.doc section{padding:10px 14px;min-width:0}
+.doc section+section{border-left:1px solid var(--line);background:var(--bg)}
+@media (max-width:760px){.doc{grid-template-columns:minmax(0,1fr)}.doc section+section{border-left:0;border-top:1px solid var(--line)}}
+.dh{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+.dh span{text-transform:none;letter-spacing:0;font-weight:600;color:var(--accent);margin-left:6px}
+.dt{font-size:.88rem;line-height:1.55}
+.dt p{margin:0 0 .45em}
+.doc.clamp .dt{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.doc.clamp .dt p{display:inline}.doc.clamp .dt p+p::before{content:" ¶ ";color:var(--muted)}
+.am.open{box-shadow:inset 4px 0 0 var(--navy)}
+.am.open .doc{box-shadow:0 2px 10px rgba(15,42,92,.08)}
+.am-f button.pri{background:var(--navy);color:#fff;border-color:var(--navy)}
+.sig summary{font-weight:600;font-size:.8rem;display:flex;gap:6px;align-items:center;flex-wrap:wrap;list-style:none;cursor:pointer;color:var(--muted)}
+.sig summary::before{content:"▸";font-size:.7rem}.sig[open] summary::before{content:"▾"}
+.sig p{margin:6px 0 0}
+.consbox{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.9rem;line-height:1.55;max-height:65vh;overflow:auto;background:var(--surface)}
 footer{padding-block:20px;font-size:.78rem;color:var(--muted)}
 /* v2 : dérouleur riche */
 .ov{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:0;margin-block:16px 0;overflow:hidden}
@@ -188,9 +205,9 @@ footer{padding-block:20px;font-size:.78rem;color:var(--muted)}
 @media (max-width:980px){.ov{grid-template-columns:minmax(0,1fr)}.ov>section+section{border-left:0;border-top:1px solid var(--line)}}
 .ov h2{margin:4px 0 6px;font-size:1.15rem;line-height:1.3;font-weight:800;letter-spacing:-.01em}
 .ov .sub{font-size:.85rem;color:var(--muted)}
-.stack{display:flex;height:14px;border-radius:4px;overflow:hidden;background:var(--sunk);margin:8px 0 6px}
-.stack i{display:block;height:100%}
-.stack i+i{box-shadow:inset 1px 0 0 var(--surface)}
+.gstack{display:flex;height:14px;border-radius:4px;overflow:hidden;background:var(--sunk);margin:8px 0 6px}
+.gstack i{display:block;height:100%}
+.gstack i+i{box-shadow:inset 1px 0 0 var(--surface)}
 .gl{display:flex;flex-wrap:wrap;gap:3px 10px;font-size:.78rem}
 .gl span{display:inline-flex;gap:4px;align-items:center;white-space:nowrap}
 .gl .sw{width:8px;height:8px;border-radius:2px;display:inline-block}
@@ -269,11 +286,9 @@ footer{padding-block:20px;font-size:.78rem;color:var(--muted)}
     </div>
     <aside class="side">
       <div class="card follow" id="video">
-        <div style="display:flex;justify-content:space-between;align-items:center"><div class="lbl">Séance en vidéo</div><span class="small muted" id="vidState"></span></div>
-        <div class="btns" style="margin-top:0"><button data-vid="video">Lecteur intégré</button><button data-vid="audio">Écoute seule</button><button data-vid="off" hidden>Arrêter</button></div>
-        <div id="vidBox" hidden><iframe id="vidFrame" title="Assemblée nationale, direct vidéo" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#000"></iframe>
-          <div class="small muted" id="vidNote" style="margin-top:6px"></div></div>
-        <div class="small">Ouvrir dans un onglet : <a href="https://videos.assemblee-nationale.fr/direct.php" target="_blank" rel="noopener">portail vidéo de l'Assemblée</a> (hémicycle et commissions) · <a href="https://lcp.fr/la-chaine/regarder-lcp-assemblee-nationale-174335" target="_blank" rel="noopener">LCP en direct</a></div>
+        <div class="lbl">Séance en vidéo</div>
+        <div class="btns" style="margin-top:0"><button class="pri" data-vid="an">▶ Direct de l'Assemblée</button><button data-vid="lcp">▶ LCP en direct</button></div>
+        <div class="small muted">Le direct s'ouvre dans une petite fenêtre que vous pouvez placer à côté du dérouleur ; réduisez-la pour n'écouter que le son. Le site de l'Assemblée n'autorise pas l'affichage de sa vidéo à l'intérieur d'une autre page.</div>
       </div>
       <div class="card now" id="now"><div class="lbl">En discussion</div><div class="empty">Aucun amendement en discussion pour l'instant.</div></div>
       <div class="card force" id="force"></div>
@@ -518,16 +533,16 @@ function rowHtml(a,i,ctx){
   if(!det){h+=`<div class="nofiche">Texte pas encore repris dans le dérouleur préchargé. <a href="https://www.assemblee-nationale.fr/dyn/17/amendements/${esc(a.uid)}" target="_blank" rel="noopener">Lire l'amendement sur le site de l'Assemblée</a></div></div></article>`;return h;}
   const op=det._op!==undefined?det._op:(det._op=det.dispositif?opSummary(det.dispositif):''), ob=objetOf(det);
   h+=`<div class="obj">${op?`<span class="op">${esc(op)}</span>`:''}${esc(ob||'Exposé sommaire non renseigné.')}</div>`;
-  if(!open){h+=`<div class="disp clamp">${dispHtml(det)}</div>`;
-    h+=`<div class="am-f">${cosChips(det)}<button class="lnk" data-open>Lire l'amendement complet</button></div></div></article>`;return h;}
-  const tab=S.tab[a.uid]||'disp', tabs=[['disp','Texte déposé'],['exp','Exposé sommaire'],['cons',a.sort==='Adopté'?'Texte consolidé':'Amendement consolidé'],['cos',`Signataires (${1+(det.cosList||[]).length})`]];
-  let pb='';
-  if(tab==='disp')pb=`<p class="lbl">${esc(divLabel(det,a))}</p>`+dispHtml(det);
-  else if(tab==='exp')pb=paraHtml(det.expose);
-  else if(tab==='cons')pb=consHtml(a.uid,S.cv[a.uid]||'diff',a);
-  else pb=`<p><b>${esc((a.auteur||{}).libelle)}</b> ${gChip(g)} <span class="muted small">auteur</span></p>`+((det.cosList||[]).length?`<div class="cosg" style="margin:6px 0">${cosChips(det)}</div><p class="small">${esc(det.cosList.map(c=>c.l).join(', '))}</p>`:'<p class="muted">Aucun cosignataire.</p>');
-  h+=`<div class="pane"><div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${esc(l)}</button>`).join('')}</div><div class="pb">${pb}</div></div>
-    <div class="am-f">${cosChips(det)}<button class="lnk" data-close>Replier</button><a class="lnk" href="https://www.assemblee-nationale.fr/dyn/17/amendements/${esc(a.uid)}" target="_blank" rel="noopener">Fiche officielle</a></div></div></article>`;
+  const nCos=(det.cosList||[]).length, art=divLabel(det,a);
+  const doc=(cl)=>`<div class="doc${cl?' clamp':''}"><section><div class="dh">Dispositif <span>${esc(art)}</span></div><div class="dt">${dispHtml(det)}</div></section>
+    <section><div class="dh">Exposé sommaire</div><div class="dt">${det.expose?paraHtml(det.expose):'<p class="muted">Non renseigné.</p>'}</div></section></div>`;
+  if(!open){h+=doc(true)+`<div class="am-f">${cosChips(det)}<button class="lnk" data-open>Lire en entier ▾</button></div></div></article>`;return h;}
+  const showCons=S.tab[a.uid]==='cons';
+  h+=doc(false);
+  h+=`<div class="am-f"><button class="${showCons?'pri':''}" data-cons>${showCons?'Masquer':'Voir'} ${a.sort==='Adopté'?'le texte consolidé':'l\'article tel que modifié'}</button>
+    ${nCos?`<details class="sig"><summary>${nCos} cosignataire${nCos>1?'s':''} ${cosChips(det)}</summary><p class="small">${esc(det.cosList.map(c=>c.l).join(', '))}</p></details>`:'<span class="small muted">Sans cosignataire</span>'}</div>`;
+  if(showCons)h+=`<div class="consbox"><div class="dh">${a.sort==='Adopté'?'Texte consolidé':'Si l\'amendement est adopté'}</div>${consHtml(a.uid,S.cv[a.uid]||'diff',a)}</div>`;
+  h+=`<div class="am-f"><button class="lnk" data-close>Replier ▴</button><a class="lnk" href="https://www.assemblee-nationale.fr/dyn/17/amendements/${esc(a.uid)}" target="_blank" rel="noopener">Fiche officielle ↗</a></div></div></article>`;
   return h;
 }
 function renderList(){
@@ -542,9 +557,12 @@ function renderList(){
     if(q&&!(norm(a.numero).includes(q)||norm((a.auteur||{}).libelle).includes(q)||norm(a.place).includes(q)||(q.length>=4&&fiche(a.uid)&&searchTxt(fiche(a.uid)).includes(q))))return;
     if(a.place!==lastPlace){const n=pc[a.place];html+=`<div class="place"><span>${esc(a.place)}</span><span class="muted" style="font-weight:600">${n} amendement${n>1?'s':''}</span></div>`;lastPlace=a.place;}
     html+=rowHtml(a,i,ctx);shown++;});
-  const st=L.scrollTop;
-  L.innerHTML=shown?html:`<div class="empty">${S.flat.length?'Aucun amendement ne correspond.':'Pas d\'amendement publié pour ce texte.'}</div>`;
-  L.scrollTop=st;
+  const nDone=S.flat.filter(a=>DONE(a.sort)).length, st=sitting(S.org).next;
+  const why=S.filter==='done'&&!nDone?`Aucun amendement de ce texte n'a encore été examiné${S.org===AN?' en séance':''} : ils sont tous en attente.${st?` Prochaine réunion : ${st.t.slice(0,10)===parisNow().slice(0,10)?'aujourd\'hui':new Date(st.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${st.t.slice(11,16).replace(':','h')}.`:''} Les sorts apparaîtront ici en direct.`:(S.filter==='fol'&&!S.fol.length?'Vous ne suivez encore personne : ajoutez un député ou un groupe dans « Mes suivis ».':'Aucun amendement ne correspond.');
+  document.querySelectorAll('[data-f]').forEach(b=>{const n={all:S.flat.length,todo:S.flat.length-nDone,done:nDone}[b.dataset.f];b.textContent=b.textContent.replace(/ \(\d+\)$/,'')+(n!=null?` (${n})`:'');});
+  const stt=L.scrollTop;
+  L.innerHTML=shown?html:`<div class="empty">${S.flat.length?why:'Pas d\'amendement publié pour ce texte.'}</div>`;
+  L.scrollTop=stt;
   const tgt=S.cur||(S.flat[ctx.firstTodo]||{}).uid, tk=S.ex+'|'+tgt;
   if($('#autoScroll').checked&&tgt&&tk!==S.lastCur){S.lastCur=tk;scrollToUid(tgt,!S.cur);}
 }
@@ -565,10 +583,10 @@ function renderOverview(){
       <div class="sub">${m.raps&&m.raps.length?`Rapporteur${m.raps.length>1?'s':''} : <b style="color:var(--fg)">${esc(m.raps.join(', '))}</b>`:'Rapporteur non identifié dans les données ouvertes'}</div>
       <div class="sub" style="margin-top:4px">${n} amendement${n>1?'s':''} au dérouleur · ${doneT} examiné${doneT>1?'s':''} · <b style="color:var(--ok)">${adT} adopté${adT>1?'s':''}</b></div></section>
     <section><div class="lbl">Qui dépose ?</div>
-      <div class="stack" role="img" aria-label="Répartition des amendements par groupe">${ent.map(([k,v])=>`<i style="width:${v/n*100}%;background:${gl(k)[1]}" title="${esc(gl(k)[0])} : ${v}"></i>`).join('')}</div>
+      <div class="gstack" role="img" aria-label="Répartition des amendements par groupe">${ent.map(([k,v])=>`<i style="width:${v/n*100}%;background:${gl(k)[1]}" title="${esc(gl(k)[0])} : ${v}"></i>`).join('')}</div>
       <div class="gl">${ent.slice(0,9).map(([k,v])=>`<span><i class="sw" style="background:${gl(k)[1]}"></i><b>${esc(gl(k)[0])}</b> <span class="num">${v}</span>${adp[k]?` <span style="color:var(--ok)" class="num">(${adp[k]} adopté${adp[k]>1?'s':''})</span>`:''}</span>`).join('')}</div>
       ${S.org===AN&&todo?`<div class="lbl" style="margin-top:12px">Avis probable de la commission, ${todo} restant${todo>1?'s':''}</div>
-      <div class="stack"><i style="width:${av.F/todo*100}%;background:var(--ok)"></i><i style="width:${av['?']/todo*100}%;background:var(--warn)"></i><i style="width:${av.d/todo*100}%;background:var(--ko);opacity:.55"></i><i style="width:${av.D/todo*100}%;background:var(--ko)"></i></div>
+      <div class="gstack"><i style="width:${av.F/todo*100}%;background:var(--ok)"></i><i style="width:${av['?']/todo*100}%;background:var(--warn)"></i><i style="width:${av.d/todo*100}%;background:var(--ko);opacity:.55"></i><i style="width:${av.D/todo*100}%;background:var(--ko)"></i></div>
       <div class="gl"><span><i class="sw" style="background:var(--ok)"></i>Favorable <span class="num">${av.F}</span></span><span><i class="sw" style="background:var(--warn)"></i>Incertain <span class="num">${av['?']}</span></span><span><i class="sw" style="background:var(--ko);opacity:.55"></i>Défavorable probable <span class="num">${av.d}</span></span><span><i class="sw" style="background:var(--ko)"></i>Défavorable très probable <span class="num">${av.D}</span></span></div>`:''}</section>
     <section><div class="lbl">Articles les plus amendés</div><div class="bars">${top.map(([p,v])=>`<div><span class="t" style="--w:${v/mx*100}%">${esc(p)}</span><span class="c">${v}</span></div>`).join('')}</div></section>`;
 }
@@ -791,14 +809,16 @@ $('#q').oninput=e=>{S.q=e.target.value;renderList();};
 $('#list').onclick=e=>{const r=e.target.closest('.am');if(!r)return;const uid=r.dataset.uid, isCur=uid===S.cur;
   const isOpen=r.classList.contains('open');
   const setOpen=v=>{if(isCur){v?S.open.delete('-'+uid):S.open.add('-'+uid);} v?S.open.add(uid):S.open.delete(uid);};
-  const t=e.target.closest('[data-tab],[data-cv],[data-open],[data-close],a');
+  const t=e.target.closest('[data-tab],[data-cv],[data-cons],[data-open],[data-close],a,summary');
+  if(t&&t.tagName==='SUMMARY')return;
   if(t&&t.tagName==='A')return;
   if(t&&t.dataset.tab){S.tab[uid]=t.dataset.tab;}
   else if(t&&t.dataset.cv){S.cv[uid]=t.dataset.cv;}
+  else if(t&&t.hasAttribute('data-cons')){S.tab[uid]=S.tab[uid]==='cons'?'':'cons';}
   else if(t&&t.hasAttribute('data-open'))setOpen(true);
   else if(t&&t.hasAttribute('data-close'))setOpen(false);
   else if(e.target.closest('.am-h'))setOpen(!isOpen);
-  else if(e.target.closest('.pane'))return;
+  else if(e.target.closest('.doc,.consbox,.sig'))return;
   S.sel=uid;renderList();renderSide();};
 $('#list').onkeydown=e=>{if(e.key==='Enter'&&e.target.classList.contains('am-h'))e.target.click();};
 $('#fG').innerHTML='<option value="">Tous les groupes</option>'+G.map((g,k)=>`<option value="${k}">${esc(g.abbr)} · ${esc(g.name)}</option>`).join('')+'<option value="gov">Gouvernement</option><option value="rap">Commission / rapporteur</option>';
@@ -823,14 +843,10 @@ window.addEventListener('hashchange',()=>{route();if(location.hash==='#forces')r
 function fail(e){S.err=e;renderLive();}
 
 // ---------- vidéo ----------
-const VID='https://videos.assemblee-nationale.fr/direct.php';
-$('#video').onclick=e=>{const b=e.target.closest('button[data-vid]');if(!b)return;const m=b.dataset.vid,f=$('#vidFrame'),box=$('#vidBox');
-  document.querySelector('[data-vid="off"]').hidden=m==='off';
-  if(m==='off'){f.src='about:blank';box.hidden=true;$('#vidState').textContent='';return;}
-  if(f.getAttribute('src')!==VID)f.src=VID; box.hidden=false;
-  f.style.height=m==='audio'?'2px':'';f.style.aspectRatio=m==='audio'?'auto':'16/9';
-  $('#vidState').textContent=m==='audio'?'● écoute en cours':'● direct';
-  $('#vidNote').textContent=m==='audio'?"Le son continue pendant que vous lisez le dérouleur. Si rien ne se lance, utilisez le lien « portail vidéo » ci-dessous.":"Si le lecteur reste vide, le site de l'Assemblée refuse l'intégration : utilisez le lien « portail vidéo » ci-dessous.";};
+const VIDS={an:'https://videos.assemblee-nationale.fr/direct.php',lcp:'https://lcp.fr/la-chaine/regarder-lcp-assemblee-nationale-174335'};
+$('#video').onclick=e=>{const b=e.target.closest('button[data-vid]');if(!b)return;
+  const w=window.open(VIDS[b.dataset.vid],'an_direct_'+b.dataset.vid,'popup=yes,width=720,height=460,left='+(screen.availWidth-740)+',top=60');
+  if(!w)window.open(VIDS[b.dataset.vid],'_blank','noopener');};
 
 // ---------- boot ----------
 $('#dataAsOf').textContent=`Données ouvertes : scrutins jusqu'au ${D.asof.split('-').reverse().join('/')}, données préparées le ${D.built.split('-').reverse().join('/')}.`;
