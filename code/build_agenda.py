@@ -14,7 +14,7 @@ def Z(path, local):
     return zipfile.ZipFile(os.path.join(LOC, local)) if LOC else get(path)
 ag = Z('vp/reunions/Agenda.json.zip', 'Agenda.zip')
 dos = Z('loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip', 'Dossiers.zip')
-org = Z('amo/tous_acteurs_tous_mandats_tous_organes_historique/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip', 'AMO30.zip')
+org = Z('amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip', 'AMO30.zip')
 O = {}
 for n in org.namelist():
     if '/organe/' in n:
