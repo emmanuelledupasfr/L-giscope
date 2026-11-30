@@ -482,6 +482,17 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 .h-list li>span:nth-child(2){display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .h-list .chip{margin-left:6px}
 .h-card p.warn{color:var(--warn);font-weight:600}
+
+#toasts{position:fixed;left:16px;bottom:16px;z-index:80;display:flex;flex-direction:column;gap:8px;max-width:min(380px,calc(100vw - 32px))}
+.toast{background:#0f2a5c;color:#fff;border-radius:12px;padding:10px 14px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:2px;cursor:pointer;animation:tin .25s ease-out}
+.toast span{font-size:.85rem;color:#c9d3ea}
+@keyframes tin{from{transform:translateY(12px);opacity:0}}
+.al-g{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.85rem}
+.st-g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.st-g>div{display:flex;flex-direction:column;background:var(--sunk);border-radius:10px;padding:8px 10px}
+.st-g span{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+.st-g b{font-size:1.15rem}.st-g small{font-size:.74rem;color:var(--muted)}
+.st-ad{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.86rem;margin-top:4px}
 </style>
 </head>
 <body>
@@ -525,6 +536,8 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
         <div class="small muted">Lecture du flux de l'hémicycle dans la page. Si le flux ne répond pas (hors séance, ou blocage du site de l'Assemblée) : <a href="https://videos.assemblee-nationale.fr/direct.php" target="_blank" rel="noopener" data-pop="an">portail vidéo</a> · <a href="https://lcp.fr/la-chaine/regarder-lcp-assemblee-nationale-174335" target="_blank" rel="noopener" data-pop="lcp">LCP</a></div>
       </div>
       <div class="card fil" id="fil" hidden></div>
+      <div class="card" id="stCard"></div>
+      <div class="card al" id="alCard"></div>
       <div class="card now" id="now"><div class="lbl">En discussion</div><div class="empty">Aucun amendement en discussion pour l'instant.</div></div>
       <div class="card force" id="force"></div>
       <div class="card follow press" id="pressSide"><div class="lbl">Dans la presse</div><div class="small muted">Chargement…</div></div>
@@ -602,11 +615,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796055926"></script>
-<script src="consolide.js?v=1796055926"></script>
-<script src="agenda.js?v=1796055926"></script>
-<script src="feuille.js?v=1796055926"></script>
-<script src="orateurs.js?v=1796055926"></script>
+<script src="data.js?v=1796056067"></script>
+<script src="consolide.js?v=1796056067"></script>
+<script src="agenda.js?v=1796056067"></script>
+<script src="feuille.js?v=1796056067"></script>
+<script src="orateurs.js?v=1796056067"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -1229,7 +1242,7 @@ function renderLive(){
   let nx='';if(!live){const st=sitting(S.org);if(st.next){const d=st.next.t.slice(0,10),today=parisNow().slice(0,10);nx=` · prochaine réunion ${d===today?'aujourd\'hui':new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'})} à ${st.next.t.slice(11,16).replace(':','h')}`;}}
   $('#liveTxt').textContent=S.err?'Connexion à eLiasse impossible, nouvel essai…':(S.lastOk?`${live?'En direct':(S.org===AN?'Pas de séance en cours':'Pas de réunion en cours')+nx} · actualisé à ${S.lastOk.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}`:'Connexion…');
 }
-function render(){computeEta();if(!$('#v-direct').hidden)renderHome();if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
+function render(){computeEta();if(!$('#v-direct').hidden)renderHome();if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();renderStats();recordPreds();checkAlerts();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
 
 const AF={f:'all',q:''};
 function kcls(e){if(e.s)return 'seance';if(/^Commission (permanente|spéciale|mixte)|^Commission$/.test(e.k))return 'com';if(/enquête|information|temporaire/i.test(e.k))return 'tmp';return 'oth';}
@@ -1476,6 +1489,63 @@ function renderHome(){
 $('#homeBody').onclick=e=>{const g=e.target.closest('[data-goex]'); if(g){goEx(g.dataset.org,g.dataset.goex);return;}
   const a=e.target.closest('[data-goam]'); if(a){location.hash='#derouleur';setTimeout(()=>{openDrawer(a.dataset.goam);scrollToUid(a.dataset.goam);},80);}};
 
+
+// ---------- assistant : alertes (onglet ouvert) ----------
+const AL={cfg:Object.assign({on:false,m60:true,m30:true,soon:true,call:true,sort:true,shift:true,ev:true,susp:true},ls.get('alcfg',{})),sent:new Set(ls.get('alsent',[])),last:{}};
+function alSave(){ls.set('alcfg',AL.cfg);ls.set('alsent',[...AL.sent].slice(-400));}
+function toast(title,body,uid){const t=document.createElement('div');t.className='toast';t.innerHTML=`<b>${esc(title)}</b><span>${esc(body)}</span>`;if(uid)t.onclick=()=>{location.hash='#derouleur';openDrawer(uid);t.remove();};
+  $('#toasts').appendChild(t);setTimeout(()=>t.remove(),12000);
+  if(AL.cfg.on&&'Notification'in window&&Notification.permission==='granted'){try{const n=new Notification(title,{body,tag:uid||title,icon:document.querySelector('link[rel=icon]')?.href});n.onclick=()=>{window.focus();if(uid){location.hash='#derouleur';openDrawer(uid);}};}catch(e){}}}
+function alert1(key,title,body,uid){if(AL.sent.has(key))return;AL.sent.add(key);alSave();toast(title,body,uid);}
+function watched(a){return S.stars.has(a.uid)||isFol(a,groupOf(a));}
+function checkAlerts(){
+  if(!S.flat.length)return; const c=AL.cfg, day=parisNow().slice(0,10), now=Date.now();
+  S.flat.forEach(a=>{if(!watched(a))return; const k=day+'|'+a.uid, lab=`N° ${a.numero} (${((a.auteur||{}).libelle||'')})`;
+    if(DONE(a.sort)){if(c.sort&&AL.last[a.uid]&&!DONE(AL.last[a.uid]))alert1(k+'|sort',`${lab} : ${a.sort.toLowerCase()}`,a.place,a.uid);}
+    else if(a.uid===S.cur&&inDebate()&&T.live){if(c.call)alert1(k+'|call',`${lab} est appelé`,a.place,a.uid);}
+    else if(S.stars.has(a.uid)){const e=T.eta[a.uid]; if(e&&T.live&&e.loMs){const m=(e.loMs-now)/6e4, rng=`${hmS(e.loMs)}–${hmS(e.hiMs)}`;
+      if(c.soon&&m<=5)alert1(k+'|soon',`${lab} : passage imminent`,`prévu ${rng}`,a.uid);
+      else if(c.m30&&m<=30)alert1(k+'|30',`${lab} : passage dans 30 min environ`,`prévu ${rng}`,a.uid);
+      else if(c.m60&&m<=60)alert1(k+'|60',`${lab} : passage dans l'heure`,`prévu ${rng}`,a.uid);
+      const pm=AL.last['eta'+a.uid]; if(c.shift&&pm&&Math.abs(e.midMs-pm)>20*6e4&&m<180){AL.last['eta'+a.uid]=e.midMs;toast(`${lab} : horaire décalé`,`désormais prévu ${rng} (${e.midMs>pm?'plus tard':'plus tôt'})`,a.uid);} else if(!pm)AL.last['eta'+a.uid]=e.midMs;}}
+    AL.last[a.uid]=a.sort;});
+  const n=S.flat.length, nd=S.flat.filter(a=>DONE(a.sort)).length, ex=S.examens.find(x=>x.uid===S.ex);
+  if(c.ev&&T.live&&n&&nd===n&&ex)alert1(day+'|ev|'+S.ex,'Explications de vote et vote sur l\'ensemble',`Tous les amendements de « ${ex.texte.libelle.slice(0,80)} » ont été examinés`);
+  const w=document.querySelector('.susp'); if(c.susp&&w)alert1(day+'|susp|'+Math.floor(now/36e5),'Suspension possible',w.textContent.replace('⚠ ',''));}
+function alertsPanel(){const c=AL.cfg, perm='Notification'in window?Notification.permission:'unsupported';
+  const opt=(k,l)=>`<label><input type="checkbox" data-al="${k}"${c[k]?' checked':''}> ${l}</label>`;
+  return `<div class="lbl">Mes alertes</div><p class="small muted" style="margin:4px 0 8px">Pour les amendements étoilés ☆ et les députés ou groupes suivis.</p>
+   <div class="al-g">${opt('m60','Passage dans l\'heure')}${opt('m30','Passage dans 30 min')}${opt('soon','Passage imminent')}${opt('call','Amendement appelé')}${opt('sort','Adopté ou rejeté')}${opt('shift','Horaire décalé de plus de 20 min')}${opt('ev','Explications de vote')}${opt('susp','Suspension probable')}</div>
+   <div style="margin-top:8px">${perm==='granted'?`<label><input type="checkbox" data-al="on"${c.on?' checked':''}> Notifications du navigateur</label>`:(perm==='unsupported'?'<span class="small muted">Ce navigateur ne gère pas les notifications.</span>':'<button id="alPerm">Activer les notifications du navigateur</button>')}</div>
+   <p class="small muted" style="margin-top:8px">Les alertes fonctionnent tant que Légiscope est ouvert (même en arrière-plan). Application fermée, il faut un service d'envoi côté serveur : prévu avec le backend.</p>`;}
+function renderAlertsCard(){const b=$('#alCard');if(b)b.innerHTML=alertsPanel();}
+document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.al;if(!k)return;AL.cfg[k]=e.target.checked;alSave();});
+document.addEventListener('click',e=>{if(e.target.id==='alPerm'&&'Notification'in window)Notification.requestPermission().then(p=>{if(p==='granted'){AL.cfg.on=true;alSave();}renderAlertsCard();});});
+
+// ---------- statistiques de séance ----------
+// Les heures prévues sont mémorisées au premier affichage, puis comparées à l'heure mesurée du sort : écart réel de la prévision.
+const PR=ls.get('preds',{});
+function recordPreds(){if(!T.live)return;const day=parisNow().slice(0,10);let ch=false;
+  Object.entries(T.eta).forEach(([u,e])=>{const k=day+'|'+u;if(!PR[k]&&e.midMs&&e.midMs-Date.now()>10*6e4){PR[k]={m:e.midMs,lo:e.loMs,hi:e.hiMs,at:Date.now()};ch=true;}});
+  if(ch){const ks=Object.keys(PR);if(ks.length>3000)ks.slice(0,ks.length-3000).forEach(k=>delete PR[k]);ls.set('preds',PR);}}
+function statsHtml(){
+  const flat=S.flat, done=flat.filter(a=>DONE(a.sort)), M=T.meas, day=parisNow().slice(0,10);
+  const times=done.map(a=>M[a.uid]).filter(m=>m&&m.exact).map(m=>m.t).sort((a,b)=>a-b);
+  let eff=0,susp=0; for(let i=1;i<times.length;i++){const d=(times[i]-times[i-1])/6e4; if(d<25)eff+=d; else susp+=d;}
+  const per=times.length>1?eff/(times.length-1):null;
+  const byG={}; done.forEach(a=>{const g=groupOf(a);const k=typeof g==='number'&&G[g]?G[g].abbr:(g==='gov'?'Gouv.':(g==='rap'?'Rapp.':'?'));const o=byG[k]=byG[k]||{n:0,a:0};o.n++;if(a.sort==='Adopté')o.a++;});
+  const errs=done.map(a=>{const p=PR[day+'|'+a.uid],m=M[a.uid];return p&&m&&m.exact?{d:(m.t-p.m)/6e4,in:m.t>=p.lo&&m.t<=p.hi}:null;}).filter(Boolean);
+  const mae=errs.length?errs.reduce((s,x)=>s+Math.abs(x.d),0)/errs.length:null, hit=errs.length?errs.filter(x=>x.in).length/errs.length:null;
+  const f=m=>m<60?`${Math.round(m)} min`:`${Math.floor(m/60)} h ${String(Math.round(m%60)).padStart(2,'0')}`;
+  return `<div class="lbl">Statistiques du texte aujourd'hui</div>
+   <div class="st-g"><div><span>Discussion effective</span><b>${times.length>1?f(eff):'—'}</b><small>${times.length>1?`entre ${hmS(times[0])} et ${hmS(times[times.length-1])}, mesurée`:'pas encore assez de sorts mesurés'}</small></div>
+   <div><span>Interruptions</span><b>${susp?f(susp):'0'}</b><small>écarts de plus de 25 min, déduits</small></div>
+   <div><span>Durée par amendement</span><b>${per!=null?per.toFixed(1).replace('.',',')+' min':'—'}</b><small>mesurée, discussions communes comprises</small></div>
+   <div><span>Restants</span><b>${flat.length-done.length}</b><small>${T.endMin!=null&&flat.length>done.length?'≈ '+f(T.endMin)+' de débat (prévision)':''}</small></div>
+   <div><span>Précision des prévisions</span><b>${mae!=null?'± '+f(mae):'—'}</b><small>${mae!=null?`${errs.length} passage${errs.length>1?'s':''} comparé${errs.length>1?'s':''} · ${Math.round(hit*100)} % dans la fourchette`:'se remplit au fil de la séance'}</small></div></div>
+   ${Object.keys(byG).length?`<div class="lbl" style="margin-top:12px">Taux d'adoption par auteur</div><div class="st-ad">${Object.entries(byG).sort((x,y)=>y[1].n-x[1].n).map(([k,o])=>`<span><b>${esc(k)}</b> ${o.a}/${o.n}</span>`).join('')}</div>`:''}`;}
+function renderStats(){const b=$('#stCard');if(b&&S.flat.length)b.innerHTML=statsHtml();}
+
 // ---------- bandeau, outils ----------
 function renderBanner(){
   const b=$('#banner'), live=isLive(), a=S.flat.find(x=>x.uid===S.cur), st=sitting(S.org), ex=S.examens.find(x=>x.uid===S.ex);
@@ -1531,11 +1601,12 @@ $('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=nul
 $('#dataAsOf').textContent=`Données ouvertes : scrutins jusqu'au ${D.asof.split('-').reverse().join('/')}, données préparées le ${D.built.split('-').reverse().join('/')}.`;
 {const fb=(window.FICHES||{}).built||'';const t=fb?`${fb.slice(8,10)}/${fb.slice(5,7)} à ${fb.slice(11,16).replace(':','h')}`:'';$('#dataAsOf').textContent+=t?` Texte des amendements préchargé le ${t} (UTC).`:'';
  document.querySelector('footer .inner').insertAdjacentHTML('beforeend',`<br>En direct toutes les 30 s : ordre d'appel, amendement en cours, sorts. Texte des amendements rechargé toutes les 15 min en semaine ; figés : avis probables et modèle de présence (${D.built.split('-').reverse().join('/')}).`);}
-route();renderAgenda();
+route();renderAgenda();renderAlertsCard();
 (async()=>{try{await Promise.all([loadJaune(),loadLive()]);await refreshMeta();await refreshDer();}catch(e){fail(e);$('#list').innerHTML='<div class="empty">eLiasse ne répond pas. La page réessaie toutes les 30 secondes.</div>';}})();
 let tick=0;setInterval(async()=>{if(document.hidden)return;tick++;try{await Promise.all([loadJaune(),loadLive()]);if(tick%10===0)await refreshMeta();await refreshDer();}catch(e){fail(e);}},30000);
 setInterval(()=>{renderLive();renderFil();},15000);
 $('#fil').onclick=e=>{const b=e.target.closest('[data-goam]');if(!b)return;const a=S.flat.find(x=>x.uid===b.dataset.goam);if(!a)return;S.sel=a.uid;S.open.add(a.uid);renderList();renderSide();scrollToUid(a.uid);};
 </script>
+<div id="toasts" aria-live="polite"></div>
 </body>
 </html>
