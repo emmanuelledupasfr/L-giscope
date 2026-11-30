@@ -455,16 +455,44 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 .stp.st-pause .si{background:var(--warn);border-color:var(--warn)}.stp.st-unk .si{color:var(--muted)}
 @keyframes pulse{50%{box-shadow:0 0 0 5px rgba(200,16,46,.15)}}
 .susp{background:var(--warn-soft);color:var(--warn);font-size:.82rem;font-weight:600;padding:6px 12px;border-bottom:1px solid var(--line)}
+
+#v-direct .inner{padding-top:18px;padding-bottom:40px}
+.h-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:1100px){.h-grid{grid-template-columns:1fr 1fr}.h-seance{grid-column:1/-1}}
+@media (max-width:700px){.h-grid{grid-template-columns:1fr}}
+.h-col{display:flex;flex-direction:column;gap:16px}
+.h-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r,14px);box-shadow:var(--shadow);padding:16px 18px}
+.h-card .lbl{margin-bottom:8px}
+.h-seance{background:linear-gradient(160deg,#0f2a5c,#173b7a);color:#fff;border:0}
+.h-seance .lbl,.h-seance .muted{color:#c9d3ea}
+.h-seance h2{font-size:1.35rem;line-height:1.25;margin:8px 0 12px;color:#fff}
+.h-state{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.05rem}
+.h-now{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;background:rgba(255,255,255,.1);border-radius:10px;padding:10px 12px;font-size:1.05rem}
+.h-now .tribune{color:#ffb3bd}
+.h-prog{display:flex;flex-direction:column;gap:6px;margin:14px 0;font-size:.9rem}
+.h-prog .progress{background:rgba(255,255,255,.2)}
+.h-seance button.pri{background:#fff;color:#0f2a5c;border:0;font-weight:800;padding:10px 16px;border-radius:10px;cursor:pointer}
+.h-odj{margin:8px 0 0;padding-left:18px;color:#e6ebf5;font-size:.92rem}
+.h-list{list-style:none;margin:0;padding:0}
+.h-list li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:.9rem;align-items:baseline}
+.h-list li:last-child{border-bottom:0}
+.h-list li.go{cursor:pointer}.h-list li.go:hover{background:var(--sunk)}
+.h-list li.past{opacity:.55}
+.h-list .h-t{font-family:var(--mono);font-weight:700;font-size:.82rem}
+.h-list li>span:nth-child(2){display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.h-list .chip{margin-left:6px}
+.h-card p.warn{color:var(--warn);font-weight:600}
 </style>
 </head>
 <body>
 <header class="band gut"><div class="inner">
   <a class="brand" href="#derouleur" aria-label="Légiscope, accueil"><span class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b5fd9"/><stop offset="1" stop-color="#0f2a5c"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#lgbg)"/><circle cx="21.5" cy="21.5" r="13.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M31.5 31.5 39.5 39.5" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="12.05" cy="24.83" r="1.35" fill="#8fb3ff"/><circle cx="13.19" cy="21.70" r="1.35" fill="#8fb3ff"/><circle cx="15.33" cy="19.15" r="1.35" fill="#8fb3ff"/><circle cx="18.22" cy="17.48" r="1.35" fill="#ffffff"/><circle cx="21.50" cy="16.90" r="1.35" fill="#ffffff"/><circle cx="24.78" cy="17.48" r="1.35" fill="#ffffff"/><circle cx="27.67" cy="19.15" r="1.35" fill="#ff4d5e"/><circle cx="29.81" cy="21.70" r="1.35" fill="#ff4d5e"/><circle cx="30.95" cy="24.83" r="1.35" fill="#ff4d5e"/><circle cx="15.32" cy="24.84" r="1.25" fill="#8fb3ff"/><circle cx="16.97" cy="21.97" r="1.25" fill="#8fb3ff"/><circle cx="19.84" cy="20.32" r="1.25" fill="#ffffff"/><circle cx="23.16" cy="20.32" r="1.25" fill="#ffffff"/><circle cx="26.03" cy="21.97" r="1.25" fill="#ff4d5e"/><circle cx="27.68" cy="24.84" r="1.25" fill="#ff4d5e"/><rect x="19.3" y="25.3" width="4.4" height="2.4" rx="1.2" fill="#fff"/></svg></span>
     <span><span class="wm">Légiscope</span><small>Assemblée nationale · séance et commissions en direct</small></span></a>
-  <nav aria-label="Vues"><a href="#derouleur" data-v="derouleur">Dérouleur</a><a href="#texte" data-v="texte">Texte consolidé</a><a href="#forces" data-v="forces">Rapports de force</a><a href="#agenda" data-v="agenda">Agenda</a><a href="#methode" data-v="methode">Méthode</a></nav>
+  <nav aria-label="Vues"><a href="#direct" data-v="direct">Maintenant</a><a href="#derouleur" data-v="derouleur">Dérouleur</a><a href="#texte" data-v="texte">Texte consolidé</a><a href="#forces" data-v="forces">Rapports de force</a><a href="#agenda" data-v="agenda">Agenda</a><a href="#methode" data-v="methode">Méthode</a></nav>
   <div class="hdr-r"><div class="live" title=""><span class="dot" id="dot"></span><span id="liveTxt">Connexion…</span></div><span class="hdr-av"><button data-play="audio" aria-label="Écouter la séance en direct">🔊 Écouter</button><button data-play="video" aria-label="Regarder la séance en direct">▶ Regarder</button></span></div>
 </div></header>
 
+<section id="v-direct" hidden><div class="gut"><div class="inner"><div id="homeBody"><div class="empty">Chargement…</div></div></div></div></section>
 <section id="v-derouleur">
 <aside id="drawer" hidden aria-label="Fiche de l'amendement"></aside>
 <div class="picker gut"><div class="inner">
@@ -574,11 +602,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796055791"></script>
-<script src="consolide.js?v=1796055791"></script>
-<script src="agenda.js?v=1796055791"></script>
-<script src="feuille.js?v=1796055791"></script>
-<script src="orateurs.js?v=1796055791"></script>
+<script src="data.js?v=1796055926"></script>
+<script src="consolide.js?v=1796055926"></script>
+<script src="agenda.js?v=1796055926"></script>
+<script src="feuille.js?v=1796055926"></script>
+<script src="orateurs.js?v=1796055926"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -907,7 +935,7 @@ function evHtmlLine(e){const w=evWhen(e); let what='',cls='';
     else{const k=gIdx(e.grp);what=`<b>${esc(spkName({t:e.type,l:e.who}).nm)}</b>${k>=0?` <span class="chip"><span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)}</span>`:''} à la tribune <span class="muted">· ${esc((PHL[e.phase]||e.phase||'').toLowerCase())}</span>`;cls='spk';}}
   else if(e.k==='sort'){what=`N° ${esc(e.num)} : <b>${esc(e.sort.toLowerCase())}</b>`;cls=/Adopt/.test(e.sort)?'ok':'ko';}
   else if(e.k==='appel'){const a=S.flat.find(x=>x.uid===e.am);if(!a)return '';what=`N° ${esc(a.numero)} appelé`;cls='am';}
-  else if(e.k==='etape-close'){what=`Fin : ${esc((PHL[e.phase]||e.phase).toLowerCase())} <span class="muted">· ${esc(cap(e.lib))}</span>`;cls='step';}
+  else if(e.k==='etape-close'){if(J.d&&J.d.phases.some(p=>p.type===e.phase&&lbN(p.lib)===lbN(e.lib)))return '';what=`Fin : ${esc((PHL[e.phase]||e.phase).toLowerCase())} <span class="muted">· ${esc(cap(e.lib))}</span>`;cls='step';}
   else return '';
   return `<li class="ev-${cls}"${e.am?` data-goam="${esc(e.am)}"`:''}><time title="${esc(w.tip)}" class="${w.exact?'':'approx'}">${w.txt}</time><span>${what}</span></li>`;}
 const cap=t=>{t=String(t||'').toLowerCase();return t.charAt(0).toUpperCase()+t.slice(1);};
@@ -1201,7 +1229,7 @@ function renderLive(){
   let nx='';if(!live){const st=sitting(S.org);if(st.next){const d=st.next.t.slice(0,10),today=parisNow().slice(0,10);nx=` · prochaine réunion ${d===today?'aujourd\'hui':new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'})} à ${st.next.t.slice(11,16).replace(':','h')}`;}}
   $('#liveTxt').textContent=S.err?'Connexion à eLiasse impossible, nouvel essai…':(S.lastOk?`${live?'En direct':(S.org===AN?'Pas de séance en cours':'Pas de réunion en cours')+nx} · actualisé à ${S.lastOk.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}`:'Connexion…');
 }
-function render(){computeEta();if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
+function render(){computeEta();if(!$('#v-direct').hidden)renderHome();if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
 
 const AF={f:'all',q:''};
 function kcls(e){if(e.s)return 'seance';if(/^Commission (permanente|spéciale|mixte)|^Commission$/.test(e.k))return 'com';if(/enquête|information|temporaire/i.test(e.k))return 'tmp';return 'oth';}
@@ -1399,10 +1427,54 @@ function addFol(){const v=$('#folIn').value.trim();if(!v)return;const gi=G.findI
 $('#folIn').oninput=()=>$('#folIn').setCustomValidity('');
 $('#folAdd').onclick=addFol;$('#folIn').onkeydown=e=>{if(e.key==='Enter')addFol();};
 $('#folTags').onclick=e=>{const b=e.target.closest('button[data-i]');if(!b)return;S.fol.splice(+b.dataset.i,1);ls.set('fol',S.fol);render();};
-function route(){const v=(location.hash||'#derouleur').slice(1);const ok=['derouleur','texte','forces','agenda','methode'].includes(v)?v:'derouleur';
-  ['derouleur','texte','forces','agenda','methode'].forEach(x=>{$('#v-'+x).hidden=x!==ok;document.querySelector(`nav a[data-v="${x}"]`).setAttribute('aria-current',x===ok?'page':'false')});}
+function route(){const v=(location.hash||'#direct').slice(1);const ok=['direct','derouleur','texte','forces','agenda','methode'].includes(v)?v:(location.hash?'derouleur':'direct');
+  if(ok==='direct')setTimeout(renderHome,0);
+  ['direct','derouleur','texte','forces','agenda','methode'].forEach(x=>{$('#v-'+x).hidden=x!==ok;document.querySelector(`nav a[data-v="${x}"]`).setAttribute('aria-current',x===ok?'page':'false')});}
 window.addEventListener('hashchange',()=>{route();if(location.hash==='#forces')renderForces();if(location.hash==='#texte')renderTexte();});
 function fail(e){S.err=e;renderLive();}
+
+
+// ---------- accueil « Maintenant » : comprendre en cinq secondes ce qui se passe ----------
+const numOf=uid=>String(+((uid||'').match(/N0*(\d+)$/)||[0,''])[1]||'');
+function goEx(org,ex){S.org=org;S.ex=ex;S.sel=null;S.lastCur=null;$('#selOrg').value=org;fillEx();$('#selEx').value=ex;location.hash='#derouleur';refreshDer().catch(fail);}
+function renderHome(){
+  const box=$('#homeBody'); if(!box)return; const now=parisNow(), today=now.slice(0,10);
+  // séance publique
+  const st=sitting(AN), c=jFresh()?jCur():null, pAN=S.prochains.find(p=>p.uidOrgane===AN&&p.uidAmendement);
+  let curEx=null; if(c&&c.p){const b=(J.d.phases.find(p=>lbN(p.lib)===lbN(c.p.lib)&&p.l.some(l=>l.b))||{l:[]}).l.find(l=>l.b); if(b)curEx=S.examens.find(x=>x.organeRef===AN&&bib(x.texte.bibard)===bib(b.b));}
+  if(!curEx&&pAN&&st.cur)curEx=S.examens.find(x=>x.uid===pAN.uidExamen);
+  const inSeance=!!st.cur, spk=c&&SPK(c.l)?spkName(c.l):null, k=c&&SPK(c.l)?gIdx(c.l.g):-1;
+  let what='';
+  if(inSeance&&spk)what=`<div class="h-now"><span class="tribune"><span class="dot on"></span>À la tribune</span><b>${esc(spk.nm)}</b>${k>=0?` ${gChip(k)}`:''}<span class="muted"> · ${esc((PHL[c.p.type]||'').toLowerCase())}${c.l.m?` · ${esc(c.l.m)} min`:''}</span></div>`;
+  else if(inSeance&&c&&c.l.t==='ADT')what=`<div class="h-now"><span class="tribune"><span class="dot on"></span>En discussion</span><b>amendement n° ${esc(numOf(c.l.u))}</b>${/scrutin public/i.test(c.p.lib)?' <span class="chip c-now">scrutin public</span>':''}</div>`;
+  const isS=curEx&&S.ex===curEx.uid, n=isS?S.flat.length:0, nd=isS?S.flat.filter(a=>DONE(a.sort)).length:0;
+  const nx=st.next, when=nx?`${nx.t.slice(0,10)===today?'aujourd\'hui':new Date(nx.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${nx.t.slice(11,16).replace(':','h')}`:'';
+  const seance=`<article class="h-card h-seance${inSeance?' on':''}"><div class="lbl">Séance publique</div>
+    <div class="h-state">${inSeance?'<span class="dot on"></span> En séance':'<span class="dot"></span> Pas de séance en cours'}</div>
+    ${inSeance&&curEx?`<h2>${esc(curEx.texte.libelle)}</h2>${what}${isS&&n?`<div class="h-prog"><div class="progress"><i style="width:${nd/n*100}%"></i></div><span>${nd} / ${n} amendements${T.live&&T.endMin!=null?` · fin estimée ${(()=>{const cal=sittingsAhead(),ev=evPlan(S.ex)?evPlan(S.ex).total:0,a=place(Date.now(),Math.max(0,T.endMin+ev-T.endSd),cal),b=place(Date.now(),T.endMin+ev+T.endSd,cal);return hmS(a.ms)+'–'+hmS(b.ms);})()}`:''}</span></div>`:''}
+      <button class="pri" data-goex="${esc(curEx.uid)}" data-org="${AN}">Suivre le dérouleur</button>`
+      :`<p class="muted">${nx?`Prochaine séance ${esc(when)}`:'Aucune séance annoncée dans l\'agenda.'}</p>${nx&&nx.p?`<ul class="h-odj">${nx.p.flatMap(p=>p.d.map(d=>d.t)).filter(Boolean).slice(0,4).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}`}</article>`;
+  // commissions en réunion
+  const coms=AG.filter(e=>!e.s&&addMin(e.t,-15)<=now&&now<=(e.f?e.t.slice(0,11)+e.f:addMin(e.t,240))&&e.t.slice(0,10)===today);
+  const act=S.prochains.filter(p=>p.uidOrgane!==AN&&p.uidAmendement&&coms.some(e=>e.o===p.uidOrgane));
+  coms.sort((x,y)=>(act.some(p=>p.uidOrgane===y.o)?1:0)-(act.some(p=>p.uidOrgane===x.o)?1:0));
+  const comHtml=coms.length?coms.slice(0,8).map(e=>{const p=act.find(x=>x.uidOrgane===e.o), ex=p&&S.examens.find(x=>x.uid===p.uidExamen), org=S.organes.find(o=>o.uid===e.o);
+      return `<li${ex?` data-goex="${esc(ex.uid)}" data-org="${esc(e.o)}" class="go"`:''}><span class="h-t">${esc(e.t.slice(11,16).replace(':','h'))}</span><span><b>${esc(org?org.libelleAbrege||org.libelle:(e.ol||e.k||''))}</b><span class="muted small"> ${esc(ex?ex.texte.libelle:(e.p[0]?(e.p[0].d[0]||{}).t||e.p[0].o:''))}</span>${p?`<span class="chip c-next">n° ${esc(numOf(p.uidAmendement))} en discussion</span>`:''}</span></li>`;}).join(''):'';
+  const com=`<article class="h-card"><div class="lbl">Commissions réunies maintenant</div>${coms.length?`<ul class="h-list">${comHtml}</ul>`:'<p class="muted">Aucune réunion de commission en cours selon l\'agenda.</p>'}</article>`;
+  // mes suivis
+  const mine=S.flat.filter(a=>S.stars.has(a.uid)), other=[...S.stars].filter(u=>!S.flat.some(a=>a.uid===u)).length;
+  const fol=`<article class="h-card"><div class="lbl">Mes amendements suivis</div>${mine.length?`<ul class="h-list">${mine.slice(0,8).map(a=>`<li class="go" data-goam="${esc(a.uid)}"><span class="h-t">n° ${esc(a.numero)}</span><span>${esc(brief(fiche(a.uid)||{})||a.place)}</span><span class="h-r">${DONE(a.sort)?`<span class="chip s-${esc(a.sort.split(' ')[0])}">${esc(a.sort)}</span>`:etaHtml(a)}</span></li>`).join('')}</ul>`:`<p class="muted">Cliquez sur l'étoile ☆ d'un amendement dans le dérouleur pour le retrouver ici avec son heure de passage.</p>`}${other?`<p class="small muted">+ ${other} dans d'autres textes</p>`:''}</article>`;
+  // aujourd'hui
+  const ag=AG.filter(e=>e.t.slice(0,10)===today).slice(0,12);
+  const day=`<article class="h-card"><div class="lbl">Aujourd'hui à l'Assemblée</div>${ag.length?`<ul class="h-list">${ag.map(e=>{const org=S.organes.find(o=>o.uid===e.o);const past=(e.f?e.t.slice(0,11)+e.f:addMin(e.t,180))<now;
+      return `<li class="${past?'past':''}"><span class="h-t">${esc(e.t.slice(11,16).replace(':','h'))}</span><span><b>${esc(e.s?'Séance publique':(org?org.libelleAbrege||org.libelle:(e.ol||e.k||'')))}</b><span class="muted small"> ${esc((e.p.flatMap(p=>p.d.map(d=>d.t))[0])||String((e.p[0]||{}).o||''))}</span></span></li>`;}).join('')}</ul><a class="lnk" href="#agenda">Tout l'agenda →</a>`:'<p class="muted">Rien à l\'agenda aujourd\'hui.</p>'}</article>`;
+  // fil
+  const evs=((LV.d&&LV.d.events)||[]).filter(e=>e.t.slice(0,10)===today).slice(-6).reverse();
+  const fil=`<article class="h-card"><div class="lbl">Derniers événements</div>${evs.length?`<ol class="fil-l">${evs.map(evHtmlLine).join('')}</ol>`:'<p class="muted">Aucun événement relevé aujourd\'hui.</p>'}${LV.d?`<p class="small ${liveStale()?'warn':'muted'}">Relevé ${liveStale()?'interrompu depuis':'automatique'} ${esc(ago(LV.d.seen))}</p>`:''}</article>`;
+  patchHTML(box,`<div class="h-grid">${seance}<div class="h-col">${fol}${com}</div><div class="h-col">${fil}${day}</div></div>`);
+}
+$('#homeBody').onclick=e=>{const g=e.target.closest('[data-goex]'); if(g){goEx(g.dataset.org,g.dataset.goex);return;}
+  const a=e.target.closest('[data-goam]'); if(a){location.hash='#derouleur';setTimeout(()=>{openDrawer(a.dataset.goam);scrollToUid(a.dataset.goam);},80);}};
 
 // ---------- bandeau, outils ----------
 function renderBanner(){
@@ -1458,7 +1530,7 @@ $('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=nul
 // ---------- boot ----------
 $('#dataAsOf').textContent=`Données ouvertes : scrutins jusqu'au ${D.asof.split('-').reverse().join('/')}, données préparées le ${D.built.split('-').reverse().join('/')}.`;
 {const fb=(window.FICHES||{}).built||'';const t=fb?`${fb.slice(8,10)}/${fb.slice(5,7)} à ${fb.slice(11,16).replace(':','h')}`:'';$('#dataAsOf').textContent+=t?` Texte des amendements préchargé le ${t} (UTC).`:'';
- document.querySelector('footer .inner').insertAdjacentHTML('beforeend',`<br>En direct toutes les 30 s : ordre d'appel, amendement en cours, sorts. Figés : texte des amendements (${t||'—'} UTC), avis probables et modèle de présence (${D.built.split('-').reverse().join('/')}).`);}
+ document.querySelector('footer .inner').insertAdjacentHTML('beforeend',`<br>En direct toutes les 30 s : ordre d'appel, amendement en cours, sorts. Texte des amendements rechargé toutes les 15 min en semaine ; figés : avis probables et modèle de présence (${D.built.split('-').reverse().join('/')}).`);}
 route();renderAgenda();
 (async()=>{try{await Promise.all([loadJaune(),loadLive()]);await refreshMeta();await refreshDer();}catch(e){fail(e);$('#list').innerHTML='<div class="empty">eLiasse ne répond pas. La page réessaie toutes les 30 secondes.</div>';}})();
 let tick=0;setInterval(async()=>{if(document.hidden)return;tick++;try{await Promise.all([loadJaune(),loadLive()]);if(tick%10===0)await refreshMeta();await refreshDer();}catch(e){fail(e);}},30000);
