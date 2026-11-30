@@ -393,6 +393,68 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
   .place{position:static;background:#eee}
   .strip,.ov{box-shadow:none}
 }
+
+/* ===== v4 : ligne compacte, panneau latéral, étapes ===== */
+#list .am{display:grid;grid-template-columns:22px 58px minmax(120px,190px) minmax(0,1fr) auto 96px;gap:4px 10px;align-items:center;padding:7px 12px 7px 6px;border-bottom:1px solid var(--line);cursor:pointer;content-visibility:auto;contain-intrinsic-size:auto 40px;background:var(--surface);opacity:1}
+#list .am:hover{background:var(--sunk)}
+#list .am.sel{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--navy)}
+#list .am.cur{background:var(--accent-soft);box-shadow:inset 4px 0 0 var(--accent)}
+#list .am.done>*:not(.star){opacity:.62}
+.am .star{border:0;background:none;padding:0;font-size:1.05rem;color:var(--line);line-height:1;cursor:pointer}
+.am .star[aria-pressed="true"],.am .star:hover{color:#d99a00}
+.am .n{font-family:var(--mono);font-weight:700;font-size:.88rem}
+.am .who{display:flex;gap:6px;align-items:center;min-width:0;white-space:nowrap;overflow:hidden;font-size:.88rem}
+.am .who b{overflow:hidden;text-overflow:ellipsis}
+.am .br2{font-size:.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.am .stt{display:flex;gap:4px;align-items:center;justify-content:flex-end;white-space:nowrap}
+.am .tm{text-align:right;white-space:nowrap}
+.chip.c-now{background:var(--accent);color:#fff}.chip.c-next{background:var(--accent-soft);color:var(--accent)}
+.eta{font-family:var(--mono);font-size:.78rem;font-variant-numeric:tabular-nums}
+.eta.meas{color:var(--fg);font-weight:600}.eta.meas.ded{color:var(--warn)}
+.eta.fc{color:var(--muted)}.eta.fc.c-hi{color:var(--fg)}.eta.fc.c-lo{opacity:.75;font-style:italic}
+.eta.soon{color:var(--red);font-weight:700}
+.eta sup{font-size:.6rem;color:var(--warn)}
+#list .am.b-dc{border-left:3px solid #8aa2d8}#list .am.b-id{border-left:3px solid #c9b46b}
+#list .am.b-first,#list .am.b-mid{border-bottom-style:dashed}
+@media (max-width:760px){#list .am{grid-template-columns:20px 52px minmax(0,1fr) auto;grid-template-areas:"s n w t" "s b b b" "s st st st"}
+  .am .star{grid-area:s}.am .n{grid-area:n}.am .who{grid-area:w}.am .tm{grid-area:t}.am .br2{grid-area:b;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.am .stt{grid-area:st;justify-content:flex-start}}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(600px,100vw);background:var(--surface);z-index:60;box-shadow:-12px 0 40px rgba(15,42,92,.18);display:flex;flex-direction:column;border-left:1px solid var(--line)}
+#drawer[hidden]{display:none}
+.dw-h{display:flex;justify-content:space-between;gap:12px;padding:16px 18px 12px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--accent-soft),var(--surface))}
+.dw-h h2{margin:2px 0 4px;font-size:1.25rem}
+.dw-a{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:.92rem}
+.dw-nav{display:flex;gap:4px;align-items:flex-start}
+.dw-nav button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);font-size:1rem;cursor:pointer;color:var(--fg)}
+.dw-nav button[aria-pressed="true"]{color:#d99a00}
+.dw-b{overflow:auto;padding:14px 18px 40px;flex:1}
+.dw-st{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dw-brief{font-size:1.02rem;font-weight:600;line-height:1.45;margin:10px 0}
+.dw-k{display:flex;flex-direction:column;gap:2px;background:var(--sunk);border-radius:10px;padding:10px 12px;margin:8px 0}
+.dw-k>span:first-child{font-size:.7rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700}
+.dw-k .eta{font-size:1rem}
+.dw-sec{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.dw-sec h3{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:0 0 6px}
+.dw-sec .dt{font-size:.9rem;line-height:1.55}
+.dw-av{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.dw-mates{display:flex;flex-direction:column;gap:3px}
+.dw-mates button{text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:5px 8px;font-size:.84rem;cursor:pointer}
+.dw-mates button.me{border-color:var(--accent);background:var(--accent-soft)}
+@media (min-width:1280px){body.dw-on #v-derouleur>.gut{margin-right:600px}}
+.evb .evh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:12px 16px;background:linear-gradient(90deg,var(--ok-soft),transparent)}
+#list{container-type:inline-size}
+@container (max-width:700px){#list .am{grid-template-columns:20px 52px minmax(0,1fr) auto;grid-template-areas:"s n w t" "s b b b" "s st st st"}
+  #list .am .star{grid-area:s}#list .am .n{grid-area:n}#list .am .who{grid-area:w}#list .am .tm{grid-area:t}#list .am .br2{grid-area:b;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}#list .am .stt{grid-area:st;justify-content:flex-start}}
+@media (min-width:1280px){body.dw-on .main{grid-template-columns:minmax(0,1fr)}body.dw-on .main>.side{display:none}}
+
+.steps{display:flex;gap:0;overflow-x:auto;border-bottom:1px solid var(--line);background:var(--surface);padding:10px 8px}
+.stp{flex:1 1 0;min-width:120px;display:grid;grid-template-columns:22px 1fr;column-gap:6px;align-items:center;padding:0 6px;position:relative}
+.stp .si{grid-row:span 2;width:20px;height:20px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:.7rem;color:#fff}
+.stp .sl{font-size:.8rem;font-weight:700;line-height:1.2}.stp .sn{font-size:.72rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stp.st-done .si{background:var(--ok);border-color:var(--ok)}.stp.st-done .sl{color:var(--muted)}
+.stp.st-now .si{background:var(--red);border-color:var(--red);animation:pulse 1.6s infinite}.stp.st-now .sl{color:var(--red)}
+.stp.st-pause .si{background:var(--warn);border-color:var(--warn)}.stp.st-unk .si{color:var(--muted)}
+@keyframes pulse{50%{box-shadow:0 0 0 5px rgba(200,16,46,.15)}}
+.susp{background:var(--warn-soft);color:var(--warn);font-size:.82rem;font-weight:600;padding:6px 12px;border-bottom:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -404,6 +466,7 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 </div></header>
 
 <section id="v-derouleur">
+<aside id="drawer" hidden aria-label="Fiche de l'amendement"></aside>
 <div class="picker gut"><div class="inner">
   <div class="field"><label class="lbl" for="selOrg">Organe</label><select id="selOrg"></select></div>
   <div class="field" style="flex:1 1 320px"><label class="lbl" for="selEx">Texte</label><select id="selEx"></select></div>
@@ -511,12 +574,12 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796054944"></script>
-<script src="consolide.js?v=1796054944"></script>
-<script src="fiches.js?v=1796054944"></script>
-<script src="agenda.js?v=1796054944"></script>
-<script src="feuille.js?v=1796054944"></script>
-<script src="orateurs.js?v=1796054944"></script>
+<script src="data.js?v=1796055670"></script>
+<script src="consolide.js?v=1796055670"></script>
+<script src="fiches.js?v=1796055670"></script>
+<script src="agenda.js?v=1796055670"></script>
+<script src="feuille.js?v=1796055670"></script>
+<script src="orateurs.js?v=1796055670"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -593,7 +656,7 @@ async function refreshDer(){
   const [der,st,p]=await Promise.all([j('examens/'+S.ex+'/derouleur'),j('examens/'+S.ex+'/statistiques').catch(()=>null),j('prochainadiscuter')]);
   S.prochains=p;
   const flat=flatten(der), key=S.ex, prev=S.prev[key]||{};
-  let changed=0; flat.forEach(a=>{if(prev[a.uid]!==undefined&&!DONE(prev[a.uid])&&DONE(a.sort))changed++;});
+  let changed=0; S.sortSeen=S.sortSeen||{}; flat.forEach(a=>{if(prev[a.uid]!==undefined&&!DONE(prev[a.uid])&&DONE(a.sort)){changed++;S.sortSeen[a.uid]=Date.now();}});
   for(let i=0;i<changed;i++)S.events.push(Date.now());
   S.prev[key]=Object.fromEntries(flat.map(a=>[a.uid,a.sort]));
   S.der=der;S.stats=st;S.flat=flat;
@@ -765,7 +828,7 @@ function dgOffsetH(){const n=S.flat.filter(a=>DONE(a.sort)).length; if(n)return 
 const EV_MIN=5; // explications de vote sur l'ensemble : 5’ par groupe au plus (usage du Règlement), Gouvernement et commission en sus
 function evPlan(exUid){const p=dgPlan(exUid); if(!p)return null; const n=p.gl.length; return {per:EV_MIN,n,total:n*EV_MIN+5};}
 function evHtml(){const jx=jEvHtml(); const e=evPlan(S.ex); if(!e)return jx; const rest=S.flat.filter(a=>!DONE(a.sort)).length, pc=pace().v, h=rest/pc+dgOffsetH();
-  return jx+`<div class="dg ev"><div class="evh"><span class="lbl" style="color:inherit">Explications de vote et vote sur l'ensemble</span><span class="dgs">jusqu'à ${e.per}’ par groupe · ${dur(e.total/60).slice(1)} au plus${rest?` · vers ${isLive()?hm(new Date(Date.now()+h*36e5)):dur(h)}`:''}</span></div></div>`;}
+  return jx+`<div class="dg evb"><div class="evh"><span class="lbl" style="color:inherit">Explications de vote et vote sur l'ensemble</span><span class="dgs">jusqu'à ${e.per}’ par groupe · ${dur(e.total/60).slice(1)} au plus${rest&&T.endMin!=null?` · ${T.live?'à partir de '+hmS(place(Date.now(),T.endMin,sittingsAhead()).ms)+' environ':'après environ '+dur(T.endMin/60).slice(1)+' de débat'}`:''}</span></div></div>`;}
 function dgHtml(){
   const jh=jDgHtml(); if(jh)return jh;
   const p=dgPlan(S.ex); if(!p)return '';
@@ -782,13 +845,14 @@ function dgHtml(){
 const J={d:null,at:0};
 async function loadJaune(){try{const r=await fetch('jaune.json?t='+Date.now(),{cache:'no-store'});if(r.ok){J.d=await r.json();J.at=Date.now();}}catch(e){}}
 const PHL={DG:'Discussion générale',DA:'Discussion des articles',EV:'Explications de vote',MR:'Motion de rejet préalable',MRP:'Motion de rejet préalable',MOTION:'Motion'};
+const lbN=l=>String(l||'').replace(/\s*\([^)]*\)\s*$/,'');
 const SPK=l=>l.t!=='LIBRE'&&l.t!=='ARTICLE'&&l.t!=='ADT';
 const bib=s=>String(s||'').replace(/\D/g,'');
 function jFresh(){if(!J.d||!J.d.seen)return false;const t=Date.parse(J.d.seen+'+01:00');return Date.now()-t<14*36e5&&J.d.seen.slice(0,10)===parisNow().slice(0,10);}
 function jFor(exUid){ // phases de la feuille jaune pour ce texte (repérées par le numéro du texte sur les lignes d'amendements)
   const ex=S.examens.find(x=>x.uid===exUid); if(!J.d||!ex||ex.organeRef!==AN)return null;
-  const b=bib(ex.texte.bibard), libs=new Set(J.d.phases.filter(p=>p.l.some(l=>bib(l.b)===b)).map(p=>p.lib));
-  if(!libs.size)return null; const ph=J.d.phases.map((p,i)=>({...p,i})).filter(p=>libs.has(p.lib));
+  const b=bib(ex.texte.bibard), libs=new Set(J.d.phases.filter(p=>p.l.some(l=>bib(l.b)===b)).map(p=>lbN(p.lib)));
+  if(!libs.size)return null; const ph=J.d.phases.map((p,i)=>({...p,i})).filter(p=>libs.has(lbN(p.lib)));
   return {ph,talk:ph.filter(p=>p.type!=='DA'&&p.l.some(SPK))};}
 function jCur(){ // ligne en cours d'après la Direction de la séance : dernière ligne surlignée
   if(!J.d)return null; let c=null; J.d.phases.forEach((p,i)=>p.l.forEach((l,k)=>{if(l.h&&l.t!=='LIBRE')c={p,i,k,l};})); return c;}
@@ -816,7 +880,7 @@ function jEvHtml(){const j=jFor(S.ex); if(!j)return ''; const t=jTable(j,x=>x!==
   return `<details class="dg${t.now?' live':''}" open><summary><span class="lbl" style="color:inherit">Autres prises de parole inscrites</span><span class="dgs">${t.n} orateurs · ${dur(t.tot/60).slice(1)}${t.now?` · <span class="tribune-s"><span class="dot on"></span>${esc(t.now.nm)} à la tribune</span>`:''}</span></summary>${t.html}</details>`;}
 function jBanner(){ // orateur à la tribune, s'il s'agit d'une prise de parole (pas d'un amendement)
   const c=jCur(); if(!c||!SPK(c.l)||!jFresh()||!sitting(AN).cur)return null;
-  const b=(J.d.phases.find(p=>p.lib===c.p.lib&&p.l.some(l=>l.b))||{l:[]}).l.find(l=>l.b), ex=b?S.examens.find(x=>x.organeRef===AN&&bib(x.texte.bibard)===bib(b.b)):null;
+  const b=(J.d.phases.find(p=>lbN(p.lib)===lbN(c.p.lib)&&p.l.some(l=>l.b))||{l:[]}).l.find(l=>l.b), ex=b?S.examens.find(x=>x.organeRef===AN&&bib(x.texte.bibard)===bib(b.b)):null;
   return {c,ex,nm:spkName(c.l).nm};}
 
 
@@ -831,7 +895,7 @@ const hhmm=t=>t.slice(11,16).replace(':','h');
 function evWhen(e){if(!e.prev||e.prev.slice(0,10)!==e.t.slice(0,10))return {txt:hhmm(e.t),exact:false,tip:'Heure de détection (relevé précédent inconnu)'};
   const gap=(tsMs(e.t)-tsMs(e.prev))/1e3; return gap<=90?{txt:hhmm(e.t),exact:true,tip:`Observé entre ${e.prev.slice(11)} et ${e.t.slice(11)}`}:{txt:`${hhmm(e.prev)}–${hhmm(e.t)}`,exact:false,tip:'Changement survenu pendant une interruption du relevé : heure déduite, non mesurée'};}
 function evHtmlLine(e){const w=evWhen(e); let what='',cls='';
-  if(e.k==='ligne'){ if(e.type==='ADT'){const a=S.flat.find(x=>x.uid===e.am);what=`Amendement ${a?'n° '+esc(a.numero):''} appelé <span class="muted">(feuille jaune)</span>`;cls='am';}
+  if(e.k==='ligne'){ if(e.type==='ADT'){const a=S.flat.find(x=>x.uid===e.am);what=`Amendement ${a?'n° '+esc(a.numero):''} appelé${/scrutin public/i.test(e.lib||'')?' · <b>scrutin public</b>':''} <span class="muted">(feuille jaune)</span>`;cls='am';}
     else{const k=gIdx(e.grp);what=`<b>${esc(spkName({t:e.type,l:e.who}).nm)}</b>${k>=0?` <span class="chip"><span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)}</span>`:''} à la tribune <span class="muted">· ${esc((PHL[e.phase]||e.phase||'').toLowerCase())}</span>`;cls='spk';}}
   else if(e.k==='sort'){what=`N° ${esc(e.num)} : <b>${esc(e.sort.toLowerCase())}</b>`;cls=/Adopt/.test(e.sort)?'ok':'ko';}
   else if(e.k==='appel'){const a=S.flat.find(x=>x.uid===e.am);if(!a)return '';what=`N° ${esc(a.numero)} appelé`;cls='am';}
@@ -849,44 +913,184 @@ function renderFil(){const box=$('#fil'); if(!box)return; const d=LV.d; if(!d||!
    ${items.length?`<ol class="fil-l">${items.join('')}</ol>`:'<div class="small muted" style="margin-top:8px">Aucun événement relevé aujourd\'hui pour cette séance.</div>'}
    <div class="small muted" style="margin-top:8px">Heures relevées toutes les 30 secondes. Une plage (17h02–17h20) signale un changement survenu pendant une interruption du relevé.</div>`;}
 
+// ---------- moteur temporel (v4) ----------
+// Unité de temps = bloc : une discussion commune, sinon une série d'identiques, sinon un amendement seul.
+// Durée a priori d'un bloc = rythme historique du texte réparti selon la structure du bloc, recalé sur les durées
+// mesurées aujourd'hui (journal du collecteur). Chaque heure future est une fourchette (±1 écart-type) avec un niveau de confiance.
+const T={blocks:[],eta:{},meas:{},k:1,nObs:0,info:''};
+function blocksOf(flat){const B=[];let cur=null;
+  flat.forEach((a,i)=>{const dc=a.positionDiscussionCommune, id=a.positionDiscussionIdentique;
+    if(dc&&dc!=='Premier'&&cur&&cur.kind==='dc'&&cur.open)cur.m.push(i);
+    else if(dc==='Premier'){cur={kind:'dc',m:[i],open:true};B.push(cur);}
+    else if(a.estSousAmendement&&cur)cur.m.push(i);
+    else if(id&&id!=='Premier'&&cur&&cur.kind==='id'&&cur.open)cur.m.push(i);
+    else if(id==='Premier'){cur={kind:'id',m:[i],open:true};B.push(cur);}
+    else{cur={kind:'one',m:[i],open:false};B.push(cur);}
+    if(cur.kind==='dc'&&dc==='Dernier')cur.open=false; if(cur.kind==='id'&&id==='Dernier'&&!dc)cur.open=false;
+    a._b=B.length-1;});
+  return B;}
+const LOST=s=>/Non soutenu|Retiré|Tombé|Irrecevable/.test(s||'');
+function wOf(blk,flat,r){ // poids d'un bloc en « amendements équivalents »
+  return blk.m.reduce((s,i,j)=>{const a=flat[i]; const base=j===0?1:(blk.kind==='dc'?0.55:(blk.kind==='id'?0.3:0.6)); return s+base*(DONE(a.sort)?1:(1-0.7*r));},0);}
+function sortTimes(){ // heures auxquelles chaque sort a été constaté : journal du collecteur (+ cet onglet)
+  const M={}; ((LV.d&&LV.d.events)||[]).forEach(e=>{if(e.k==='sort'&&e.ex===S.ex){const w=evWhen(e);M[e.am]={t:tsMs(e.t),p:e.prev?tsMs(e.prev):null,exact:w.exact,txt:w.txt,tip:w.tip};}});
+  Object.entries(S.sortSeen||{}).forEach(([u,t])=>{if(!M[u])M[u]={t,p:t-30e3,exact:true,txt:hm(new Date(t)),tip:'Observé dans cet onglet'};}); return M;}
+function sittingsAhead(){ // séances publiques à venir (début ; fin estimée) — l'agenda ne publie pas l'heure de levée
+  const ev=AG.filter(e=>e.s).map(e=>e.t).sort(), out=[];
+  ev.forEach((t,i)=>{const d=t.slice(0,10), nx=ev[i+1]&&ev[i+1].slice(0,10)===d?ev[i+1]:null, st=tsMs(t+':00'), h=+t.slice(11,13);
+    const wd=new Date(d+'T12:00').getDay(), qag=(wd===2||wd===3)&&h>=14&&h<16?75:0; // questions au Gouvernement mardi et mercredi après-midi
+    const end=nx?tsMs(nx+':00')-(+nx.slice(11,13)>=21?90:120)*6e4:tsMs(d+'T23:59:00');
+    out.push({t,st:st+qag*6e4,end,qag});});
+  return out;}
+function place(startMs,mins,cal){ // avance de « mins » minutes de débat à partir de startMs, en sautant les interruptions entre séances
+  let t=startMs, rest=mins*6e4, jumps=0; let i=cal.findIndex(s=>s.end>t);
+  if(i<0)return {ms:t+rest,jumps:0,beyond:true};
+  while(rest>0&&i<cal.length){const s=cal[i]; if(t<s.st){t=s.st;if(t>startMs)jumps++;} const room=s.end-t; if(rest<=room){t+=rest;rest=0;break;} rest-=Math.max(0,room); i++; if(i<cal.length){t=cal[i].st;jumps++;}}
+  return {ms:t+rest,jumps,beyond:rest>0};}
+function textLive(){ // ce texte est-il celui qu'on examine en ce moment ?
+  if(S.org!==AN)return isLive(); if(!sitting(AN).cur&&!isLive())return false;
+  const c=jCur(); if(c&&jFresh()){const j=jFor(S.ex); return !!(j&&j.ph.some(p=>p.i===c.i));}
+  return isLive();}
+function computeEta(){
+  const flat=S.flat, B=T.blocks=blocksOf(flat), M=T.meas=sortTimes(); T.eta={};
+  const m=D.exm[S.ex]||{}, pace0=m.pace||D.pace, m0=60/pace0;
+  const doneA=flat.filter(a=>DONE(a.sort)), r=doneA.length>=8?doneA.filter(a=>LOST(a.sort)).length/doneA.length:0.2;
+  const W=B.map(b=>wOf(b,flat,r)), c=flat.length/Math.max(1,W.reduce((s,x)=>s+x,0)), prior=W.map(w=>w*c*m0);
+  // recalage sur les blocs terminés aujourd'hui dont la fin est mesurée (intervalle < 25 min : au-delà, suspension probable)
+  const ends=B.map(b=>{const ts=b.m.map(i=>M[flat[i].uid]).filter(Boolean);return ts.length===b.m.length&&ts.every(x=>x.exact)?Math.max(...ts.map(x=>x.t)):null;});
+  let so=0,sp=0,n=0,last=null;
+  for(let j=0;j<B.length;j++){if(ends[j]==null)continue; if(last!=null){const d=(ends[j]-ends[last])/6e4; const pr=prior.slice(last+1,j+1).reduce((s,x)=>s+x,0); if(d>0&&d<25&&j-last<=3){so+=d;sp+=pr;n++;}} last=j;}
+  const kObs=sp>0?so/sp:1; T.nObs=n; T.k=Math.min(3,Math.max(0.3,(n*kObs+3)/(n+3)));
+  // point de départ : maintenant si la séance est en cours, sinon début de la prochaine séance (ou durée relative)
+  const live=textLive(), now=Date.now(), cal=S.org===AN?sittingsAhead():[];
+  const firstTodo=B.findIndex(b=>b.m.some(i=>!DONE(flat[i].sort)));
+  if(firstTodo<0)return;
+  // temps déjà écoulé dans le bloc en cours (depuis la dernière décision mesurée)
+  const lastEnd=Math.max(0,...ends.filter(x=>x!=null)); const elapsed=live&&lastEnd&&now-lastEnd<45*6e4?(now-lastEnd)/6e4:0;
+  let cum=live?dgOffsetH()*60:dgOffsetH()*60, v=0;
+  for(let j=firstTodo;j<B.length;j++){
+    const d=prior[j]*T.k, startCum=cum, sd0=Math.sqrt(v);
+    let dj=d; if(j===firstTodo&&elapsed)dj=Math.max(d*0.25,d-elapsed);
+    B[j].m.forEach(i=>{const a=flat[i]; if(DONE(a.sort))return; T.eta[a.uid]={mid:startCum,sd:Math.sqrt(sd0*sd0+(0.15*startCum)**2),blk:j};});
+    cum+=dj; v+=(0.7*dj)**2;}
+  T.endMin=cum; T.endSd=Math.sqrt(v+(0.15*cum)**2);
+  Object.values(T.eta).forEach(e=>{e.lo=Math.max(0,e.mid-e.sd); e.hi=e.mid+e.sd; const w=e.hi-e.lo; e.conf=w<=20?'élevée':(w<=60?'moyenne':'faible');
+    if(live){const a=place(now,e.lo,cal),b=place(now,e.hi,cal),c2=place(now,e.mid,cal); e.loMs=a.ms;e.hiMs=b.ms;e.midMs=c2.ms;e.jumps=b.jumps;}});
+  T.live=live; T.info=`${T.nObs?`recalé sur ${T.nObs} durée${T.nObs>1?'s':''} mesurée${T.nObs>1?'s':''} aujourd'hui`:'rythme historique du texte'}, ${B.length} blocs (discussions communes et identiques regroupées)`;}
+const hmS=ms=>hm(new Date(ms)).replace(':','h');
+function etaHtml(a){const e=T.eta[a.uid]; if(a.uid===S.cur&&inDebate()&&T.live)return '<span class="eta soon">en cours</span>';
+  if(DONE(a.sort)){const m=T.meas[a.uid]; return m?`<span class="eta meas${m.exact?'':' ded'}" title="${esc(m.exact?'Heure mesurée : '+m.tip:m.tip)}">${esc(m.txt)}</span>`:'';}
+  if(!e)return '';
+  if(T.live){if(e.hiMs-Date.now()<2*6e4&&e.lo<1)return '<span class="eta soon" title="Passage imminent">imminent</span>';
+    const same=Math.abs(e.hiMs-e.loMs)<6*6e4; return `<span class="eta fc c-${e.conf==='élevée'?'hi':(e.conf==='moyenne'?'mid':'lo')}" title="Prévision, confiance ${e.conf}${e.jumps?' · après une ou plusieurs interruptions de séance':''}">${same?'≈ '+hmS(e.midMs):hmS(e.loMs)+'–'+hmS(e.hiMs)}${e.jumps?'<sup>↻</sup>':''}</span>`;}
+  const f=h=>{const m=Math.round(h);return m<60?`${m} min`:`${Math.floor(m/60)} h${m%60?' '+String(m%60).padStart(2,'0'):''}`;};
+  return `<span class="eta fc rel" title="Temps de débat avant le passage, à partir de la reprise de l'examen (prévision, confiance ${e.conf})">+${f(e.lo)}–${f(e.hi)}</span>`;}
+
+// ---------- étapes de la séance ----------
+function stepsHtml(){
+  const ex=S.examens.find(x=>x.uid===S.ex); if(!ex)return '';
+  const flat=S.flat, n=flat.length, nd=flat.filter(a=>DONE(a.sort)).length, j=jFor(S.ex), c=jCur(), st=S.org===AN?sitting(AN):sitting(S.org);
+  const cInText=c&&j&&j.ph.some(p=>p.i===c.i), hasDG=j?j.talk.some(p=>p.type==='DG'):!!dgPlan(S.ex);
+  const s=[]; const add=(k,label,state,note)=>s.push({k,label,state,note});
+  add('open',S.org===AN?'Ouverture de la séance':'Ouverture de la réunion',st.cur?'done':'todo',st.cur?`prévue à ${st.cur.t.slice(11,16).replace(':','h')}`:(st.next?`prévue ${st.next.t.slice(0,10)===parisNow().slice(0,10)?'à':'le '+st.next.t.slice(8,10)+'/'+st.next.t.slice(5,7)+' à'} ${st.next.t.slice(11,16).replace(':','h')}`:''));
+  if(S.org===AN){
+    const dgNow=nd===0&&cInText&&c.p.type!=='DA'&&SPK(c.l); const dgDone=nd>0||(j&&!j.talk.some(p=>p.type==='DG')&&j.ph.some(p=>p.type==='DA')&&cInText);
+    add('dg','Présentation et discussion générale',dgNow?'now':(dgDone?'done':'todo'),dgNow?`${spkName(c.l).nm} à la tribune`:(dgDone||hasDG?'':'orateurs non publiés'));}
+  const artNow=inDebate()&&isLive(); add('art','Discussion des articles',nd===n&&n?'done':(artNow?'now':(nd?'pause':'todo')),`${nd} / ${n} amendements`);
+  if(S.org===AN){add('ev','Explications de vote',nd===n&&n?'unk':'todo','');add('vote','Vote sur l\'ensemble',nd===n&&n?'unk':'todo','non publié en direct');}
+  else add('vote','Vote sur le texte',nd===n&&n?'unk':'todo','non publié en direct');
+  // silence prolongé : suspension possible (déduction, non confirmée)
+  let warn=''; if(isLive()&&LV.d&&LV.d.events){const last=Math.max(...LV.d.events.filter(e=>e.t.slice(0,10)===parisNow().slice(0,10)&&(e.ex===S.ex||e.k==='ligne')).map(e=>tsMs(e.t)),...(S.events.length?[S.events[S.events.length-1]]:[0]));
+    const m=(Date.now()-last)/6e4; if(last>0&&m>=15)warn=`Aucun changement relevé depuis ${Math.round(m)} min : suspension possible (déduction, non confirmée).`;}
+  const ic={done:'✓',now:'●',todo:'',pause:'⏸',unk:'?'}, lab={done:'terminé',now:'en cours',todo:'à venir',pause:'commencé',unk:'non publié en direct'};
+  return `<nav class="steps" aria-label="Étapes de l'examen">${s.map(x=>`<div class="stp st-${x.state}" title="${esc(lab[x.state])}"><span class="si">${ic[x.state]}</span><span class="sl">${esc(x.label)}</span>${x.note?`<span class="sn">${esc(x.note)}</span>`:''}</div>`).join('')}</nav>${warn?`<div class="susp">⚠ ${esc(warn)}</div>`:''}`;}
+
+// ---------- résumé juridique court ----------
+const qq=(s,n)=>{s=cleanT(s);return '« '+(s.length>n?s.slice(0,n).replace(/\s\S*$/,'')+'…':s)+' »';};
+function alTxt(a){if(!a)return '';return a[0]===a[1]?`al. ${a[0]}`:`al. ${a[0]}${a[2]?' et ':' à '}${a[1]}`;}
+function brief(det){ if(!det||!det.dispositif)return ''; if(det._br!==undefined)return det._br;
+  let ops=[]; try{ops=parseOps(det.dispositif);}catch(e){}
+  const o=ops[0]; let t='';
+  if(!o)t=''; else switch(o.k){
+    case 'delart':t='Supprime l\'article';break;
+    case 'rewrite':t='Réécrit l\'article : '+qq((o.content||[]).join(' '),90);break;
+    case 'newart':t='Article additionnel : '+qq((o.content||[]).join(' '),90);break;
+    case 'delal':t='Supprime l\''+alTxt(o.a).replace('al.','alinéa').replace(/^alinéa (\d+) (à|et)/,'alinéas $1 $2');break;
+    case 'repal':t=`Réécrit l'${alTxt(o.a).replace('al.','alinéa')} : `+qq((o.content||[]).join(' '),80);break;
+    case 'insal':t=`Insère ${o.before?'avant':'après'} l'${alTxt(o.a).replace('al.','alinéa')} : `+qq((o.content||[]).join(' '),80);break;
+    case 'append':t='Complète l\'article : '+qq((o.content||[]).join(' '),80);break;
+    case 'subst':t=`${cap(alTxt(o.a))} : remplace ${qq(o.from,40)} par ${qq(o.to,50)}`;break;
+    case 'delw':t=`${cap(alTxt(o.a))} : supprime ${qq(o.w.join(' '),60)}`;break;
+    case 'insw':t=`${cap(alTxt(o.a))} : ajoute ${qq(o.w,60)} ${o.before?'avant':'après'} ${qq(o.after,30)}`;break;
+    case 'appal':t=`Complète l'${alTxt(o.a).replace('al.','alinéa')} : `+qq((o.content||[]).join(' '),70);break;
+    case 'preal':t=`${cap(alTxt(o.a))} : ajoute au début ${qq(o.w,60)}`;break;
+    case 'delphr':t=`Supprime la ${o.n===1?'première':(o.n===2?'deuxième':(o.n===3?'troisième':'dernière'))} phrase de l'${alTxt(o.a).replace('al.','alinéa')}`;break;
+    default:t=cleanT(o.src||'').replace(/\s*:$/,''); if(t.length>140)t=t.slice(0,130).replace(/\s\S*$/,'')+'…';}
+  if(t&&ops.length>1)t+=` (+ ${ops.length-1} autre${ops.length>2?'s':''} modification${ops.length>2?'s':''})`;
+  return det._br=t;}
+
+// ---------- étoiles ----------
+S.stars=new Set(ls.get('stars',[]));
+function toggleStar(uid){S.stars.has(uid)?S.stars.delete(uid):S.stars.add(uid);ls.set('stars',[...S.stars]);}
+
+// ---------- panneau latéral ----------
+function blockMates(a){const b=T.blocks[a._b]; if(!b||b.m.length<2)return null; return {kind:b.kind,list:b.m.map(i=>S.flat[i])};}
+function drawerHtml(a){
+  const det=fiche(a.uid), g=groupOf(a), done=DONE(a.sort), e=T.eta[a.uid], m=T.meas[a.uid], art=divLabel(det,a), bm=blockMates(a);
+  const status=done?`<span class="chip s-${esc(a.sort.split(' ')[0])}">${esc(a.sort)}</span>${m?` <span class="small muted">${m.exact?'mesuré à':'entre'} ${esc(m.txt)}</span>`:''}`:(a.uid===S.cur?(inDebate()?'<span class="chip" style="background:var(--accent);color:#fff">En discussion</span>':'<span class="chip" style="background:var(--accent-soft);color:var(--accent)">Prochain appelé</span>'):'<span class="chip">À venir</span>');
+  const when=!done&&e?`<div class="dw-k"><span>Passage prévu</span><b>${etaHtml(a)}</b><span class="small muted">confiance ${esc(e.conf)} · ${esc(T.info)}</span></div>`:'';
+  const nCos=det&&det.cosList?det.cosList.length:0;
+  const cons=det?consHtml(a.uid,S.cv[a.uid]||'diff',a):'';
+  return `<header class="dw-h"><div><div class="lbl">${esc(a.place)}${a.estSousAmendement?' · sous-amendement':''}</div><h2>Amendement n° ${esc(a.numero)}${a.rectification?' <span class="muted small">rectifié</span>':''}</h2>
+      <div class="dw-a"><b>${esc((a.auteur||{}).libelle)}</b>${gChip(g)}${nCos?`<span class="small muted"> + ${nCos} cosignataire${nCos>1?'s':''}</span>`:''}</div></div>
+      <div class="dw-nav"><button data-dw="prev" title="Précédent (←)">‹</button><button data-dw="next" title="Suivant (→)">›</button><button data-dw="star" title="Suivre" aria-pressed="${S.stars.has(a.uid)}">${S.stars.has(a.uid)?'★':'☆'}</button><button data-dw="close" title="Fermer (Échap)">✕</button></div></header>
+    <div class="dw-b">
+      <div class="dw-st">${status}</div>
+      ${det&&brief(det)?`<p class="dw-brief">${esc(brief(det))}</p>`:''}
+      ${when}
+      <section class="dw-sec"><h3>Avis</h3>
+        <div class="dw-av"><div><span class="small muted">Commission</span><div>${done?'<span class="muted">Non publié par l\'Assemblée</span>':(avChip(a)||'<span class="muted">Non estimé</span>')}</div><div class="small muted">${done?'':'Estimation, l\'avis réel est donné oralement en séance'}</div></div>
+        <div><span class="small muted">Gouvernement</span><div class="muted">Non publié en direct</div></div>
+        ${!done&&S.org===AN?`<div><span class="small muted">Pronostic de vote</span><div>${votePill(a)}</div><div class="small muted">Estimation : présences et positions des groupes</div></div>`:''}</div></section>
+      ${bm?`<section class="dw-sec"><h3>${bm.kind==='dc'?'En discussion commune':'Amendements identiques'} · ${bm.list.length}</h3><div class="dw-mates">${bm.list.map(x=>`<button data-goam="${esc(x.uid)}" class="${x.uid===a.uid?'me':''}">n° ${esc(x.numero)} <span class="muted">${esc((x.auteur||{}).libelle)}</span>${DONE(x.sort)?` <span class="chip s-${esc(x.sort.split(' ')[0])}">${esc(x.sort)}</span>`:''}</button>`).join('')}</div>${bm.kind==='dc'?'<p class="small muted">Présentés ensemble puis mis aux voix successivement : l\'adoption du premier peut faire tomber les suivants.</p>':''}</section>`:''}
+      ${det?`<section class="dw-sec"><h3>Dispositif <span class="muted small">${esc(art)}</span></h3><div class="dt">${dispHtml(det)}</div></section>
+      <section class="dw-sec"><h3>${a.sort==='Adopté'?'Texte consolidé':'Texte avant et après adoption'}</h3>${cons}</section>
+      <section class="dw-sec"><h3>Exposé sommaire</h3><div class="dt">${det.expose?paraHtml(det.expose):'<p class="muted">Non renseigné.</p>'}</div></section>
+      ${nCos?`<section class="dw-sec"><h3>Signataires · ${nCos+1}</h3>${cosChips(det)}<p class="small">${esc((a.auteur||{}).libelle)}, ${esc(det.cosList.map(c=>c.l).join(', '))}</p></section>`:''}`
+      :`<p class="nofiche">Texte pas encore repris dans le dérouleur préchargé.</p>`}
+      <p><a class="lnk" href="https://www.assemblee-nationale.fr/dyn/17/amendements/${esc(a.uid)}" target="_blank" rel="noopener">Source officielle sur assemblee-nationale.fr ↗</a></p>
+    </div>`;}
+function openDrawer(uid){const a=S.flat.find(x=>x.uid===uid); if(!a)return; S.sel=uid; const d=$('#drawer'); d.innerHTML=drawerHtml(a); d.hidden=false; document.body.classList.add('dw-on'); d.querySelector('.dw-b').scrollTop=0;
+  if(!fiche(uid)&&typeof loadDetail==='function')loadDetail(uid,false).then(()=>{if(S.sel===uid&&!$('#drawer').hidden)$('#drawer').innerHTML=drawerHtml(a);}).catch(()=>{});
+  document.querySelectorAll('.am.sel').forEach(x=>x.classList.remove('sel')); const r=document.querySelector(`.am[data-uid="${CSS.escape(uid)}"]`); if(r)r.classList.add('sel');}
+function closeDrawer(){$('#drawer').hidden=true;document.body.classList.remove('dw-on');document.querySelectorAll('.am.sel').forEach(x=>x.classList.remove('sel'));}
+function stepDrawer(dir){const i=S.flat.findIndex(x=>x.uid===S.sel); const b=S.flat[i+dir]; if(b){openDrawer(b.uid);const r=document.querySelector(`.am[data-uid="${CSS.escape(b.uid)}"]`);if(r)r.scrollIntoView({block:'nearest'});}}
+
 // ---------- render ----------
 function renderStrip(){
   const n=S.flat.length, done=S.flat.filter(a=>DONE(a.sort)).length, ad=S.flat.filter(a=>a.sort==='Adopté').length;
-  const pc=pace(), rest=n-done, off=dgOffsetH()+(rest&&evPlan(S.ex)?evPlan(S.ex).total/60:0), fin=new Date(Date.now()+(rest/pc.v+off)*36e5);
+  const rest=n-done, ev=rest&&evPlan(S.ex)?evPlan(S.ex).total:0, mid=(T.endMin||0)+ev, sd=T.endSd||0;
+  const f=h=>{const m=Math.round(h);return m<60?`${m} min`:`${Math.floor(m/60)} h ${String(m%60).padStart(2,'0')}`;};
+  let fin='—',sub='texte terminé';
+  if(rest){ if(T.live){const cal=sittingsAhead(),a=place(Date.now(),Math.max(0,mid-sd),cal),b=place(Date.now(),mid+sd,cal);fin=`${hmS(a.ms)}–${hmS(b.ms)}`;sub=`fourchette probable${b.jumps?', après reprise de séance':''} · explications de vote comprises`;}
+    else{fin=`${f(Math.max(0,mid-sd))} – ${f(mid+sd)}`;sub='de débat restant, discussion générale et explications de vote comprises';}}
+  const pc=pace();
   $('#strip').innerHTML=`<div><div class="lbl">Avancement</div><div class="v">${done}<span class="muted" style="font-size:.9rem"> / ${n}</span></div><div class="progress"><i style="width:${n?done/n*100:0}%"></i></div></div>
-   <div><div class="lbl">Restants</div><div class="v">${rest}</div><div class="small muted">${ad} adopté${ad>1?'s':''} à ce stade</div></div>
-   <div><div class="lbl">Rythme</div><div class="v">${pc.v.toFixed(0)}<span class="muted" style="font-size:.9rem"> /h</span></div><div class="small muted">${pc.src}</div></div>
-   <div><div class="lbl">${isLive()?'Fin estimée':'Durée estimée'}</div><div class="v">${!rest?'—':(isLive()?hm(fin):dur(rest/pc.v+off).slice(1))}</div><div class="small muted">${!rest?'texte terminé':(isLive()?(off?'discussion générale et explications de vote comprises':'à ce rythme, sans pause'):(off?'discussion générale et explications de vote comprises':'de discussion des amendements'))}</div></div>`;
+   <div><div class="lbl">Restants</div><div class="v">${rest}</div><div class="small muted">${ad} adopté${ad>1?'s':''} à ce stade · ${T.blocks.filter(b=>b.m.length>1).length} blocs groupés</div></div>
+   <div><div class="lbl">Rythme</div><div class="v">${pc.v.toFixed(0)}<span class="muted" style="font-size:.9rem"> /h</span></div><div class="small muted">${T.nObs?`recalé sur ${T.nObs} durée${T.nObs>1?'s':''} mesurée${T.nObs>1?'s':''}`:esc(pc.src)}</div></div>
+   <div><div class="lbl">${T.live?'Fin estimée':'Durée restante estimée'}</div><div class="v" style="font-size:${T.live?'1.25rem':'1.05rem'}">${fin}</div><div class="small muted">${sub}</div></div>`;
 }
-function bracket(a){const c=a.positionDiscussionCommune, i=a.positionDiscussionIdentique;const p=i||c;if(!p)return '';
-  const k=p==='Premier'?'dc-f':(p==='Dernier'?'dc-l':'dc-m');return `${k}${i?' id':''}`;}
-const ARTICLE_OF=a=>a.place||'';
 function rowHtml(a,i,ctx){
-  const g=groupOf(a), done=DONE(a.sort), fol=isFol(a,g), isCur=a.uid===S.cur, open=S.open.has(a.uid)||isCur&&!S.open.has('-'+a.uid);
-  let eta='';
-  if(!done&&ctx.firstTodo>=0&&i>=ctx.firstTodo){const k=i-ctx.firstTodo;const h=k/ctx.pc+ctx.off;eta=h<=0?'':(isLive()?hm(new Date(Date.now()+h*36e5)):dur(h));}
-  const sortChip=done?`<span class="chip s-${esc(a.sort.split(' ')[0])}">${esc(a.sort)}</span>`:(isCur?(inDebate()?'<span class="chip" style="background:var(--accent);color:#fff">En cours</span>':'<span class="chip" style="background:var(--accent-soft);color:var(--accent)">Prochain appelé</span>'):'');
-  const det=fiche(a.uid), nc=det&&det.cosList?det.cosList.length:((D.amd[a.uid]||[])[4]||0);
-  let h=`<article class="am${done?' done':''}${isCur?' cur':''}${fol?' fol':''}${open?' open':''}" data-uid="${esc(a.uid)}">
-    <div class="am-h" tabindex="0" role="button" aria-expanded="${open}"><span class="br ${bracket(a)}"></span><span class="n">n° ${esc(a.numero)}${a.rectification?'<span class="muted small"> rect.</span>':''}${a.estSousAmendement?'<span class="muted small"> ss-am.</span>':''}</span>
-    <span class="who"><b>${esc((a.auteur||{}).libelle)}</b>${gChip(g)}${nc?`<span class="cosn">+ ${nc} cosignataire${nc>1?'s':''}</span>`:''}${done?'':avChip(a)+votePill(a)}</span>
-    <span class="meta">${sortChip}<span class="eta">${eta}</span></span></div>`;
-  if(S.view==='compact'&&!open)return h+'</article>';
-  h+='<div class="am-b">';
-  if(!det){h+=`<div class="nofiche">Texte pas encore repris dans le dérouleur préchargé. <a href="https://www.assemblee-nationale.fr/dyn/17/amendements/${esc(a.uid)}" target="_blank" rel="noopener">Lire l'amendement sur le site de l'Assemblée</a></div></div></article>`;return h;}
-  const op=det._op!==undefined?det._op:(det._op=det.dispositif?opSummary(det.dispositif):''), ob=objetOf(det);
-  h+=`<div class="obj">${op?`<span class="op">${esc(op)}</span>`:''}${esc(ob||'Exposé sommaire non renseigné.')}</div>`;
-  const nCos=(det.cosList||[]).length, art=divLabel(det,a);
-  const doc=(cl)=>`<div class="doc${cl?' clamp':''}"><section><div class="dh">Dispositif <span>${esc(art)}</span></div><div class="dt">${dispHtml(det)}</div></section>
-    <section><div class="dh">Exposé sommaire</div><div class="dt">${det.expose?paraHtml(det.expose):'<p class="muted">Non renseigné.</p>'}</div></section></div>`;
-  if(!open){h+=`<div class="am-f">${cosChips(det)}<button class="lnk" data-open>Dispositif, exposé et article consolidé ▾</button></div></div></article>`;return h;}
-  const showCons=S.tab[a.uid]!=='nocons';
-  h+=doc(false);
-  h+=`<div class="am-f"><button class="${showCons?'pri':''}" data-cons>${showCons?'Masquer':'Voir'} ${a.sort==='Adopté'?'le texte consolidé':'l\'article tel que modifié'}</button>
-    ${nCos?`<details class="sig"><summary>${nCos} cosignataire${nCos>1?'s':''} ${cosChips(det)}</summary><p class="small">${esc(det.cosList.map(c=>c.l).join(', '))}</p></details>`:'<span class="small muted">Sans cosignataire</span>'}</div>`;
-  if(showCons)h+=`<div class="consbox"><div class="dh">${a.sort==='Adopté'?'Texte consolidé':'Si l\'amendement est adopté'}</div>${consHtml(a.uid,S.cv[a.uid]||'diff',a)}</div>`;
-  h+=`<div class="am-f"><button class="lnk" data-close>Replier ▴</button><a class="lnk" href="https://www.assemblee-nationale.fr/dyn/17/amendements/${esc(a.uid)}" target="_blank" rel="noopener">Fiche officielle ↗</a></div></div></article>`;
-  return h;
+  const g=groupOf(a), done=DONE(a.sort), fol=isFol(a,g)||S.stars.has(a.uid), isCur=a.uid===S.cur, det=fiche(a.uid), br=det?brief(det):'';
+  const sortChip=done?`<span class="chip s-${esc(a.sort.split(' ')[0])}">${esc(a.sort)}</span>`:(isCur?(inDebate()?'<span class="chip c-now">En discussion</span>':'<span class="chip c-next">Prochain appelé</span>'):avChip(a)+votePill(a));
+  const blk=T.blocks[a._b], bpos=blk&&blk.m.length>1?(blk.m[0]===i?'b-first':(blk.m[blk.m.length-1]===i?'b-last':'b-mid'))+' b-'+blk.kind:'';
+  return `<article class="am${done?' done':''}${isCur?' cur':''}${fol?' fol':''}${S.sel===a.uid&&!$('#drawer').hidden?' sel':''} ${bpos}" data-uid="${esc(a.uid)}" tabindex="0">
+    <button class="star" data-star aria-pressed="${S.stars.has(a.uid)}" title="${S.stars.has(a.uid)?'Ne plus suivre':'Suivre cet amendement'}">${S.stars.has(a.uid)?'★':'☆'}</button>
+    <span class="n">${esc(a.numero)}${a.estSousAmendement?'<sup title="sous-amendement">ss</sup>':''}</span>
+    <span class="who"><b>${esc(((a.auteur||{}).libelle||'').replace(/^(M\.|Mme)\s+/,''))}</b>${gChip(g)}</span>
+    <span class="br2" title="${esc(br||(det?objetOf(det):''))}">${br?esc(br):(det?`<span class="muted">${esc(objetOf(det).slice(0,120))}</span>`:'<span class="muted">Texte en cours de chargement</span>')}</span>
+    <span class="stt">${sortChip}</span>
+    <span class="tm">${etaHtml(a)}</span></article>`;
 }
 function renderList(){
   const curIdx=S.flat.findIndex(a=>a.uid===S.cur), ctx={pc:pace().v,off:dgOffsetH(),firstTodo:curIdx>=0?curIdx:S.flat.findIndex(a=>!DONE(a.sort))}, q=norm(S.q);
@@ -894,7 +1098,7 @@ function renderList(){
   let html='',lastPlace=null,shown=0; const pc={}; S.flat.forEach(a=>pc[a.place]=(pc[a.place]||0)+1);
   S.flat.forEach((a,i)=>{
     const g=groupOf(a), done=DONE(a.sort);
-    if(S.filter==='todo'&&done)return; if(S.filter==='done'&&!done)return; if(S.filter==='fol'&&!isFol(a,g))return;
+    if(S.filter==='todo'&&done)return; if(S.filter==='done'&&!done)return; if(S.filter==='fol'&&!isFol(a,g)&&!S.stars.has(a.uid))return;
     if(S.fg!==''&&String(g)!==S.fg)return;
     if(S.fa&&avisOf(a)!==S.fa)return;
     if(q&&!(norm(a.numero).includes(q)||norm((a.auteur||{}).libelle).includes(q)||norm(a.place).includes(q)||(q.length>=4&&fiche(a.uid)&&searchTxt(fiche(a.uid)).includes(q))))return;
@@ -904,7 +1108,7 @@ function renderList(){
   const why=S.filter==='done'&&!nDone?`Aucun amendement de ce texte n'a encore été examiné${S.org===AN?' en séance':''} : ils sont tous en attente.${st?` Prochaine réunion : ${st.t.slice(0,10)===parisNow().slice(0,10)?'aujourd\'hui':new Date(st.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${st.t.slice(11,16).replace(':','h')}.`:''} Les sorts apparaîtront ici en direct.`:(S.filter==='fol'&&!S.fol.length?'Vous ne suivez encore personne : ajoutez un député ou un groupe dans « Mes suivis ».':'Aucun amendement ne correspond.');
   document.querySelectorAll('[data-f]').forEach(b=>{const n={all:S.flat.length,todo:S.flat.length-nDone,done:nDone}[b.dataset.f];b.textContent=b.textContent.replace(/ \(\d+\)$/,'')+(n!=null?` (${n})`:'');});
   const stt=L.scrollTop;
-  L.innerHTML=(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?dgHtml():'')+(shown?html+(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?evHtml():''):`<div class="empty">${S.flat.length?why:'Pas d\'amendement publié pour ce texte.'}</div>`);
+  L.innerHTML=(S.filter==='all'&&!S.q&&S.fg===''&&!S.fa?stepsHtml():'')+(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?dgHtml():'')+(shown?html+(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?evHtml():''):`<div class="empty">${S.flat.length?why:'Pas d\'amendement publié pour ce texte.'}</div>`);
   L.scrollTop=stt;
   const tgt=S.cur||(S.flat.some(x=>DONE(x.sort))?(S.flat[ctx.firstTodo]||{}).uid:null), tk=S.ex+'|'+tgt;
   if($('#autoScroll').checked&&tgt&&tk!==S.lastCur){S.lastCur=tk;scrollToUid(tgt,!S.cur);}
@@ -984,7 +1188,7 @@ function renderLive(){
   let nx='';if(!live){const st=sitting(S.org);if(st.next){const d=st.next.t.slice(0,10),today=parisNow().slice(0,10);nx=` · prochaine réunion ${d===today?'aujourd\'hui':new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'})} à ${st.next.t.slice(11,16).replace(':','h')}`;}}
   $('#liveTxt').textContent=S.err?'Connexion à eLiasse impossible, nouvel essai…':(S.lastOk?`${live?'En direct':(S.org===AN?'Pas de séance en cours':'Pas de réunion en cours')+nx} · actualisé à ${S.lastOk.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}`:'Connexion…');
 }
-function render(){if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
+function render(){computeEta();if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
 
 const AF={f:'all',q:''};
 function kcls(e){if(e.s)return 'seance';if(/^Commission (permanente|spéciale|mixte)|^Commission$/.test(e.k))return 'com';if(/enquête|information|temporaire/i.test(e.k))return 'tmp';return 'oth';}
@@ -1157,21 +1361,15 @@ $('#selEx').onchange=e=>{S.ex=e.target.value;S.sel=null;refreshDer().catch(fail)
 $('#btnNow').onclick=()=>{const p=S.prochains.find(x=>x.uidOrgane===S.org&&x.uidAmendement);if(p){S.ex=p.uidExamen;$('#selEx').value=S.ex;}S.sel=null;S.lastCur=null;refreshDer().catch(fail);};
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{S.filter=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderList();});
 $('#q').oninput=e=>{S.q=e.target.value;renderList();};
-$('#list').onclick=e=>{const r=e.target.closest('.am');if(!r)return;const uid=r.dataset.uid, isCur=uid===S.cur;
-  const isOpen=r.classList.contains('open');
-  const setOpen=v=>{if(isCur){v?S.open.delete('-'+uid):S.open.add('-'+uid);} v?S.open.add(uid):S.open.delete(uid);};
-  const t=e.target.closest('[data-tab],[data-cv],[data-cons],[data-open],[data-close],a,summary');
-  if(t&&t.tagName==='SUMMARY')return;
-  if(t&&t.tagName==='A')return;
-  if(t&&t.dataset.tab){S.tab[uid]=t.dataset.tab;}
-  else if(t&&t.dataset.cv){S.cv[uid]=t.dataset.cv;}
-  else if(t&&t.hasAttribute('data-cons')){S.tab[uid]=S.tab[uid]==='nocons'?'':'nocons';}
-  else if(t&&t.hasAttribute('data-open'))setOpen(true);
-  else if(t&&t.hasAttribute('data-close'))setOpen(false);
-  else if(e.target.closest('.am-h'))setOpen(!isOpen);
-  else if(e.target.closest('.doc,.consbox,.sig'))return;
-  S.sel=uid;renderList();renderSide();};
-$('#list').onkeydown=e=>{if(e.key==='Enter'&&e.target.classList.contains('am-h'))e.target.click();};
+$('#list').onclick=e=>{
+  const sb=e.target.closest('[data-star]'); if(sb){const r=sb.closest('.am');toggleStar(r.dataset.uid);renderList();return;}
+  const r=e.target.closest('.am'); if(!r)return; if(e.target.closest('a,summary,.dg'))return; openDrawer(r.dataset.uid);};
+$('#drawer').onclick=e=>{const b=e.target.closest('[data-dw],[data-goam],[data-cv]'); if(!b)return;
+  if(b.dataset.cv){S.cv[S.sel]=b.dataset.cv;openDrawer(S.sel);return;}
+  if(b.dataset.goam){openDrawer(b.dataset.goam);return;}
+  const k=b.dataset.dw; if(k==='close')closeDrawer(); else if(k==='prev')stepDrawer(-1); else if(k==='next')stepDrawer(1); else if(k==='star'){toggleStar(S.sel);openDrawer(S.sel);renderList();}};
+document.addEventListener('keydown',e=>{if($('#drawer').hidden||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return; if(e.key==='Escape')closeDrawer(); else if(e.key==='ArrowRight')stepDrawer(1); else if(e.key==='ArrowLeft')stepDrawer(-1);});
+$('#list').onkeydown=e=>{if(e.key==='Enter'&&e.target.classList.contains('am'))openDrawer(e.target.dataset.uid);};
 $('#fG').innerHTML='<option value="">Tous les groupes</option>'+G.map((g,k)=>`<option value="${k}">${esc(g.abbr)} · ${esc(g.name)}</option>`).join('')+'<option value="gov">Gouvernement</option><option value="rap">Commission / rapporteur</option>';
 $('#fG').onchange=e=>{S.fg=e.target.value;renderList();};
 $('#fA').onchange=e=>{S.fa=e.target.value;renderList();};

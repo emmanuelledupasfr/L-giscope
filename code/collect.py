@@ -8,7 +8,7 @@ Toutes les 30 secondes :
   relevé précédent : l'événement a eu lieu entre les deux (« prev » → « t »). Rien n'est inventé ni extrapolé.
 - publie live.json : état courant + événements du jour, lu par l'application.
 """
-import json, os, subprocess, sys, time, urllib.request, datetime, zoneinfo
+import json, os, re, subprocess, sys, time, urllib.request, datetime, zoneinfo
 JAUNE = 'https://www.assemblee-nationale.fr/local/derouleur/derouleur.json'
 EL = 'https://eliasse.assemblee-nationale.fr/api-eliasse/'
 STEP = int(os.environ.get('STEP', '30'))
@@ -86,7 +86,7 @@ while True:
         if c != state['cur']:
             if c: log({'k': 'ligne', **c}); label = c['who']
             state['cur'] = c; changed.append('j')
-        steps = [[p['type'], p['lib']] for p in j['phases']]
+        steps = [[p['type'], re.sub(r'\s*\([^)]*\)\s*$', '', p['lib'])] for p in j['phases']]
         if steps != state['steps']:
             gone = [s for s in state['steps'] if s not in steps]
             for s in gone: log({'k': 'etape-close', 'phase': s[0], 'lib': s[1]})
