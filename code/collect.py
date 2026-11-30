@@ -74,7 +74,10 @@ while True:
     it += 1; changed = []; label = None; health = {}
     # 1) feuille jaune
     try:
-        j = slim(get(JAUNE)); health['jaune'] = 'ok'
+        j = slim(get(JAUNE + '?t=%d' % time.time())); health['jaune'] = 'ok'
+        if j['extract'] and j['extract'] < state.get('jextract', ''):  # copie périmée servie par un cache du site : ignorée
+            raise ValueError('copie en cache plus ancienne que la précédente (%s)' % j['extract'])
+        state['jextract'] = j['extract'] or state.get('jextract', '')
         key = json.dumps({k: v for k, v in j.items() if k != 'extract'}, sort_keys=True, ensure_ascii=False)
         if key != last_jkey:
             last_jkey = key
@@ -89,6 +92,7 @@ while True:
             for s in gone: log({'k': 'etape-close', 'phase': s[0], 'lib': s[1]})
             state['steps'] = steps; changed.append('j')
         health['jaune_extract'] = j['extract']
+    except ValueError as e: health['jaune'] = 'ok'; health['jaune_extract'] = state.get('jextract', '')
     except Exception as e: health['jaune'] = 'erreur'; errors['jaune'] = str(e)[:200]
     # 2) eLiasse : prochain à discuter par organe
     try:
