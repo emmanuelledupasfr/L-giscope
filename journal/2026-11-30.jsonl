@@ -368,3 +368,5 @@
 {"t": "2026-11-30T21:44:20", "prev": "2026-11-30T21:43:47", "k": "sort", "ex": "EXANR5L17PO838901B3495P0D1", "am": "AMANR5L17PO838901BTC3495P0D1N000022", "num": "22", "sort": "Rejeté"}
 {"t": "2026-11-30T21:44:52", "prev": "2026-11-30T21:44:20", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3496P0D1", "am": "AMANR5L17PO838901BTC3496P0D1N000027"}
 {"t": "2026-11-30T21:45:24", "prev": "2026-11-30T21:44:53", "k": "ligne", "type": "EXPLVOTE", "who": "M. Alexandre DUFOSSET", "grp": "Rassemblement National", "min": "", "am": "", "phase": "DA", "lib": "RENFORCER LES INTERDICTIONS DE DÉTENIR UN ANIMAL PAR LA CRÉATION D'UN FICHIER NATIONAL (scrutin public)", "bib": ""}
+{"t": "2026-11-30T21:48:05", "prev": "2026-11-30T21:47:34", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000595"}
+{"t": "2026-11-30T21:48:05", "prev": "2026-11-30T21:47:34", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000625", "num": "AS625", "sort": "Rejeté"}
