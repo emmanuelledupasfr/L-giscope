@@ -386,3 +386,4 @@
 {"t": "2026-11-30T21:59:56", "prev": "2026-11-30T21:59:25", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000249"}
 {"t": "2026-11-30T21:59:56", "prev": "2026-11-30T21:59:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000355", "num": "AS355", "sort": "Rejeté"}
 {"t": "2026-11-30T21:59:56", "prev": "2026-11-30T21:59:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000470", "num": "AS470", "sort": "Non soutenu"}
+{"t": "2026-11-30T22:01:00", "prev": "2026-11-30T22:00:30", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "FAVORISER LE TRAVAIL EN CONTINU ET EN JOURNÉE VIA LA COMMANDE PUBLIQUE", "bib": "3496"}
