@@ -348,6 +348,13 @@ header.band nav a[aria-current="page"]{background:#fff;color:#0d2654;opacity:1;b
 .tc-art .al{grid-template-columns:36px minmax(0,1fr)}
 ins.proj,del.proj{background:var(--warn-soft);color:var(--warn)}
 ins[title],del[title]{cursor:help}
+.hdr-r{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0;max-width:100%}
+.hdr-av{display:flex;gap:6px}
+.hdr-av button{background:#fff;color:#0d2654;border:0;border-radius:999px;padding:7px 14px;font-weight:700;font-size:.85rem;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hdr-av button:hover{background:#e8eefc}
+@media (max-width:640px){.hdr-r{width:100%}.hdr-av{width:100%}.hdr-av button{flex:1;padding:10px 12px;font-size:.95rem}
+  #player{left:8px;right:8px;bottom:8px;width:auto}.pl-c button{padding:8px 12px;font-size:.85rem}}
+.evh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:12px 16px;background:linear-gradient(90deg,var(--ok-soft),transparent)}
 /* grand écran (services de la séance, projection) */
 body.big{font-size:18.5px}
 body.big .side>.card:not(#force):not(#now){display:none}
@@ -374,7 +381,7 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
   <a class="brand" href="#derouleur" aria-label="Légiscope, accueil"><span class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b5fd9"/><stop offset="1" stop-color="#0f2a5c"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#lgbg)"/><circle cx="21.5" cy="21.5" r="13.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M31.5 31.5 39.5 39.5" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="12.05" cy="24.83" r="1.35" fill="#8fb3ff"/><circle cx="13.19" cy="21.70" r="1.35" fill="#8fb3ff"/><circle cx="15.33" cy="19.15" r="1.35" fill="#8fb3ff"/><circle cx="18.22" cy="17.48" r="1.35" fill="#ffffff"/><circle cx="21.50" cy="16.90" r="1.35" fill="#ffffff"/><circle cx="24.78" cy="17.48" r="1.35" fill="#ffffff"/><circle cx="27.67" cy="19.15" r="1.35" fill="#ff4d5e"/><circle cx="29.81" cy="21.70" r="1.35" fill="#ff4d5e"/><circle cx="30.95" cy="24.83" r="1.35" fill="#ff4d5e"/><circle cx="15.32" cy="24.84" r="1.25" fill="#8fb3ff"/><circle cx="16.97" cy="21.97" r="1.25" fill="#8fb3ff"/><circle cx="19.84" cy="20.32" r="1.25" fill="#ffffff"/><circle cx="23.16" cy="20.32" r="1.25" fill="#ffffff"/><circle cx="26.03" cy="21.97" r="1.25" fill="#ff4d5e"/><circle cx="27.68" cy="24.84" r="1.25" fill="#ff4d5e"/><rect x="19.3" y="25.3" width="4.4" height="2.4" rx="1.2" fill="#fff"/></svg></span>
     <span><span class="wm">Légiscope</span><small>Assemblée nationale · séance et commissions en direct</small></span></a>
   <nav aria-label="Vues"><a href="#derouleur" data-v="derouleur">Dérouleur</a><a href="#texte" data-v="texte">Texte consolidé</a><a href="#forces" data-v="forces">Rapports de force</a><a href="#agenda" data-v="agenda">Agenda</a><a href="#methode" data-v="methode">Méthode</a></nav>
-  <div class="live" title=""><span class="dot" id="dot"></span><span id="liveTxt">Connexion…</span></div>
+  <div class="hdr-r"><div class="live" title=""><span class="dot" id="dot"></span><span id="liveTxt">Connexion…</span></div><span class="hdr-av"><button data-play="audio" aria-label="Écouter la séance en direct">🔊 Écouter</button><button data-play="video" aria-label="Regarder la séance en direct">▶ Regarder</button></span></div>
 </div></header>
 
 <section id="v-derouleur">
@@ -484,12 +491,12 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796054062"></script>
-<script src="consolide.js?v=1796054062"></script>
-<script src="fiches.js?v=1796054062"></script>
-<script src="agenda.js?v=1796054062"></script>
-<script src="feuille.js?v=1796054062"></script>
-<script src="orateurs.js?v=1796054062"></script>
+<script src="data.js?v=1796054250"></script>
+<script src="consolide.js?v=1796054250"></script>
+<script src="fiches.js?v=1796054250"></script>
+<script src="agenda.js?v=1796054250"></script>
+<script src="feuille.js?v=1796054250"></script>
+<script src="orateurs.js?v=1796054250"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -729,6 +736,10 @@ function inDebate(){ // l'amendement « prochain à discuter » est-il réelleme
 function dgOffsetH(){const n=S.flat.filter(a=>DONE(a.sort)).length; if(n)return 0; const p=dgPlan(S.ex); if(!p)return 0;
   const st=isLive()?sitting(S.org).cur:null; if(!st)return p.total/60;
   const el=(Date.parse(parisNow()+':00Z')-Date.parse(st.t+':00Z'))/6e4; return Math.max(5,p.total-el)/60;}
+const EV_MIN=5; // explications de vote sur l'ensemble : 5’ par groupe au plus (usage du Règlement), Gouvernement et commission en sus
+function evPlan(exUid){const p=dgPlan(exUid); if(!p)return null; const n=p.gl.length; return {per:EV_MIN,n,total:n*EV_MIN+5};}
+function evHtml(){const e=evPlan(S.ex); if(!e)return ''; const rest=S.flat.filter(a=>!DONE(a.sort)).length, pc=pace().v, h=rest/pc+dgOffsetH();
+  return `<div class="dg ev"><div class="evh"><span class="lbl" style="color:inherit">Explications de vote et vote sur l'ensemble</span><span class="dgs">jusqu'à ${e.per}’ par groupe · ${dur(e.total/60).slice(1)} au plus${rest?` · vers ${isLive()?hm(new Date(Date.now()+h*36e5)):dur(h)}`:''}</span></div></div>`;}
 function dgHtml(){
   const p=dgPlan(S.ex); if(!p)return '';
   const started=S.flat.some(a=>DONE(a.sort))||!!S.cur, F=window.FEUILLE;
@@ -737,17 +748,17 @@ function dgHtml(){
     ${p.rows.map(r=>`<tr><td><b>${esc(r.who)}</b></td><td>${esc(r.name)||'<span class="muted">—</span>'}</td><td class="r num">${r.est?'≈ ':''}${r.min}’${r.est?'<span class="muted small"> non limité</span>':''}</td></tr>`).join('')}
     ${p.gl.map(r=>`<tr><td><span class="chip"><span class="sw" style="background:${G[r.g].color}"></span>${esc(G[r.g].abbr)}</span></td><td>${r.name?`${esc(r.name)} <span class="muted small">probable · ${r.n} amdt${r.n>1?'s':''}</span>`:'<span class="muted">non estimé</span>'}</td><td class="r num">${r.min}’</td></tr>`).join('')}</tbody>
     <tfoot><tr><td colspan="2"><b>Durée estimée de la discussion générale</b></td><td class="r num"><b>${dur(p.total/60).slice(1)}</b></td></tr></tfoot></table>
-    <p class="small muted" style="margin:8px 0 0">Temps fixés par la Conférence des présidents (feuille jaune de la Direction de la Séance du ${esc((F.edition||'').split('-').reverse().join('/'))}, séance du ${esc(dd)} · <a href="${esc(F.src)}" target="_blank" rel="noopener">PDF</a>). La liste nominative des orateurs inscrits n'est pas publiée en ligne : l'orateur indiqué est une estimation : le député du groupe qui a déposé le plus d'amendements sur le texte, en commission et en séance (rapporteurs exclus). Le temps du Gouvernement, non limité, est estimé à ${GOV_EST} minutes.</p>`;
+    <p class="small muted" style="margin:8px 0 0">Temps fixés par la Conférence des présidents (feuille jaune de la Direction de la Séance du ${esc((F.edition||'').split('-').reverse().join('/'))}, séance du ${esc(dd)} · <a href="${esc(F.src)}" target="_blank" rel="noopener">PDF</a>). La liste nominative des orateurs inscrits n'est pas publiée en ligne : l'orateur indiqué est une estimation : le député du groupe qui a déposé le plus d'amendements sur le texte, en commission et en séance (rapporteurs exclus). Le temps du Gouvernement, non limité, est estimé à ${GOV_EST} minutes. Les prises de parole sur chaque amendement (auteur, commission, Gouvernement, orateurs pour et contre) sont comprises dans le rythme d'examen. Les explications de vote sur l'ensemble sont comptées à la fin, au plus 5’ par groupe.</p>`;
   return `<details class="dg"${started?'':' open'}><summary><span class="lbl" style="color:inherit">Discussion générale</span><span class="dgs">${dur(p.total/60).slice(1)} estimées · ${p.gl.length} groupes${started?' · terminée':' · avant l\'examen des articles'}</span></summary>${body}</details>`;}
 
 // ---------- render ----------
 function renderStrip(){
   const n=S.flat.length, done=S.flat.filter(a=>DONE(a.sort)).length, ad=S.flat.filter(a=>a.sort==='Adopté').length;
-  const pc=pace(), rest=n-done, off=dgOffsetH(), fin=new Date(Date.now()+(rest/pc.v+off)*36e5);
+  const pc=pace(), rest=n-done, off=dgOffsetH()+(rest&&evPlan(S.ex)?evPlan(S.ex).total/60:0), fin=new Date(Date.now()+(rest/pc.v+off)*36e5);
   $('#strip').innerHTML=`<div><div class="lbl">Avancement</div><div class="v">${done}<span class="muted" style="font-size:.9rem"> / ${n}</span></div><div class="progress"><i style="width:${n?done/n*100:0}%"></i></div></div>
    <div><div class="lbl">Restants</div><div class="v">${rest}</div><div class="small muted">${ad} adopté${ad>1?'s':''} à ce stade</div></div>
    <div><div class="lbl">Rythme</div><div class="v">${pc.v.toFixed(0)}<span class="muted" style="font-size:.9rem"> /h</span></div><div class="small muted">${pc.src}</div></div>
-   <div><div class="lbl">${isLive()?'Fin estimée':'Durée estimée'}</div><div class="v">${!rest?'—':(isLive()?hm(fin):dur(rest/pc.v+off).slice(1))}</div><div class="small muted">${!rest?'texte terminé':(isLive()?'à ce rythme, sans pause':(off?'discussion générale comprise':'de discussion des amendements'))}</div></div>`;
+   <div><div class="lbl">${isLive()?'Fin estimée':'Durée estimée'}</div><div class="v">${!rest?'—':(isLive()?hm(fin):dur(rest/pc.v+off).slice(1))}</div><div class="small muted">${!rest?'texte terminé':(isLive()?(off?'discussion générale et explications de vote comprises':'à ce rythme, sans pause'):(off?'discussion générale et explications de vote comprises':'de discussion des amendements'))}</div></div>`;
 }
 function bracket(a){const c=a.positionDiscussionCommune, i=a.positionDiscussionIdentique;const p=i||c;if(!p)return '';
   const k=p==='Premier'?'dc-f':(p==='Dernier'?'dc-l':'dc-m');return `${k}${i?' id':''}`;}
@@ -795,7 +806,7 @@ function renderList(){
   const why=S.filter==='done'&&!nDone?`Aucun amendement de ce texte n'a encore été examiné${S.org===AN?' en séance':''} : ils sont tous en attente.${st?` Prochaine réunion : ${st.t.slice(0,10)===parisNow().slice(0,10)?'aujourd\'hui':new Date(st.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${st.t.slice(11,16).replace(':','h')}.`:''} Les sorts apparaîtront ici en direct.`:(S.filter==='fol'&&!S.fol.length?'Vous ne suivez encore personne : ajoutez un député ou un groupe dans « Mes suivis ».':'Aucun amendement ne correspond.');
   document.querySelectorAll('[data-f]').forEach(b=>{const n={all:S.flat.length,todo:S.flat.length-nDone,done:nDone}[b.dataset.f];b.textContent=b.textContent.replace(/ \(\d+\)$/,'')+(n!=null?` (${n})`:'');});
   const stt=L.scrollTop;
-  L.innerHTML=(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?dgHtml():'')+(shown?html:`<div class="empty">${S.flat.length?why:'Pas d\'amendement publié pour ce texte.'}</div>`);
+  L.innerHTML=(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?dgHtml():'')+(shown?html+(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?evHtml():''):`<div class="empty">${S.flat.length?why:'Pas d\'amendement publié pour ce texte.'}</div>`);
   L.scrollTop=stt;
   const tgt=S.cur||(S.flat.some(x=>DONE(x.sort))?(S.flat[ctx.firstTodo]||{}).uid:null), tk=S.ex+'|'+tgt;
   if($('#autoScroll').checked&&tgt&&tk!==S.lastCur){S.lastCur=tk;scrollToUid(tgt,!S.cur);}
@@ -1125,6 +1136,7 @@ async function play(mode){
     await v.play();
   }catch(e){plFail(e&&e.name==='NotAllowedError'?'Cliquez sur la vidéo pour lancer la lecture.':'Pas de retransmission en ce moment, ou flux inaccessible.');}
 }
+document.querySelectorAll('.hdr-av [data-play]').forEach(b=>b.onclick=()=>play(b.dataset.play));
 $('#video').onclick=e=>{const b=e.target.closest('[data-play]');if(b){play(b.dataset.play);return;}
   const a=e.target.closest('a[data-pop]');if(a){const w=window.open(a.href,'an_direct_'+a.dataset.pop,'popup=yes,width=720,height=460');if(w)e.preventDefault();}};
 document.querySelectorAll('[data-pm]').forEach(b=>b.onclick=()=>plMode(b.dataset.pm));
