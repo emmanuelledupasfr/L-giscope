@@ -438,3 +438,5 @@
 {"t": "2026-11-30T22:49:17", "prev": "2026-11-30T22:48:47", "k": "ligne", "type": "INSCRITDG", "who": "M. Philippe FAIT", "grp": "Horizons & Indépendants", "min": "5", "am": "", "phase": "DG", "lib": "FAVORISER LE TRAVAIL EN CONTINU ET EN JOURNÉE VIA LA COMMANDE PUBLIQUE", "bib": "3496"}
 {"t": "2026-11-30T22:49:51", "prev": "2026-11-30T22:49:19", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000909"}
 {"t": "2026-11-30T22:49:51", "prev": "2026-11-30T22:49:19", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000542", "num": "AS542", "sort": "Rejeté"}
+{"t": "2026-11-30T22:50:55", "prev": "2026-11-30T22:50:25", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000437"}
+{"t": "2026-11-30T22:50:56", "prev": "2026-11-30T22:50:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000909", "num": "AS909", "sort": "Adopté"}
