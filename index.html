@@ -313,6 +313,14 @@ header.band nav a:hover{opacity:1;background:rgba(255,255,255,.08)}
 .dgt .r{text-align:right;white-space:nowrap}
 .dgt tfoot td{border-bottom:0;padding-top:10px}
 .dg>p{padding-bottom:12px}
+.fil .fresh{font-size:.78rem;color:var(--muted);margin-top:4px}.fil .fresh.stale{color:var(--warn);font-weight:600}
+.fil-l{list-style:none;margin:8px 0 0;padding:0;max-height:340px;overflow:auto}
+.fil-l li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:.86rem;align-items:baseline}
+.fil-l li[data-goam]{cursor:pointer}.fil-l li[data-goam]:hover{background:var(--accent-soft)}
+.fil-l time{font-variant-numeric:tabular-nums;font-weight:700;color:var(--fg);font-size:.8rem;white-space:nowrap}
+.fil-l time.approx{color:var(--warn);font-weight:600}
+.fil-l .ev-ok span b{color:var(--ok)}.fil-l .ev-ko span b{color:var(--ko)}.fil-l .ev-spk time{color:#e1000f}
+
 .dg.live summary{background:linear-gradient(90deg,rgba(225,0,15,.10),transparent)}
 .dgt .jsec td{font-size:.68rem;text-transform:uppercase;letter-spacing:.07em;color:var(--accent);font-weight:700;padding-top:12px}
 .dgt .jlib td{font-size:.68rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);padding-top:10px}
@@ -425,6 +433,7 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
         <div class="btns" style="margin-top:0"><button class="pri" data-play="audio">🔊 Écouter</button><button class="pri" data-play="video">▶ Regarder</button></div>
         <div class="small muted">Lecture du flux de l'hémicycle dans la page. Si le flux ne répond pas (hors séance, ou blocage du site de l'Assemblée) : <a href="https://videos.assemblee-nationale.fr/direct.php" target="_blank" rel="noopener" data-pop="an">portail vidéo</a> · <a href="https://lcp.fr/la-chaine/regarder-lcp-assemblee-nationale-174335" target="_blank" rel="noopener" data-pop="lcp">LCP</a></div>
       </div>
+      <div class="card fil" id="fil" hidden></div>
       <div class="card now" id="now"><div class="lbl">En discussion</div><div class="empty">Aucun amendement en discussion pour l'instant.</div></div>
       <div class="card force" id="force"></div>
       <div class="card follow press" id="pressSide"><div class="lbl">Dans la presse</div><div class="small muted">Chargement…</div></div>
@@ -502,12 +511,12 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796054665"></script>
-<script src="consolide.js?v=1796054665"></script>
-<script src="fiches.js?v=1796054665"></script>
-<script src="agenda.js?v=1796054665"></script>
-<script src="feuille.js?v=1796054665"></script>
-<script src="orateurs.js?v=1796054665"></script>
+<script src="data.js?v=1796054944"></script>
+<script src="consolide.js?v=1796054944"></script>
+<script src="fiches.js?v=1796054944"></script>
+<script src="agenda.js?v=1796054944"></script>
+<script src="feuille.js?v=1796054944"></script>
+<script src="orateurs.js?v=1796054944"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -810,6 +819,36 @@ function jBanner(){ // orateur à la tribune, s'il s'agit d'une prise de parole 
   const b=(J.d.phases.find(p=>p.lib===c.p.lib&&p.l.some(l=>l.b))||{l:[]}).l.find(l=>l.b), ex=b?S.examens.find(x=>x.organeRef===AN&&bib(x.texte.bibard)===bib(b.b)):null;
   return {c,ex,nm:spkName(c.l).nm};}
 
+
+// ---------- collecteur : fil de la séance et fraîcheur ----------
+const LV={d:null};
+async function loadLive(){try{const r=await fetch('live.json?t='+Date.now(),{cache:'no-store'});if(r.ok)LV.d=await r.json();}catch(e){}}
+const tsMs=t=>Date.parse(t+'+01:00');
+function ago(t){const m=Math.round((Date.now()-tsMs(t))/6e4);return m<1?'à l\'instant':(m<60?`il y a ${m} min`:`il y a ${Math.floor(m/60)} h ${String(m%60).padStart(2,'0')}`);}
+function liveStale(){ // le collecteur relève toutes les 30 s et publie au moins toutes les 5 min : au-delà de 8 min, les données sont périmées
+  if(!LV.d)return null; return Date.now()-tsMs(LV.d.seen)>8*6e4;}
+const hhmm=t=>t.slice(11,16).replace(':','h');
+function evWhen(e){if(!e.prev||e.prev.slice(0,10)!==e.t.slice(0,10))return {txt:hhmm(e.t),exact:false,tip:'Heure de détection (relevé précédent inconnu)'};
+  const gap=(tsMs(e.t)-tsMs(e.prev))/1e3; return gap<=90?{txt:hhmm(e.t),exact:true,tip:`Observé entre ${e.prev.slice(11)} et ${e.t.slice(11)}`}:{txt:`${hhmm(e.prev)}–${hhmm(e.t)}`,exact:false,tip:'Changement survenu pendant une interruption du relevé : heure déduite, non mesurée'};}
+function evHtmlLine(e){const w=evWhen(e); let what='',cls='';
+  if(e.k==='ligne'){ if(e.type==='ADT'){const a=S.flat.find(x=>x.uid===e.am);what=`Amendement ${a?'n° '+esc(a.numero):''} appelé <span class="muted">(feuille jaune)</span>`;cls='am';}
+    else{const k=gIdx(e.grp);what=`<b>${esc(spkName({t:e.type,l:e.who}).nm)}</b>${k>=0?` <span class="chip"><span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)}</span>`:''} à la tribune <span class="muted">· ${esc((PHL[e.phase]||e.phase||'').toLowerCase())}</span>`;cls='spk';}}
+  else if(e.k==='sort'){what=`N° ${esc(e.num)} : <b>${esc(e.sort.toLowerCase())}</b>`;cls=/Adopt/.test(e.sort)?'ok':'ko';}
+  else if(e.k==='appel'){const a=S.flat.find(x=>x.uid===e.am);if(!a)return '';what=`N° ${esc(a.numero)} appelé`;cls='am';}
+  else if(e.k==='etape-close'){what=`Fin : ${esc((PHL[e.phase]||e.phase).toLowerCase())} <span class="muted">· ${esc(cap(e.lib))}</span>`;cls='step';}
+  else return '';
+  return `<li class="ev-${cls}"${e.am?` data-goam="${esc(e.am)}"`:''}><time title="${esc(w.tip)}" class="${w.exact?'':'approx'}">${w.txt}</time><span>${what}</span></li>`;}
+const cap=t=>{t=String(t||'').toLowerCase();return t.charAt(0).toUpperCase()+t.slice(1);};
+function renderFil(){const box=$('#fil'); if(!box)return; const d=LV.d; if(!d||!d.events){box.hidden=true;return;}
+  const ex=S.examens.find(x=>x.uid===S.ex), b=ex?bib(ex.texte.bibard):'';
+  const evs=d.events.filter(e=>e.t.slice(0,10)===parisNow().slice(0,10)).filter(e=>S.org===AN?(e.k==='ligne'||e.k==='etape-close'||e.ex===S.ex||(e.k==='appel'&&e.org===AN)):(e.ex===S.ex||(e.k==='appel'&&e.org===S.org)));
+  const items=evs.slice().reverse().map(evHtmlLine).filter(Boolean).slice(0,30);
+  box.hidden=false; const st=liveStale();
+  box.innerHTML=`<div class="lbl">Fil de la séance${items.length?` <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:500">· ${items.length} événement${items.length>1?'s':''} aujourd'hui</span>`:''}</div>
+   <div class="fresh${st?' stale':''}">${st?'⚠ ':''}Relevé ${st?'interrompu depuis':'automatique'} ${esc(ago(d.seen))} (${esc(d.seen.slice(11,16).replace(':','h'))})${d.health&&d.health.jaune_extract?` · feuille jaune de ${esc(hhmm(d.health.jaune_extract))}`:''}</div>
+   ${items.length?`<ol class="fil-l">${items.join('')}</ol>`:'<div class="small muted" style="margin-top:8px">Aucun événement relevé aujourd\'hui pour cette séance.</div>'}
+   <div class="small muted" style="margin-top:8px">Heures relevées toutes les 30 secondes. Une plage (17h02–17h20) signale un changement survenu pendant une interruption du relevé.</div>`;}
+
 // ---------- render ----------
 function renderStrip(){
   const n=S.flat.length, done=S.flat.filter(a=>DONE(a.sort)).length, ad=S.flat.filter(a=>a.sort==='Adopté').length;
@@ -945,7 +984,7 @@ function renderLive(){
   let nx='';if(!live){const st=sitting(S.org);if(st.next){const d=st.next.t.slice(0,10),today=parisNow().slice(0,10);nx=` · prochaine réunion ${d===today?'aujourd\'hui':new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'})} à ${st.next.t.slice(11,16).replace(':','h')}`;}}
   $('#liveTxt').textContent=S.err?'Connexion à eLiasse impossible, nouvel essai…':(S.lastOk?`${live?'En direct':(S.org===AN?'Pas de séance en cours':'Pas de réunion en cours')+nx} · actualisé à ${S.lastOk.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}`:'Connexion…');
 }
-function render(){if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
+function render(){if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
 
 const AF={f:'all',q:''};
 function kcls(e){if(e.s)return 'seance';if(/^Commission (permanente|spéciale|mixte)|^Commission$/.test(e.k))return 'com';if(/enquête|information|temporaire/i.test(e.k))return 'tmp';return 'oth';}
@@ -1210,9 +1249,10 @@ $('#dataAsOf').textContent=`Données ouvertes : scrutins jusqu'au ${D.asof.split
 {const fb=(window.FICHES||{}).built||'';const t=fb?`${fb.slice(8,10)}/${fb.slice(5,7)} à ${fb.slice(11,16).replace(':','h')}`:'';$('#dataAsOf').textContent+=t?` Texte des amendements préchargé le ${t} (UTC).`:'';
  document.querySelector('footer .inner').insertAdjacentHTML('beforeend',`<br>En direct toutes les 30 s : ordre d'appel, amendement en cours, sorts. Figés : texte des amendements (${t||'—'} UTC), avis probables et modèle de présence (${D.built.split('-').reverse().join('/')}).`);}
 route();renderAgenda();
-(async()=>{try{await loadJaune();await refreshMeta();await refreshDer();}catch(e){fail(e);$('#list').innerHTML='<div class="empty">eLiasse ne répond pas. La page réessaie toutes les 30 secondes.</div>';}})();
-let tick=0;setInterval(async()=>{if(document.hidden)return;tick++;try{await loadJaune();if(tick%10===0)await refreshMeta();await refreshDer();}catch(e){fail(e);}},30000);
-setInterval(renderLive,5000);
+(async()=>{try{await Promise.all([loadJaune(),loadLive()]);await refreshMeta();await refreshDer();}catch(e){fail(e);$('#list').innerHTML='<div class="empty">eLiasse ne répond pas. La page réessaie toutes les 30 secondes.</div>';}})();
+let tick=0;setInterval(async()=>{if(document.hidden)return;tick++;try{await Promise.all([loadJaune(),loadLive()]);if(tick%10===0)await refreshMeta();await refreshDer();}catch(e){fail(e);}},30000);
+setInterval(()=>{renderLive();renderFil();},15000);
+$('#fil').onclick=e=>{const b=e.target.closest('[data-goam]');if(!b)return;const a=S.flat.find(x=>x.uid===b.dataset.goam);if(!a)return;S.sel=a.uid;S.open.add(a.uid);renderList();renderSide();scrollToUid(a.uid);};
 </script>
 </body>
 </html>

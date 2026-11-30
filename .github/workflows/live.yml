@@ -1,6 +1,6 @@
-# Recopie en continu la feuille jaune de la séance (orateurs inscrits, orateur à la tribune) dans jaune.json.
+# Collecteur continu : feuille jaune (orateurs, ligne en cours), appels et sorts eLiasse, journal horodaté.
 # Chaque exécution tourne en boucle près de 6 heures ; une nouvelle prend le relais (une seule à la fois).
-name: Feuille jaune en direct
+name: Collecteur en direct
 on:
   schedule: [{cron: '*/30 7-22 * * 1-5'}]
   workflow_dispatch:
@@ -15,5 +15,5 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: |
-          git config user.name "feuille-jaune-bot"; git config user.email "actions@users.noreply.github.com"
-          python code/live_jaune.py
+          git config user.name "collecteur-bot"; git config user.email "actions@users.noreply.github.com"
+          python code/collect.py
