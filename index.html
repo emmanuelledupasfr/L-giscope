@@ -313,6 +313,15 @@ header.band nav a:hover{opacity:1;background:rgba(255,255,255,.08)}
 .dgt .r{text-align:right;white-space:nowrap}
 .dgt tfoot td{border-bottom:0;padding-top:10px}
 .dg>p{padding-bottom:12px}
+.dg.live summary{background:linear-gradient(90deg,rgba(225,0,15,.10),transparent)}
+.dgt .jsec td{font-size:.68rem;text-transform:uppercase;letter-spacing:.07em;color:var(--accent);font-weight:700;padding-top:12px}
+.dgt .jlib td{font-size:.68rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);padding-top:10px}
+.dgt tr.j-done td{opacity:.55}
+.dgt tr.j-now td{background:rgba(225,0,15,.07)}
+.dgt tr.j-now td:first-child{box-shadow:inset 3px 0 0 #e1000f}
+.tribune{display:inline-flex;align-items:center;gap:5px;margin-right:8px;font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#e1000f}
+.tribune-s{color:#e1000f;font-weight:700;display:inline-flex;align-items:center;gap:5px}
+.dgt tr.j-done td:first-child .muted{margin-right:8px}
 #player{position:fixed;right:16px;bottom:16px;z-index:50;width:min(420px,calc(100vw - 32px));background:#0b1b3a;color:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.35);overflow:hidden}
 #player video{display:block;width:100%;aspect-ratio:16/9;background:#000}
 #player[data-mode="audio"] video{height:0;aspect-ratio:auto}
@@ -493,12 +502,12 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796054322"></script>
-<script src="consolide.js?v=1796054322"></script>
-<script src="fiches.js?v=1796054322"></script>
-<script src="agenda.js?v=1796054322"></script>
-<script src="feuille.js?v=1796054322"></script>
-<script src="orateurs.js?v=1796054322"></script>
+<script src="data.js?v=1796054665"></script>
+<script src="consolide.js?v=1796054665"></script>
+<script src="fiches.js?v=1796054665"></script>
+<script src="agenda.js?v=1796054665"></script>
+<script src="feuille.js?v=1796054665"></script>
+<script src="orateurs.js?v=1796054665"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -741,14 +750,15 @@ function dgPlan(exUid){
   return {it,rows,gl,total};}
 function inDebate(){ // l'amendement « prochain à discuter » est-il réellement en discussion ? (sinon : discussion générale en cours ou à venir)
   return !!S.cur&&(S.flat.some(a=>DONE(a.sort))||S.events.length>0);}
-function dgOffsetH(){const n=S.flat.filter(a=>DONE(a.sort)).length; if(n)return 0; const p=dgPlan(S.ex); if(!p)return 0;
+function dgOffsetH(){const n=S.flat.filter(a=>DONE(a.sort)).length; if(n)return 0; const jr=jRemainH(S.ex); if(jr!=null)return jr; const p=dgPlan(S.ex); if(!p)return 0;
   const st=isLive()?sitting(S.org).cur:null; if(!st)return p.total/60;
   const el=(Date.parse(parisNow()+':00Z')-Date.parse(st.t+':00Z'))/6e4; return Math.max(5,p.total-el)/60;}
 const EV_MIN=5; // explications de vote sur l'ensemble : 5’ par groupe au plus (usage du Règlement), Gouvernement et commission en sus
 function evPlan(exUid){const p=dgPlan(exUid); if(!p)return null; const n=p.gl.length; return {per:EV_MIN,n,total:n*EV_MIN+5};}
-function evHtml(){const e=evPlan(S.ex); if(!e)return ''; const rest=S.flat.filter(a=>!DONE(a.sort)).length, pc=pace().v, h=rest/pc+dgOffsetH();
-  return `<div class="dg ev"><div class="evh"><span class="lbl" style="color:inherit">Explications de vote et vote sur l'ensemble</span><span class="dgs">jusqu'à ${e.per}’ par groupe · ${dur(e.total/60).slice(1)} au plus${rest?` · vers ${isLive()?hm(new Date(Date.now()+h*36e5)):dur(h)}`:''}</span></div></div>`;}
+function evHtml(){const jx=jEvHtml(); const e=evPlan(S.ex); if(!e)return jx; const rest=S.flat.filter(a=>!DONE(a.sort)).length, pc=pace().v, h=rest/pc+dgOffsetH();
+  return jx+`<div class="dg ev"><div class="evh"><span class="lbl" style="color:inherit">Explications de vote et vote sur l'ensemble</span><span class="dgs">jusqu'à ${e.per}’ par groupe · ${dur(e.total/60).slice(1)} au plus${rest?` · vers ${isLive()?hm(new Date(Date.now()+h*36e5)):dur(h)}`:''}</span></div></div>`;}
 function dgHtml(){
+  const jh=jDgHtml(); if(jh)return jh;
   const p=dgPlan(S.ex); if(!p)return '';
   const started=S.flat.some(a=>DONE(a.sort))||!!S.cur, F=window.FEUILLE;
   const dd=p.it.date.split('-').reverse().join('/');
@@ -758,6 +768,47 @@ function dgHtml(){
     <tfoot><tr><td colspan="2"><b>Durée estimée de la discussion générale</b></td><td class="r num"><b>${dur(p.total/60).slice(1)}</b></td></tr></tfoot></table>
     <p class="small muted" style="margin:8px 0 0">Temps fixés par la Conférence des présidents (feuille jaune de la Direction de la Séance du ${esc((F.edition||'').split('-').reverse().join('/'))}, séance du ${esc(dd)} · <a href="${esc(F.src)}" target="_blank" rel="noopener">PDF</a>). La liste nominative des orateurs inscrits n'est pas publiée en ligne : l'orateur indiqué est une estimation : le député du groupe qui a déposé le plus d'amendements sur le texte, en commission et en séance (rapporteurs exclus). Le temps du Gouvernement, non limité, est estimé à ${GOV_EST} minutes. Les prises de parole sur chaque amendement (auteur, commission, Gouvernement, orateurs pour et contre) sont comprises dans le rythme d'examen. Les explications de vote sur l'ensemble sont comptées à la fin, au plus 5’ par groupe.</p>`;
   return `<details class="dg"${started?'':' open'}><summary><span class="lbl" style="color:inherit">Discussion générale</span><span class="dgs">${dur(p.total/60).slice(1)} estimées · ${p.gl.length} groupes${started?' · terminée':' · avant l\'examen des articles'}</span></summary>${body}</details>`;}
+
+// ---------- feuille jaune en direct (orateurs inscrits, orateur à la tribune) ----------
+const J={d:null,at:0};
+async function loadJaune(){try{const r=await fetch('jaune.json?t='+Date.now(),{cache:'no-store'});if(r.ok){J.d=await r.json();J.at=Date.now();}}catch(e){}}
+const PHL={DG:'Discussion générale',DA:'Discussion des articles',EV:'Explications de vote',MR:'Motion de rejet préalable',MRP:'Motion de rejet préalable',MOTION:'Motion'};
+const SPK=l=>l.t!=='LIBRE'&&l.t!=='ARTICLE'&&l.t!=='ADT';
+const bib=s=>String(s||'').replace(/\D/g,'');
+function jFresh(){if(!J.d||!J.d.seen)return false;const t=Date.parse(J.d.seen+'+01:00');return Date.now()-t<14*36e5&&J.d.seen.slice(0,10)===parisNow().slice(0,10);}
+function jFor(exUid){ // phases de la feuille jaune pour ce texte (repérées par le numéro du texte sur les lignes d'amendements)
+  const ex=S.examens.find(x=>x.uid===exUid); if(!J.d||!ex||ex.organeRef!==AN)return null;
+  const b=bib(ex.texte.bibard), libs=new Set(J.d.phases.filter(p=>p.l.some(l=>bib(l.b)===b)).map(p=>p.lib));
+  if(!libs.size)return null; const ph=J.d.phases.map((p,i)=>({...p,i})).filter(p=>libs.has(p.lib));
+  return {ph,talk:ph.filter(p=>p.type!=='DA'&&p.l.some(SPK))};}
+function jCur(){ // ligne en cours d'après la Direction de la séance : dernière ligne surlignée
+  if(!J.d)return null; let c=null; J.d.phases.forEach((p,i)=>p.l.forEach((l,k)=>{if(l.h&&l.t!=='LIBRE')c={p,i,k,l};})); return c;}
+function gIdx(name){const n=norm(name||'');return G.findIndex(g=>norm(g.name)===n);}
+function spkName(l){if(l.t==='INTERVGVT')return {nm:'Gouvernement',role:''};const m=l.l.split(/,\s*/);return {nm:m[0],role:m.slice(1).join(', ')};}
+function spkChip(l){const k=gIdx(l.g);return k>=0?`<span class="chip"><span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)}</span>`:(l.g?`<span class="muted small">${esc(l.g)}</span>`:'');}
+const ROLE=r=>r.replace(/\brap\.\s*/,'rapporteur, ').replace(/\bpdt\b\.?\s*/,'président, ').replace(/\bcion\b/,'commission').replace(/aff\. éco/,'affaires économiques').replace(/aff\. soc/,'affaires sociales').replace(/, $/,'');
+// état de chaque ligne de parole : fait / en cours / à venir
+function jState(j){const c=jCur(); const pos=c?[c.i,c.k]:null;
+  return (p,k)=>{if(!pos||!jFresh())return 'todo'; if(p.i<pos[0]||(p.i===pos[0]&&k<pos[1]))return 'done'; if(p.i===pos[0]&&k===pos[1])return 'now'; return 'todo';};}
+function jMin(l){return l.m?+l.m:(l.t==='INTERVGVT'?GOV_EST:5);}
+function jRemainH(exUid){const j=jFor(exUid); if(!j)return null; const st=jState(j); let m=0;
+  j.talk.filter(p=>p.type==='DG').forEach(p=>p.l.forEach((l,k)=>{if(!SPK(l))return;const s=st(p,k);if(s==='todo')m+=jMin(l);else if(s==='now')m+=jMin(l)/2;}));return m/60;}
+function jTable(j,types){const st=jState(j); const ph=j.talk.filter(p=>types(p.type)); if(!ph.length)return null; let tot=0,n=0,now=null;
+  const rows=ph.map(p=>`${ph.length>1||p.type!=='DG'?`<tr class="jsec"><td colspan="3">${esc(PHL[p.type]||p.type)}</td></tr>`:''}`+p.l.map((l,k)=>{
+    if(l.t==='LIBRE')return `<tr class="jlib"><td colspan="3">${esc(l.l.replace(/\s*:\s*$/,''))}</td></tr>`;
+    if(!SPK(l))return ''; const s=st(p,k), {nm,role}=spkName(l); tot+=jMin(l); n++; if(s==='now')now={l,nm};
+    return `<tr class="j-${s}"><td>${s==='now'?'<span class="tribune"><span class="dot on"></span>À la tribune</span>':(s==='done'?'<span class="muted small">✓ intervenu</span>':'')}<b>${esc(nm)}</b>${role?`<div class="muted small">${esc(ROLE(role))}</div>`:''}</td><td>${l.t==='INTERVGVT'?'<span class="muted small">ministre</span>':spkChip(l)}</td><td class="r num">${l.m?esc(l.m)+'’':`≈ ${GOV_EST}’<span class="muted small"> non limité</span>`}</td></tr>`;}).join('')).join('');
+  return {n,tot,now,html:`<table class="dgt"><thead><tr><th>Orateur</th><th>Groupe</th><th class="r">Temps</th></tr></thead><tbody>${rows}</tbody><tfoot><tr><td colspan="2"><b>Durée prévue</b></td><td class="r num"><b>${dur(tot/60).slice(1)}</b></td></tr></tfoot></table>`};}
+function jNote(){const d=J.d; return `<p class="small muted" style="margin:8px 0 0">Liste officielle des orateurs inscrits, d'après la <a href="https://www.assemblee-nationale.fr/dyn/seance-publique/derouleur" target="_blank" rel="noopener">feuille jaune de la Direction de la séance</a>${d&&d.seen?`, relevée à ${esc(d.seen.slice(11,16).replace(':','h'))}${d.seen.slice(0,10)!==parisNow().slice(0,10)?' le '+esc(d.seen.slice(0,10).split('-').reverse().join('/')):''}`:''}. L'orateur à la tribune est celui que la séance signale en direct ; la mise à jour arrive ici en une à trois minutes. Le temps du Gouvernement, non limité, est estimé à ${GOV_EST} minutes.</p>`;}
+function jDgHtml(){const j=jFor(S.ex); if(!j)return ''; const t=jTable(j,x=>x==='DG'); if(!t)return '';
+  const started=S.flat.some(a=>DONE(a.sort)), live=!!t.now;
+  return `<details class="dg${live?' live':''}"${started&&!live?'':' open'}><summary><span class="lbl" style="color:inherit">Discussion générale</span><span class="dgs">${t.n} orateurs inscrits · ${dur(t.tot/60).slice(1)} prévues${live?` · <span class="tribune-s"><span class="dot on"></span>${esc(t.now.nm)} à la tribune</span>`:(started?' · terminée':'')}</span></summary>${t.html}${jNote()}</details>`;}
+function jEvHtml(){const j=jFor(S.ex); if(!j)return ''; const t=jTable(j,x=>x!=='DG'); if(!t)return '';
+  return `<details class="dg${t.now?' live':''}" open><summary><span class="lbl" style="color:inherit">Autres prises de parole inscrites</span><span class="dgs">${t.n} orateurs · ${dur(t.tot/60).slice(1)}${t.now?` · <span class="tribune-s"><span class="dot on"></span>${esc(t.now.nm)} à la tribune</span>`:''}</span></summary>${t.html}</details>`;}
+function jBanner(){ // orateur à la tribune, s'il s'agit d'une prise de parole (pas d'un amendement)
+  const c=jCur(); if(!c||!SPK(c.l)||!jFresh()||!sitting(AN).cur)return null;
+  const b=(J.d.phases.find(p=>p.lib===c.p.lib&&p.l.some(l=>l.b))||{l:[]}).l.find(l=>l.b), ex=b?S.examens.find(x=>x.organeRef===AN&&bib(x.texte.bibard)===bib(b.b)):null;
+  return {c,ex,nm:spkName(c.l).nm};}
 
 // ---------- render ----------
 function renderStrip(){
@@ -1107,6 +1158,10 @@ function fail(e){S.err=e;renderLive();}
 function renderBanner(){
   const b=$('#banner'), live=isLive(), a=S.flat.find(x=>x.uid===S.cur), st=sitting(S.org), ex=S.examens.find(x=>x.uid===S.ex);
   b.classList.toggle('on',!!(live&&a));
+  const jb=jBanner();
+  if(jb&&!(live&&a&&inDebate())){b.classList.add('on');const k=gIdx(jb.c.l.g),role=spkName(jb.c.l).role;
+    b.innerHTML=`<span class="st"><span class="dot on"></span>À la tribune</span><span class="bt"><b>${esc(jb.nm)}</b>${k>=0?` · ${esc(G[k].abbr)}`:''}${role?` · ${esc(ROLE(role))}`:''} · ${esc((PHL[jb.c.p.type]||jb.c.p.type).toLowerCase())}${jb.c.l.m?` · ${esc(jb.c.l.m)} min`:''}${jb.ex&&jb.ex.uid!==S.ex?` · ${esc(jb.ex.texte.libelle.slice(0,90))}`:''}</span>${jb.ex&&jb.ex.uid!==S.ex?'<button id="bGo">Afficher ce texte</button>':''}`;
+    const bg=$('#bGo'); if(bg)bg.onclick=()=>{S.org=AN;S.ex=jb.ex.uid;S.sel=null;S.lastCur=null;$('#selOrg').value=S.org;fillEx();$('#selEx').value=S.ex;refreshDer().catch(fail);};return;}
   if(live&&a){b.innerHTML=`<span class="st"><span class="dot on"></span>${S.org===AN?'En séance':'En réunion'}</span><span class="bt">${inDebate()?`Amendement <b>n° ${esc(a.numero)}</b> en discussion · `:`${dgPlan(S.ex)?'Discussion générale en cours ou à venir · ':''}premier amendement appelé : <b>n° ${esc(a.numero)}</b> · `}${esc(a.place)} · ${esc((a.auteur||{}).libelle)}</span><button id="bGo">Afficher</button>`;$('#bGo').onclick=()=>{S.lastCur=null;scrollToUid(a.uid);};return;}
   const nx=st.next, today=parisNow().slice(0,10);
   const when=nx?`${nx.t.slice(0,10)===today?'aujourd\'hui':new Date(nx.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${nx.t.slice(11,16).replace(':','h')}`:'';
@@ -1155,8 +1210,8 @@ $('#dataAsOf').textContent=`Données ouvertes : scrutins jusqu'au ${D.asof.split
 {const fb=(window.FICHES||{}).built||'';const t=fb?`${fb.slice(8,10)}/${fb.slice(5,7)} à ${fb.slice(11,16).replace(':','h')}`:'';$('#dataAsOf').textContent+=t?` Texte des amendements préchargé le ${t} (UTC).`:'';
  document.querySelector('footer .inner').insertAdjacentHTML('beforeend',`<br>En direct toutes les 30 s : ordre d'appel, amendement en cours, sorts. Figés : texte des amendements (${t||'—'} UTC), avis probables et modèle de présence (${D.built.split('-').reverse().join('/')}).`);}
 route();renderAgenda();
-(async()=>{try{await refreshMeta();await refreshDer();}catch(e){fail(e);$('#list').innerHTML='<div class="empty">eLiasse ne répond pas. La page réessaie toutes les 30 secondes.</div>';}})();
-let tick=0;setInterval(async()=>{if(document.hidden)return;tick++;try{if(tick%10===0)await refreshMeta();await refreshDer();}catch(e){fail(e);}},30000);
+(async()=>{try{await loadJaune();await refreshMeta();await refreshDer();}catch(e){fail(e);$('#list').innerHTML='<div class="empty">eLiasse ne répond pas. La page réessaie toutes les 30 secondes.</div>';}})();
+let tick=0;setInterval(async()=>{if(document.hidden)return;tick++;try{await loadJaune();if(tick%10===0)await refreshMeta();await refreshDer();}catch(e){fail(e);}},30000);
 setInterval(renderLive,5000);
 </script>
 </body>

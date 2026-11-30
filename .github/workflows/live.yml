@@ -1,0 +1,19 @@
+# Recopie en continu la feuille jaune de la séance (orateurs inscrits, orateur à la tribune) dans jaune.json.
+# Chaque exécution tourne en boucle près de 6 heures ; une nouvelle prend le relais (une seule à la fois).
+name: Feuille jaune en direct
+on:
+  schedule: [{cron: '*/30 7-22 * * 1-5'}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: feuille-jaune-live, cancel-in-progress: false}
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          git config user.name "feuille-jaune-bot"; git config user.email "actions@users.noreply.github.com"
+          python code/live_jaune.py
