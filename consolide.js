@@ -25,7 +25,7 @@ function parseOps(disp){
   for(let i=0;i<ps.length;i++){
     const raw=ps[i];
     if(rest){cur.content.push(unq(raw.replace(ENUM,'')));continue;}
-    let t=raw.replace(ENUM,'').trim();
+    let t=raw.replace(ENUM,'').trim().replace(/^en cons[ée]quence,?\s*/i,'');t=t.charAt(0).toUpperCase()+t.slice(1);
     if(/^[«"]/.test(t)&&cur&&cur.wants){cur.content.push(unq(t));continue;}
     let tl=t.toLowerCase();
     const need=needQ(tl);

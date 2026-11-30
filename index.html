@@ -355,6 +355,8 @@ ins[title],del[title]{cursor:help}
 @media (max-width:640px){.hdr-r{width:100%}.hdr-av{width:100%}.hdr-av button{flex:1;padding:10px 12px;font-size:.95rem}
   #player{left:8px;right:8px;bottom:8px;width:auto}.pl-c button{padding:8px 12px;font-size:.85rem}}
 .evh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:12px 16px;background:linear-gradient(90deg,var(--ok-soft),transparent)}
+.vp{font-size:.7rem;font-weight:700;padding:1px 9px;border-radius:999px;white-space:nowrap}
+.vp-ok{background:var(--ok-soft);color:var(--ok)}.vp-ko{background:var(--ko-soft);color:var(--ko)}.vp-warn{background:var(--warn-soft);color:var(--warn)}
 /* grand écran (services de la séance, projection) */
 body.big{font-size:18.5px}
 body.big .side>.card:not(#force):not(#now){display:none}
@@ -491,12 +493,12 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796054250"></script>
-<script src="consolide.js?v=1796054250"></script>
-<script src="fiches.js?v=1796054250"></script>
-<script src="agenda.js?v=1796054250"></script>
-<script src="feuille.js?v=1796054250"></script>
-<script src="orateurs.js?v=1796054250"></script>
+<script src="data.js?v=1796054322"></script>
+<script src="consolide.js?v=1796054322"></script>
+<script src="fiches.js?v=1796054322"></script>
+<script src="agenda.js?v=1796054322"></script>
+<script src="feuille.js?v=1796054322"></script>
+<script src="orateurs.js?v=1796054322"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -603,6 +605,12 @@ function objetOf(det){
 function dispHtml(det){return det._dh||(det._dh=paraHtml(det.dispositif));}
 function searchTxt(det){return det._st||(det._st=norm(htmlParas(det.dispositif).join(' ')+' '+htmlParas(det.expose).join(' ')));}
 function divLabel(det,a){return det&&det.div&&det.div.titre?((det.div.avantApres==='P'||det.div.avantApres==='Apres'?'Après ':(det.div.avantApres==='V'||det.div.avantApres==='Avant'?'Avant ':''))+det.div.titre):a.place;}
+const VP={};
+function votePill(a){ // pronostic de vote en séance publique (modèle de présence + positions présumées des groupes)
+  if(S.org!==AN)return ''; const k=a.uid+'|'+Math.floor(Date.now()/6e4)+'|'+JSON.stringify(S.live);
+  if(!VP[a.uid]||VP[a.uid].k!==k){try{VP[a.uid]={k,P:project(defaultPos(a)).P};}catch(e){return '';}}
+  const P=VP[a.uid].P, c=P>.8?'ok':(P<.2?'ko':'warn');
+  return `<span class="vp vp-${c}" title="Probabilité d'adoption si vote maintenant, selon les présences attendues et la position présumée des groupes (modifiable dans la fiche)">${P>.8?'Adoption probable':(P<.2?'Rejet probable':'Vote serré')} · ${pct(P)}</span>`;}
 function cosChips(det){const cg={};(det.cosList||[]).forEach(c=>{const k=c.g==null?-1:c.g;cg[k]=(cg[k]||0)+1;});
   return Object.entries(cg).sort((x,y)=>y[1]-x[1]).map(([k,n])=>k<0?`<span class="chip">Autres ${n}</span>`:`<span class="chip" title="${esc(G[k].name)}"><span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)} ${n}</span>`).join('');}
 async function loadDetail(uid,isCur){
@@ -771,7 +779,7 @@ function rowHtml(a,i,ctx){
   const det=fiche(a.uid), nc=det&&det.cosList?det.cosList.length:((D.amd[a.uid]||[])[4]||0);
   let h=`<article class="am${done?' done':''}${isCur?' cur':''}${fol?' fol':''}${open?' open':''}" data-uid="${esc(a.uid)}">
     <div class="am-h" tabindex="0" role="button" aria-expanded="${open}"><span class="br ${bracket(a)}"></span><span class="n">n° ${esc(a.numero)}${a.rectification?'<span class="muted small"> rect.</span>':''}${a.estSousAmendement?'<span class="muted small"> ss-am.</span>':''}</span>
-    <span class="who"><b>${esc((a.auteur||{}).libelle)}</b>${gChip(g)}${nc?`<span class="cosn">+ ${nc} cosignataire${nc>1?'s':''}</span>`:''}${done?'':avChip(a)}</span>
+    <span class="who"><b>${esc((a.auteur||{}).libelle)}</b>${gChip(g)}${nc?`<span class="cosn">+ ${nc} cosignataire${nc>1?'s':''}</span>`:''}${done?'':avChip(a)+votePill(a)}</span>
     <span class="meta">${sortChip}<span class="eta">${eta}</span></span></div>`;
   if(S.view==='compact'&&!open)return h+'</article>';
   h+='<div class="am-b">';
@@ -781,8 +789,8 @@ function rowHtml(a,i,ctx){
   const nCos=(det.cosList||[]).length, art=divLabel(det,a);
   const doc=(cl)=>`<div class="doc${cl?' clamp':''}"><section><div class="dh">Dispositif <span>${esc(art)}</span></div><div class="dt">${dispHtml(det)}</div></section>
     <section><div class="dh">Exposé sommaire</div><div class="dt">${det.expose?paraHtml(det.expose):'<p class="muted">Non renseigné.</p>'}</div></section></div>`;
-  if(!open){h+=doc(true)+`<div class="am-f">${cosChips(det)}<button class="lnk" data-open>Lire en entier ▾</button></div></div></article>`;return h;}
-  const showCons=S.tab[a.uid]==='cons';
+  if(!open){h+=`<div class="am-f">${cosChips(det)}<button class="lnk" data-open>Dispositif, exposé et article consolidé ▾</button></div></div></article>`;return h;}
+  const showCons=S.tab[a.uid]!=='nocons';
   h+=doc(false);
   h+=`<div class="am-f"><button class="${showCons?'pri':''}" data-cons>${showCons?'Masquer':'Voir'} ${a.sort==='Adopté'?'le texte consolidé':'l\'article tel que modifié'}</button>
     ${nCos?`<details class="sig"><summary>${nCos} cosignataire${nCos>1?'s':''} ${cosChips(det)}</summary><p class="small">${esc(det.cosList.map(c=>c.l).join(', '))}</p></details>`:'<span class="small muted">Sans cosignataire</span>'}</div>`;
@@ -1067,7 +1075,7 @@ $('#list').onclick=e=>{const r=e.target.closest('.am');if(!r)return;const uid=r.
   if(t&&t.tagName==='A')return;
   if(t&&t.dataset.tab){S.tab[uid]=t.dataset.tab;}
   else if(t&&t.dataset.cv){S.cv[uid]=t.dataset.cv;}
-  else if(t&&t.hasAttribute('data-cons')){S.tab[uid]=S.tab[uid]==='cons'?'':'cons';}
+  else if(t&&t.hasAttribute('data-cons')){S.tab[uid]=S.tab[uid]==='nocons'?'':'nocons';}
   else if(t&&t.hasAttribute('data-open'))setOpen(true);
   else if(t&&t.hasAttribute('data-close'))setOpen(false);
   else if(e.target.closest('.am-h'))setOpen(!isOpen);
