@@ -593,3 +593,4 @@
 {"t": "2026-11-30T23:44:30", "prev": "2026-11-30T23:43:58", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000343", "num": "AS343", "sort": "Adopté"}
 {"t": "2026-11-30T23:44:30", "prev": "2026-11-30T23:43:58", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000660", "num": "AS660", "sort": "Adopté"}
 {"t": "2026-11-30T23:44:30", "prev": "2026-11-30T23:43:58", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000664", "num": "AS664", "sort": "Adopté"}
+{"t": "2026-11-30T23:45:03", "prev": "2026-11-30T23:44:31", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Sébastien HUYGHE, rap. cion aff. éco", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "MODERNISER LES COMMUNICATIONS D’URGENCE", "bib": "3480"}
