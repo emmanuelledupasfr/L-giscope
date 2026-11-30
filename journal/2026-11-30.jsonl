@@ -18,3 +18,6 @@
 {"t": "2026-11-30T17:15:18", "prev": "2026-11-30T17:14:47", "k": "etape-close", "phase": "DG", "lib": "ÉQUITÉ EN MATIÈRE DE PENSION ALIMENTAIRE POUR LES FAMILLES MONOPARENTALES"}
 {"t": "2026-11-30T17:15:52", "prev": "2026-11-30T17:15:19", "k": "ligne", "type": "ADT", "who": "Adt n° 6 de M. TERLIER (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3494P0D1N000006", "phase": "DA", "lib": "ÉQUITÉ EN MATIÈRE DE PENSION ALIMENTAIRE POUR LES FAMILLES MONOPARENTALES", "bib": "3494"}
 {"t": "2026-11-30T17:15:52", "prev": "2026-11-30T17:15:19", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3494P0D1", "am": "AMANR5L17PO838901BTC3494P0D1N000006"}
+{"t": "2026-11-30T17:16:25", "prev": "2026-11-30T17:15:53", "k": "ligne", "type": "ADT", "who": "Adt n° 6 de M. TERLIER (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3494P0D1N000006", "phase": "DA", "lib": "ÉQUITÉ EN MATIÈRE DE PENSION ALIMENTAIRE POUR LES FAMILLES MONOPARENTALES (scrutin public)", "bib": "3494"}
+{"t": "2026-11-30T17:16:25", "prev": "2026-11-30T17:15:53", "k": "etape-close", "phase": "DA", "lib": "ÉQUITÉ EN MATIÈRE DE PENSION ALIMENTAIRE POUR LES FAMILLES MONOPARENTALES"}
+{"t": "2026-11-30T17:16:26", "prev": "2026-11-30T17:15:53", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000910", "num": "AS910", "sort": "Aucun"}
