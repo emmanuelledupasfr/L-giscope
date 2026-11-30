@@ -252,6 +252,73 @@ footer{padding-block:20px;font-size:.78rem;color:var(--muted)}
 .nofiche{font-size:.82rem;color:var(--muted)}
 @media (max-width:980px){#now{display:none}}
 
+
+/* ===== v3 : refonte visuelle ===== */
+:root{--bg:#f2f4f8;--line:#dfe3eb;--shadow:0 1px 2px rgba(16,24,40,.05),0 2px 8px rgba(16,24,40,.06);--r:14px}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1019;--line:#263043;--shadow:0 1px 2px rgba(0,0,0,.4)}}
+body{font-size:15.5px;-webkit-font-smoothing:antialiased}
+header.band{background:linear-gradient(180deg,#0f2a5c,#0c2350);position:relative}
+header.band::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#1f4fbf 0 33.3%,#fff 33.3% 66.6%,#e1000f 66.6%)}
+header.band nav a{border-radius:999px;padding:7px 14px}
+header.band nav a:hover{opacity:1;background:rgba(255,255,255,.08)}
+.card{border-radius:var(--r);box-shadow:var(--shadow);border-color:var(--line)}
+.picker{box-shadow:var(--shadow)}
+.strip{border-radius:var(--r);box-shadow:var(--shadow);border-color:var(--line)}
+.banner{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px;padding:14px 18px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.banner.on{background:linear-gradient(90deg,#0f2a5c,#173b7a);color:#fff;border-color:transparent}
+.banner .st{display:flex;align-items:center;gap:8px;font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.banner.on .st{color:#9ff0c4}
+.banner .bt{font-size:1.05rem;font-weight:600;flex:1 1 300px;min-width:0}
+.banner .bt b{font-family:var(--mono);font-weight:600}
+.banner.on button{background:#fff;color:#0f2a5c;border-color:#fff}
+.tools{display:flex;gap:6px;margin-left:auto}
+.tools button{background:transparent;font-size:.8rem;padding:5px 10px}
+.place{background:color-mix(in srgb,var(--sunk) 85%,transparent);backdrop-filter:blur(6px);text-transform:none;font-size:.9rem}
+.am-h .n{font-size:1.05rem;font-weight:600}
+.who b{font-size:1rem}
+.am{transition:background .15s}
+.am:not(.cur):hover{background:color-mix(in srgb,var(--sunk) 45%,transparent)}
+.obj{font-size:.97rem}
+.av{border-radius:999px;padding:1px 9px}
+.strip{margin-block:12px}.strip>div{padding:8px 14px}.strip .v{font-size:1.15rem}
+.ov>section{padding:12px 16px}
+/* agenda chronologique */
+.agenda .day h3{font-size:1.1rem;font-weight:800;display:flex;align-items:baseline;gap:10px}
+.tl{display:flex;flex-direction:column;gap:10px}
+.tl .ev{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--off);border-radius:12px;box-shadow:var(--shadow);grid-template-columns:86px minmax(0,1fr);padding:12px 16px}
+.tl .ev.k-b-seance{border-left-color:#0f2a5c}.tl .ev.k-b-com{border-left-color:var(--accent)}.tl .ev.k-b-tmp{border-left-color:var(--warn)}
+.tl .ev.now{outline:2px solid var(--ok);outline-offset:-1px}
+.tl .ev .when{font-size:1.05rem;font-weight:500}
+.tl .ev .o{font-size:1.02rem;font-weight:700;margin:4px 0 2px;color:var(--fg)}
+.tl .ev.k-b-seance .o{color:var(--fg)}
+.tl .ev ul{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-direction:column;gap:6px}
+.tl .ev li{font-size:.9rem}
+.dos{display:flex;flex-direction:column;gap:1px;padding:6px 10px;margin-top:4px;border-radius:8px;background:var(--sunk)}
+.dt-t{font-weight:600;font-size:.93rem;line-height:1.4}
+.dos-m{font-size:.78rem;color:var(--muted)}
+.dos-m .lnk{font-size:.78rem;padding:0}
+.livepill{display:inline-block;margin-top:4px;font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--ok);border-radius:999px;padding:1px 7px}
+@media (max-width:640px){.tl .ev{grid-template-columns:58px minmax(0,1fr);padding:10px 12px}}
+.afilters .seg{flex-wrap:wrap;max-width:100%}
+/* grand écran (services de la séance, projection) */
+body.big{font-size:18.5px}
+body.big .side>.card:not(#force):not(#now){display:none}
+body.big #overview,body.big .strip{display:none}
+body.big .inner{max-width:1800px}
+body.big .main{grid-template-columns:minmax(0,1fr) minmax(0,460px)}
+body.big .dt{font-size:1rem}
+body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
+/* impression */
+@media print{
+  header.band,.picker,.toolbar,.side,#banner,footer,nav,.am-f,.tools{display:none!important}
+  body{background:#fff;color:#000;font-size:10.5pt}
+  .main{display:block}.card{box-shadow:none;border:0}
+  #list{max-height:none!important;overflow:visible!important}
+  .am{break-inside:avoid;content-visibility:visible;border-bottom:1px solid #999}
+  .doc.clamp .dt{-webkit-line-clamp:unset;display:block}.doc.clamp .dt p{display:block}.doc.clamp .dt p+p::before{content:none}
+  .place{position:static;background:#eee}
+  .strip,.ov{box-shadow:none}
+}
 </style>
 </head>
 <body>
@@ -270,6 +337,7 @@ footer{padding-block:20px;font-size:.78rem;color:var(--muted)}
 </div></div>
 <div class="gut"><div class="inner">
   <div id="followAlert"></div>
+  <div class="banner" id="banner"></div>
   <div class="card ov" id="overview"></div>
   <div class="strip" id="strip"></div>
   <div class="main">
@@ -281,6 +349,7 @@ footer{padding-block:20px;font-size:.78rem;color:var(--muted)}
         <select id="fA" aria-label="Avis probable"><option value="">Tous les avis</option><option value="F">Favorable probable</option><option value="D">Défavorable très probable</option><option value="d">Défavorable probable</option><option value="?">Avis incertain</option></select>
         <span class="seg" role="group" aria-label="Affichage"><button data-view="full" aria-pressed="true">Détaillé</button><button data-view="compact" aria-pressed="false">Compact</button></span>
         <label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="autoScroll" checked> Suivre l'en-cours</label>
+        <span class="tools"><button id="tBig" aria-pressed="false" title="Texte agrandi, vue réduite à l'essentiel : pour la projection ou le banc">Grand écran</button><button id="tPrint" title="Imprimer le dérouleur affiché">Imprimer</button><button id="tCsv" title="Télécharger le dérouleur pour Excel">Exporter</button></span>
       </div>
       <div id="list"><div class="empty">Chargement du dérouleur…</div></div>
     </div>
@@ -329,7 +398,7 @@ footer{padding-block:20px;font-size:.78rem;color:var(--muted)}
 <section id="v-agenda" hidden><div class="gut"><div class="inner agenda">
   <div class="afilters"><span class="seg" role="group" aria-label="Type de réunion"><button data-a="all" aria-pressed="true">Tout</button><button data-a="seance" aria-pressed="false">Séance publique</button><button data-a="com" aria-pressed="false">Commissions</button><button data-a="tmp" aria-pressed="false">Missions et enquêtes</button><button data-a="oth" aria-pressed="false">Autres</button></span>
   <input id="aq" type="search" placeholder="Rechercher un texte, une personne auditionnée, une commission…" style="flex:1 1 260px"></div>
-  <div id="agenda" style="display:flex;flex-direction:column;gap:18px"></div>
+  <div id="agendaList" style="display:flex;flex-direction:column;gap:18px"></div>
 </div></div></section>
 
 <section id="v-methode" hidden><div class="gut"><div class="inner prose">
@@ -355,6 +424,7 @@ footer{padding-block:20px;font-size:.78rem;color:var(--muted)}
 <script src="data.js"></script>
 <script src="consolide.js"></script>
 <script src="fiches.js"></script>
+<script src="agenda.js"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -362,6 +432,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=x=>Math.round(x).toLocaleString('fr-FR'), pct=x=>Math.round(x*100)+' %';
 const hm=d=>d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
 const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const AGB=(window.AGENDA&&window.AGENDA.built)||D.built, AG=(window.AGENDA&&window.AGENDA.items)||D.agenda.map(e=>Object.assign({},e,{p:e.p.map(x=>({o:String(x),d:[]}))}));
+const DOS2EX={};Object.entries(D.exm).forEach(([ex,m])=>{if(m.dos)(DOS2EX[m.dos]=DOS2EX[m.dos]||[]).push(ex);});
 const G=D.groups, DEPS=D.deps.map(r=>({id:r[0],civ:r[1],pre:r[2],nom:r[3],g:r[4],p:r[5],s:r[6],d:r[7]}));
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z]/g,'');
 const DEPI=Object.fromEntries(DEPS.map(d=>[d.id,d]));
@@ -391,9 +463,9 @@ function isFol(a,g){const lib=norm((a.auteur||{}).libelle);return S.fol.some(f=>
 const parisNow=()=>new Date().toLocaleString('sv-SE',{timeZone:'Europe/Paris'}).replace(' ','T').slice(0,16);
 const addMin=(t,m)=>{const d=new Date(t+':00Z');d.setUTCMinutes(d.getUTCMinutes()+m);return d.toISOString().slice(0,16);};
 function sitting(org){ // réunion de l'agenda en cours, ou prochaine, pour cet organe
-  const now=parisNow(), ev=D.agenda.filter(e=>org===AN?e.s:e.o===org);
+  const now=parisNow(), ev=AG.filter(e=>org===AN?e.s:e.o===org);
   const cur=ev.find(e=>addMin(e.t,-15)<=now&&now<=(e.f?e.t.slice(0,11)+e.f:addMin(e.t,360)));
-  const next=ev.find(e=>e.t>now); return {cur,next,known:ev.length>0&&D.agenda.length&&D.agenda[D.agenda.length-1].t>now};}
+  const next=ev.find(e=>e.t>now); return {cur,next,known:ev.length>0&&AG.length&&AG[AG.length-1].t>now};}
 function isLive(){
   const flag=S.prochains.some(p=>p.uidOrgane===S.org&&p.uidAmendement&&S.examens.some(e=>e.uid===p.uidExamen&&e.statut==='En cours'));
   if(!flag)return false;
@@ -641,20 +713,28 @@ function renderLive(){
   let nx='';if(!live){const st=sitting(S.org);if(st.next){const d=st.next.t.slice(0,10),today=parisNow().slice(0,10);nx=` · prochaine réunion ${d===today?'aujourd\'hui':new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'})} à ${st.next.t.slice(11,16).replace(':','h')}`;}}
   $('#liveTxt').textContent=S.err?'Connexion à eLiasse impossible, nouvel essai…':(S.lastOk?`${live?'En direct':(S.org===AN?'Pas de séance en cours':'Pas de réunion en cours')+nx} · actualisé à ${S.lastOk.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}`:'Connexion…');
 }
-function render(){renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
+function render(){renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
 
 const AF={f:'all',q:''};
 function kcls(e){if(e.s)return 'seance';if(/^Commission (permanente|spéciale|mixte)|^Commission$/.test(e.k))return 'com';if(/enquête|information|temporaire/i.test(e.k))return 'tmp';return 'oth';}
+function agPts(e){return e.p.map(x=>{const o=String(x.o).replace(/^[-–\s]+/,'');
+  const ds=x.d.map(d=>{const ex=(DOS2EX[d.u]||[]).find(u=>(S.examens.find(y=>y.uid===u)||{}).organeRef===(e.s?AN:e.o))||(DOS2EX[d.u]||[])[0];
+    return `<div class="dos"><span class="dt-t">${esc(d.t)}</span><span class="dos-m">${d.p?esc(d.p):''}${ex?` · <button class="lnk" data-goex="${esc(ex)}">Ouvrir le dérouleur</button>`:''} · <a class="lnk" href="https://www.assemblee-nationale.fr/dyn/17/dossiers/${esc(d.u)}" target="_blank" rel="noopener">Dossier ↗</a></span></div>`;}).join('');
+  const generic=/^(examen du texte|examen des amendements.*|amendements art\. ?88|discussion)$/i.test(o.trim());
+  return `<li>${ds?(generic?`<span class="small muted">${esc(o)}</span>`:`<span>${esc(o)}</span>`)+ds:esc(o)}</li>`;}).join('');}
 function renderAgenda(){
-  const q=norm(AF.q), days={};
-  D.agenda.filter(e=>(AF.f==='all'||kcls(e)===AF.f)&&(!q||norm(e.ol+e.p.join(' ')+e.k).includes(q))).forEach(e=>{(days[e.t.slice(0,10)]=days[e.t.slice(0,10)]||[]).push(e)});
-  const ent=Object.entries(days);
-  $('#agenda').innerHTML=(ent.length?ent.map(([d,ev])=>`<div class="day"><h3><span class="dname" style="display:inline-block">${new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})}</span> <span class="muted small">· ${ev.length} réunion${ev.length>1?'s':''}</span></h3><div class="card">${
-    ev.map(e=>{const c=kcls(e);return `<div class="ev"><div class="when">${e.t.slice(11,16).replace(':','h')}${e.f?`<small>→ ${e.f.replace(':','h')}</small>`:''}</div><div style="min-width:0">
-      <div class="hd"><span class="kind k-${c}">${esc(e.k)}</span><span class="o">${esc(e.ol)}</span>${e.n&&!e.s?`<span class="tagn">${esc(e.n)}</span>`:''}${e.e!=='Confirmé'?`<span class="chip">${esc(e.e)}</span>`:''}</div>
-      ${e.p.length?`<ul>${e.p.map(x=>`<li>${esc(String(x).replace(/^[-–\s]+/,''))}</li>`).join('')}</ul>`:'<div class="small muted">Ordre du jour non publié</div>'}
-      <div class="where">${e.l?esc(e.l):''}${e.pr===false&&!e.s?' · à huis clos':''}${e.v?' · retransmise en vidéo':''}</div></div></div>`}).join('')}</div></div>`).join(''):'<div class="empty">Aucune réunion ne correspond.</div>')+`<p class="small muted">Agenda des données ouvertes de l'Assemblée au ${esc(D.built.split('-').reverse().join('/'))}, trois semaines.</p>`;
+  const q=norm(AF.q), days={}, now=parisNow();
+  AG.filter(e=>e.t.slice(0,10)>=now.slice(0,10)&&(AF.f==='all'||kcls(e)===AF.f)&&(!q||norm(e.ol+e.k+e.p.map(x=>x.o+' '+x.d.map(d=>d.t).join(' ')).join(' ')).includes(q))).forEach(e=>{(days[e.t.slice(0,10)]=days[e.t.slice(0,10)]||[]).push(e)});
+  const ent=Object.entries(days), today=now.slice(0,10);
+  $('#agendaList').innerHTML=(ent.length?ent.map(([d,ev])=>`<section class="day"><h3><span class="dname">${d===today?'Aujourd\'hui, ':''}${new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})}</span> <span class="muted small">${ev.length} réunion${ev.length>1?'s':''}</span></h3><div class="tl">${
+    ev.map(e=>{const c=kcls(e), live=d===today&&e.t.slice(11,16)<=now.slice(11,16)&&now.slice(11,16)<=(e.f||'23:59');return `<article class="ev k-b-${c}${live?' now':''}"><div class="when">${e.t.slice(11,16).replace(':','h')}${e.f?`<small>${e.f.replace(':','h')}</small>`:''}${live?'<span class="livepill">en cours</span>':''}</div><div style="min-width:0">
+      <div class="hd"><span class="kind k-${c}">${esc(e.k)}</span>${e.n&&!e.s?`<span class="tagn">${esc(e.n)}</span>`:''}${e.e!=='Confirmé'?`<span class="chip">${esc(e.e==='Eventuel'?'Éventuelle':e.e)}</span>`:''}</div>
+      <div class="o">${esc(e.ol)}</div>
+      ${e.p.length?`<ul>${agPts(e)}</ul>`:'<div class="small muted">Ordre du jour non publié</div>'}
+      <div class="where">${e.l?esc(e.l):''}${e.pr===false&&!e.s?' · à huis clos':''}${e.v?' · retransmise en vidéo':''}</div></div></article>`}).join('')}</div></section>`).join(''):'<div class="empty">Aucune réunion ne correspond.</div>')+`<p class="small muted">Agenda des données ouvertes de l'Assemblée, mis à jour le ${esc(AGB.slice(8,10)+'/'+AGB.slice(5,7))}${AGB.length>10?' à '+AGB.slice(11,16).replace(':','h')+' (UTC)':''}, sur trois semaines.</p>`;
 }
+$('#agendaList').addEventListener('click',e=>{const b=e.target.closest('[data-goex]');if(!b)return;const ex=S.examens.find(x=>x.uid===b.dataset.goex);if(!ex)return;
+  S.org=ex.organeRef;S.ex=ex.uid;S.sel=null;S.lastCur=null;$('#selOrg').value=S.org;fillEx();$('#selEx').value=S.ex;location.hash='#derouleur';refreshDer().catch(fail);});
 document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{AF.f=b.dataset.a;document.querySelectorAll('[data-a]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderAgenda();});
 $('#aq').oninput=e=>{AF.q=e.target.value;renderAgenda();};
 
@@ -672,7 +752,7 @@ function projectP(p,pos,scale){
   vD+=sum(gD.map((x,g)=>(D.sig.g[g]*scale*x)**2))+(D.sig.G*scale*sum(gD))**2;
   const pour=sum(gP),contre=sum(gC);return {pour,contre,P:.5*(1+erf((pour-contre-.5)/Math.sqrt(2*Math.max(vD,1e-6)))),E};
 }
-function fCtx(){let wd,slot;if(F.moment==='now'){const c=ctxNow();wd=c.wd;slot=c.slot;}else{const e=D.agenda[+F.moment];const d=new Date(e.t);wd=Math.min(4,(d.getDay()+6)%7);const h=+e.t.slice(11,13)+ +e.t.slice(14,16)/60;slot=h<12.5?0:(h<19.5?1:2);}
+function fCtx(){let wd,slot;if(F.moment==='now'){const c=ctxNow();wd=c.wd;slot=c.slot;}else{const e=AG[+F.moment];const d=new Date(e.t);wd=Math.min(4,(d.getDay()+6)%7);const h=+e.t.slice(11,13)+ +e.t.slice(14,16)/60;slot=h<12.5?0:(h<19.5?1:2);}
   return {wd,slot,dos:(D.exm[F.ex]||{}).dos};}
 function scenPos(i){const on=SCEN[i][1].split(' ');return G.map(g=>on.includes(g.abbr)?1:2);}
 function fillForces(){
@@ -680,7 +760,7 @@ function fillForces(){
   if(!F.ex||!ex.some(x=>x.uid===F.ex)){const pr=S.prochains.find(p=>p.uidOrgane===AN&&ex.some(x=>x.uid===p.uidExamen));F.ex=(pr&&pr.uidExamen)||(ex.find(x=>x.statut==='En cours')||ex[0]||{}).uid||'';}
   $('#fTexte').innerHTML='<option value="">Aucun texte précis</option>'+ex.map(x=>`<option value="${esc(x.uid)}">${esc(x.texte.libelle)} (n° ${esc(x.texte.bibard)})</option>`).join('');
   $('#fTexte').value=F.ex;
-  $('#fMoment').innerHTML='<option value="now">Maintenant</option>'+D.agenda.map((e,i)=>[e,i]).filter(([e])=>e.s).map(([e,i])=>`<option value="${i}">${new Date(e.t).toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})} · ${e.t.slice(11,16).replace(':','h')}</option>`).join('');
+  $('#fMoment').innerHTML='<option value="now">Maintenant</option>'+AG.map((e,i)=>[e,i]).filter(([e])=>e.s&&e.t>=parisNow()).map(([e,i])=>`<option value="${i}">${new Date(e.t).toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})} · ${e.t.slice(11,16).replace(':','h')}</option>`).join('');
   $('#fMoment').value=F.moment;
 }
 function hemiSVG(p){
@@ -841,6 +921,28 @@ function route(){const v=(location.hash||'#derouleur').slice(1);const ok=['derou
   ['derouleur','forces','agenda','methode'].forEach(x=>{$('#v-'+x).hidden=x!==ok;document.querySelector(`nav a[data-v="${x}"]`).setAttribute('aria-current',x===ok?'page':'false')});}
 window.addEventListener('hashchange',()=>{route();if(location.hash==='#forces')renderForces();});
 function fail(e){S.err=e;renderLive();}
+
+// ---------- bandeau, outils ----------
+function renderBanner(){
+  const b=$('#banner'), live=isLive(), a=S.flat.find(x=>x.uid===S.cur), st=sitting(S.org), ex=S.examens.find(x=>x.uid===S.ex);
+  b.classList.toggle('on',!!(live&&a));
+  if(live&&a){b.innerHTML=`<span class="st"><span class="dot on"></span>${S.org===AN?'En séance':'En réunion'}</span><span class="bt">Amendement <b>n° ${esc(a.numero)}</b> en discussion · ${esc(a.place)} · ${esc((a.auteur||{}).libelle)}</span><button id="bGo">Afficher</button>`;$('#bGo').onclick=()=>{S.lastCur=null;scrollToUid(a.uid);};return;}
+  const nx=st.next, today=parisNow().slice(0,10);
+  const when=nx?`${nx.t.slice(0,10)===today?'aujourd\'hui':new Date(nx.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${nx.t.slice(11,16).replace(':','h')}`:'';
+  const nxt=nx?(nx.p.flatMap(p=>p.d.map(d=>d.t))[0]||String((nx.p[0]||{}).o||'')).slice(0,160):'';
+  b.innerHTML=`<span class="st"><span class="dot"></span>${S.org===AN?'Pas de séance en cours':'Pas de réunion en cours'}</span><span class="bt">${nx?`Prochaine ${S.org===AN?'séance':'réunion'} <b style="font-family:var(--sans)">${esc(when)}</b>${nxt?` · <span class="muted" style="font-weight:500">${esc(nxt)}</span>`:''}`:(ex?esc(ex.texte.libelle):'')}</span>`;
+}
+$('#tBig').onclick=()=>{const on=!document.body.classList.contains('big');document.body.classList.toggle('big',on);$('#tBig').setAttribute('aria-pressed',on);ls.set('big',on);S.lastCur=null;renderList();};
+if(ls.get('big',false)){document.body.classList.add('big');$('#tBig').setAttribute('aria-pressed','true');}
+$('#tPrint').onclick=()=>window.print();
+$('#tCsv').onclick=()=>{
+  const ex=S.examens.find(x=>x.uid===S.ex)||{texte:{}}, q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+  const rows=[['Ordre','N°','Division','Auteur','Groupe','Cosignataires','Objet','Dispositif','Avis probable de la commission','Sort']];
+  S.flat.forEach((a,i)=>{const g=groupOf(a),det=fiche(a.uid)||{},av=avisOf(a);
+    rows.push([i+1,a.numero,a.place,(a.auteur||{}).libelle,g==='gov'?'Gouvernement':(g==='rap'?'Rapporteur':(g!=null&&G[g]?G[g].abbr:'')),(det.cosList||[]).length,
+      det.dispositif!==undefined?objetOf(det):'',htmlParas(det.dispositif||'').join(' / '),av&&AVL[av]?AVL[av][1]:'',DONE(a.sort)?a.sort:'']);});
+  const csv='﻿'+rows.map(r=>r.map(q).join(';')).join('\r\n'), url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  const l=document.createElement('a');l.href=url;l.download=`derouleur-${ex.texte.bibard||'texte'}-${parisNow().slice(0,10)}.csv`;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);};
 
 // ---------- vidéo ----------
 const VIDS={an:'https://videos.assemblee-nationale.fr/direct.php',lcp:'https://lcp.fr/la-chaine/regarder-lcp-assemblee-nationale-174335'};
