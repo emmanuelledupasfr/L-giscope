@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Hémicycle en direct</title>
+<title>Légiscope</title>
+<meta name="description" content="Légiscope : le dérouleur de l'Assemblée nationale en direct, avis probables, rapports de force et agenda.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2048%2048%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22lgbg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232b5fd9%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230f2a5c%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2213%22%20fill%3D%22url%28%23lgbg%29%22/%3E%3Ccircle%20cx%3D%2221.5%22%20cy%3D%2221.5%22%20r%3D%2213.5%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.6%22/%3E%3Cpath%20d%3D%22M31.5%2031.5%2039.5%2039.5%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2212.05%22%20cy%3D%2224.83%22%20r%3D%221.35%22%20fill%3D%22%238fb3ff%22/%3E%3Ccircle%20cx%3D%2213.19%22%20cy%3D%2221.70%22%20r%3D%221.35%22%20fill%3D%22%238fb3ff%22/%3E%3Ccircle%20cx%3D%2215.33%22%20cy%3D%2219.15%22%20r%3D%221.35%22%20fill%3D%22%238fb3ff%22/%3E%3Ccircle%20cx%3D%2218.22%22%20cy%3D%2217.48%22%20r%3D%221.35%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2221.50%22%20cy%3D%2216.90%22%20r%3D%221.35%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2224.78%22%20cy%3D%2217.48%22%20r%3D%221.35%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2227.67%22%20cy%3D%2219.15%22%20r%3D%221.35%22%20fill%3D%22%23ff4d5e%22/%3E%3Ccircle%20cx%3D%2229.81%22%20cy%3D%2221.70%22%20r%3D%221.35%22%20fill%3D%22%23ff4d5e%22/%3E%3Ccircle%20cx%3D%2230.95%22%20cy%3D%2224.83%22%20r%3D%221.35%22%20fill%3D%22%23ff4d5e%22/%3E%3Ccircle%20cx%3D%2215.32%22%20cy%3D%2224.84%22%20r%3D%221.25%22%20fill%3D%22%238fb3ff%22/%3E%3Ccircle%20cx%3D%2216.97%22%20cy%3D%2221.97%22%20r%3D%221.25%22%20fill%3D%22%238fb3ff%22/%3E%3Ccircle%20cx%3D%2219.84%22%20cy%3D%2220.32%22%20r%3D%221.25%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2223.16%22%20cy%3D%2220.32%22%20r%3D%221.25%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2226.03%22%20cy%3D%2221.97%22%20r%3D%221.25%22%20fill%3D%22%23ff4d5e%22/%3E%3Ccircle%20cx%3D%2227.68%22%20cy%3D%2224.84%22%20r%3D%221.25%22%20fill%3D%22%23ff4d5e%22/%3E%3Crect%20x%3D%2219.3%22%20y%3D%2225.3%22%20width%3D%224.4%22%20height%3D%222.4%22%20rx%3D%221.2%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -300,6 +302,39 @@ header.band nav a:hover{opacity:1;background:rgba(255,255,255,.08)}
 .livepill{display:inline-block;margin-top:4px;font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--ok);border-radius:999px;padding:1px 7px}
 @media (max-width:640px){.tl .ev{grid-template-columns:58px minmax(0,1fr);padding:10px 12px}}
 .afilters .seg{flex-wrap:wrap;max-width:100%}
+.dg{border-bottom:1px solid var(--line);background:var(--surface)}
+.dg summary{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:12px 16px;cursor:pointer;list-style:none;background:linear-gradient(90deg,var(--accent-soft),transparent)}
+.dg summary::before{content:"▸";color:var(--accent)}.dg[open] summary::before{content:"▾"}
+.dgs{font-size:.85rem;color:var(--muted);font-weight:600}
+.dg>table,.dg>p{margin-inline:16px}
+.dgt{width:calc(100% - 32px);border-collapse:collapse;font-size:.9rem;margin-top:4px}
+.dgt th{font-size:.66rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);text-align:left;padding:6px 6px;border-bottom:1px solid var(--line)}
+.dgt td{padding:6px;border-bottom:1px solid var(--line)}
+.dgt .r{text-align:right;white-space:nowrap}
+.dgt tfoot td{border-bottom:0;padding-top:10px}
+.dg>p{padding-bottom:12px}
+#player{position:fixed;right:16px;bottom:16px;z-index:50;width:min(420px,calc(100vw - 32px));background:#0b1b3a;color:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.35);overflow:hidden}
+#player video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+#player[data-mode="audio"] video{height:0;aspect-ratio:auto}
+.pl-c{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:10px 12px}
+.pl-c .st{font-weight:700;font-size:.85rem;display:flex;gap:6px;align-items:center;margin-right:auto}
+.pl-c button{background:transparent;color:#fff;border-color:rgba(255,255,255,.35);font-size:.78rem;padding:4px 9px}
+.pl-c button[aria-pressed="true"]{background:#fff;color:#0b1b3a}
+#plMsg{flex-basis:100%;color:#c9d3ea}#plMsg:empty{display:none}#plMsg a{color:#fff}
+/* bandeau Légiscope */
+header.band{background:radial-gradient(900px 260px at 0% -40%,rgba(64,120,255,.55),transparent 60%),radial-gradient(700px 220px at 100% 140%,rgba(225,0,15,.28),transparent 60%),linear-gradient(180deg,#0d2654,#0a1c40)}
+header.band::after{height:2px;opacity:.9}
+header.band .inner{padding-block:12px;gap:10px 18px}
+.brand{text-decoration:none;color:#fff;gap:12px}
+.logo svg{width:44px;height:44px;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+.wm{display:block;font-size:1.55rem;font-weight:800;letter-spacing:-.025em;line-height:1.05;background:linear-gradient(90deg,#fff,#cfdcff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{opacity:.7;font-size:.74rem;letter-spacing:.01em}
+header.band nav{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:4px;border-radius:999px;gap:2px}
+header.band nav a{opacity:.85;font-size:.88rem}
+header.band nav a[aria-current="page"]{background:#fff;color:#0d2654;opacity:1;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.live{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 12px;font-size:.78rem;max-width:100%;min-width:0}
+#liveTxt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:640px){.wm{font-size:1.3rem}.logo svg{width:38px;height:38px}#liveTxt{white-space:normal}}
 /* grand écran (services de la séance, projection) */
 body.big{font-size:18.5px}
 body.big .side>.card:not(#force):not(#now){display:none}
@@ -323,10 +358,10 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 </head>
 <body>
 <header class="band gut"><div class="inner">
-  <div class="brand"><span class="flag" aria-hidden="true"><i style="background:#1f4fbf"></i><i style="background:#fff"></i><i style="background:#e1000f"></i></span>
-    <div><h1>Hémicycle en direct</h1><small>Assemblée nationale · dérouleur, avis probables et rapport de force</small></div></div>
+  <a class="brand" href="#derouleur" aria-label="Légiscope, accueil"><span class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b5fd9"/><stop offset="1" stop-color="#0f2a5c"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#lgbg)"/><circle cx="21.5" cy="21.5" r="13.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M31.5 31.5 39.5 39.5" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="12.05" cy="24.83" r="1.35" fill="#8fb3ff"/><circle cx="13.19" cy="21.70" r="1.35" fill="#8fb3ff"/><circle cx="15.33" cy="19.15" r="1.35" fill="#8fb3ff"/><circle cx="18.22" cy="17.48" r="1.35" fill="#ffffff"/><circle cx="21.50" cy="16.90" r="1.35" fill="#ffffff"/><circle cx="24.78" cy="17.48" r="1.35" fill="#ffffff"/><circle cx="27.67" cy="19.15" r="1.35" fill="#ff4d5e"/><circle cx="29.81" cy="21.70" r="1.35" fill="#ff4d5e"/><circle cx="30.95" cy="24.83" r="1.35" fill="#ff4d5e"/><circle cx="15.32" cy="24.84" r="1.25" fill="#8fb3ff"/><circle cx="16.97" cy="21.97" r="1.25" fill="#8fb3ff"/><circle cx="19.84" cy="20.32" r="1.25" fill="#ffffff"/><circle cx="23.16" cy="20.32" r="1.25" fill="#ffffff"/><circle cx="26.03" cy="21.97" r="1.25" fill="#ff4d5e"/><circle cx="27.68" cy="24.84" r="1.25" fill="#ff4d5e"/><rect x="19.3" y="25.3" width="4.4" height="2.4" rx="1.2" fill="#fff"/></svg></span>
+    <span><span class="wm">Légiscope</span><small>Assemblée nationale · séance et commissions en direct</small></span></a>
   <nav aria-label="Vues"><a href="#derouleur" data-v="derouleur">Dérouleur</a><a href="#forces" data-v="forces">Rapports de force</a><a href="#agenda" data-v="agenda">Agenda</a><a href="#methode" data-v="methode">Méthode</a></nav>
-  <div class="live"><span class="dot" id="dot"></span><span id="liveTxt">Connexion…</span></div>
+  <div class="live" title=""><span class="dot" id="dot"></span><span id="liveTxt">Connexion…</span></div>
 </div></header>
 
 <section id="v-derouleur">
@@ -355,9 +390,9 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
     </div>
     <aside class="side">
       <div class="card follow" id="video">
-        <div class="lbl">Séance en vidéo</div>
-        <div class="btns" style="margin-top:0"><button class="pri" data-vid="an">▶ Direct de l'Assemblée</button><button data-vid="lcp">▶ LCP en direct</button></div>
-        <div class="small muted">Le direct s'ouvre dans une petite fenêtre que vous pouvez placer à côté du dérouleur ; réduisez-la pour n'écouter que le son. Le site de l'Assemblée n'autorise pas l'affichage de sa vidéo à l'intérieur d'une autre page.</div>
+        <div class="lbl">Séance en direct</div>
+        <div class="btns" style="margin-top:0"><button class="pri" data-play="audio">🔊 Écouter</button><button class="pri" data-play="video">▶ Regarder</button></div>
+        <div class="small muted">Lecture du flux de l'hémicycle dans la page. Si le flux ne répond pas (hors séance, ou blocage du site de l'Assemblée) : <a href="https://videos.assemblee-nationale.fr/direct.php" target="_blank" rel="noopener" data-pop="an">portail vidéo</a> · <a href="https://lcp.fr/la-chaine/regarder-lcp-assemblee-nationale-174335" target="_blank" rel="noopener" data-pop="lcp">LCP</a></div>
       </div>
       <div class="card now" id="now"><div class="lbl">En discussion</div><div class="empty">Aucun amendement en discussion pour l'instant.</div></div>
       <div class="card force" id="force"></div>
@@ -418,6 +453,8 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
   <p class="muted small" id="dataAsOf"></p>
 </div></div></section>
 
+<div id="player" hidden><div class="pl-in"><video id="plv" playsinline></video><div class="pl-c"><span class="st"><span class="dot on"></span><span id="plT">Hémicycle</span></span><span class="small" id="plMsg"></span>
+  <button data-pm="audio">Son seul</button><button data-pm="video">Vidéo</button><button id="plX" aria-label="Arrêter">✕</button></div></div></div>
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
@@ -425,6 +462,8 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <script src="consolide.js"></script>
 <script src="fiches.js"></script>
 <script src="agenda.js"></script>
+<script src="feuille.js"></script>
+<script src="orateurs.js"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -578,14 +617,50 @@ function defaultPos(a){
   return G.map((x,k)=>{ if(pour.has(k))return 1; if((av==='F'||g==='gov')&&rapg.includes(k))return 1; return 2;});
 }
 
+// ---------- feuille jaune : discussion générale ----------
+const STOPW=new Set('proposition projet loi visant relative relatif portant les des une pour dans par sur aux avec deuxième lecture modifiée adoptée sénat organique constitutionnelle résolution'.split(' '));
+const words=t=>new Set(norm2(t).split(' ').filter(w=>w.length>3&&!STOPW.has(w)));
+function feuilleFor(exUid){
+  const F=window.FEUILLE; const ex=S.examens.find(x=>x.uid===exUid); if(!F||!ex||ex.organeRef!==AN)return null;
+  const a=words(ex.texte.libelle); let best=null,bs=0;
+  F.items.forEach(it=>{const b=words(it.title);let n=0;a.forEach(w=>{if(b.has(w))n++;});const sc=n/Math.max(1,Math.min(a.size,b.size));if(sc>bs||(sc===bs&&best&&it.date>=parisNow().slice(0,10)&&best.date<it.date)){bs=sc;best=it;}});
+  return bs>=.6?best:null;}
+const GOV_EST=10; // le temps du Gouvernement n'est pas limité : estimation
+function dgPlan(exUid){
+  const it=feuilleFor(exUid); if(!it)return null;
+  const top={}; S.flat.forEach(a=>{const g=groupOf(a);if(typeof g!=='number'||g<0)return;const k=(a.auteur||{}).libelle||'';(top[g]=top[g]||{})[k]=(top[g][k]||0)+1;});
+  const raps=((D.exm[exUid]||{}).raps)||[], rapN=new Set(raps.map(r=>norm(r.split(' ').slice(1).join(' '))));
+  const O=window.ORATEURS||{ex2dos:{},ora:{}}, dos=O.ex2dos[exUid]||(D.exm[exUid]||{}).dos, ora=O.ora[dos]||{};
+  Object.values(top).forEach(m=>Object.keys(m).forEach(k=>{if(rapN.has(norm(k.replace(/^(M\.|Mme)\s+/,''))))delete m[k];}));
+  const rows=[];
+  it.rap.forEach(([l,m])=>rows.push({who:l.charAt(0).toUpperCase()+l.slice(1),name:/rapport/.test(l)?raps.join(', '):'',min:m}));
+  rows.push({who:'Gouvernement',name:'',min:GOV_EST,est:true});
+  const order=G.map((g,k)=>k).sort((x,y)=>(G[x].abbr==='NI')-(G[y].abbr==='NI')||G[y].seats-G[x].seats);
+  const gl=[];
+  order.forEach(k=>{const ab=G[k].abbr.toUpperCase();let m=it.groups[ab];if(m==null)m=ab==='NI'?it.ni:it.per;if(m==null)return;
+    const t=ora[G[k].abbr]||(top[k]?Object.entries(top[k]).sort((x,y)=>y[1]-x[1])[0]:null);gl.push({g:k,min:m,name:t?t[0]:'',n:t?t[1]:0});});
+  const total=rows.reduce((s,r)=>s+r.min,0)+gl.reduce((s,r)=>s+r.min,0);
+  return {it,rows,gl,total};}
+function dgOffsetH(){const n=S.flat.filter(a=>DONE(a.sort)).length; if(n||S.cur)return 0; const p=dgPlan(S.ex); return p?p.total/60:0;}
+function dgHtml(){
+  const p=dgPlan(S.ex); if(!p)return '';
+  const started=S.flat.some(a=>DONE(a.sort))||!!S.cur, F=window.FEUILLE;
+  const dd=p.it.date.split('-').reverse().join('/');
+  const body=`<table class="dgt"><thead><tr><th>Intervenant</th><th>Orateur</th><th class="r">Temps</th></tr></thead><tbody>
+    ${p.rows.map(r=>`<tr><td><b>${esc(r.who)}</b></td><td>${esc(r.name)||'<span class="muted">—</span>'}</td><td class="r num">${r.est?'≈ ':''}${r.min}’${r.est?'<span class="muted small"> non limité</span>':''}</td></tr>`).join('')}
+    ${p.gl.map(r=>`<tr><td><span class="chip"><span class="sw" style="background:${G[r.g].color}"></span>${esc(G[r.g].abbr)}</span></td><td>${r.name?`${esc(r.name)} <span class="muted small">probable · ${r.n} amdt${r.n>1?'s':''}</span>`:'<span class="muted">non estimé</span>'}</td><td class="r num">${r.min}’</td></tr>`).join('')}</tbody>
+    <tfoot><tr><td colspan="2"><b>Durée estimée de la discussion générale</b></td><td class="r num"><b>${dur(p.total/60).slice(1)}</b></td></tr></tfoot></table>
+    <p class="small muted" style="margin:8px 0 0">Temps fixés par la Conférence des présidents (feuille jaune de la Direction de la Séance du ${esc((F.edition||'').split('-').reverse().join('/'))}, séance du ${esc(dd)} · <a href="${esc(F.src)}" target="_blank" rel="noopener">PDF</a>). La liste nominative des orateurs inscrits n'est pas publiée en ligne : l'orateur indiqué est une estimation : le député du groupe qui a déposé le plus d'amendements sur le texte, en commission et en séance (rapporteurs exclus). Le temps du Gouvernement, non limité, est estimé à ${GOV_EST} minutes.</p>`;
+  return `<details class="dg"${started?'':' open'}><summary><span class="lbl" style="color:inherit">Discussion générale</span><span class="dgs">${dur(p.total/60).slice(1)} estimées · ${p.gl.length} groupes${started?' · terminée':' · avant l\'examen des articles'}</span></summary>${body}</details>`;}
+
 // ---------- render ----------
 function renderStrip(){
   const n=S.flat.length, done=S.flat.filter(a=>DONE(a.sort)).length, ad=S.flat.filter(a=>a.sort==='Adopté').length;
-  const pc=pace(), rest=n-done, fin=new Date(Date.now()+rest/pc.v*36e5);
+  const pc=pace(), rest=n-done, off=dgOffsetH(), fin=new Date(Date.now()+(rest/pc.v+off)*36e5);
   $('#strip').innerHTML=`<div><div class="lbl">Avancement</div><div class="v">${done}<span class="muted" style="font-size:.9rem"> / ${n}</span></div><div class="progress"><i style="width:${n?done/n*100:0}%"></i></div></div>
    <div><div class="lbl">Restants</div><div class="v">${rest}</div><div class="small muted">${ad} adopté${ad>1?'s':''} à ce stade</div></div>
    <div><div class="lbl">Rythme</div><div class="v">${pc.v.toFixed(0)}<span class="muted" style="font-size:.9rem"> /h</span></div><div class="small muted">${pc.src}</div></div>
-   <div><div class="lbl">${isLive()?'Fin estimée':'Durée estimée'}</div><div class="v">${!rest?'—':(isLive()?hm(fin):dur(rest/pc.v).slice(1))}</div><div class="small muted">${!rest?'texte terminé':(isLive()?'à ce rythme, sans pause':'de discussion des amendements')}</div></div>`;
+   <div><div class="lbl">${isLive()?'Fin estimée':'Durée estimée'}</div><div class="v">${!rest?'—':(isLive()?hm(fin):dur(rest/pc.v+off).slice(1))}</div><div class="small muted">${!rest?'texte terminé':(isLive()?'à ce rythme, sans pause':(off?'discussion générale comprise':'de discussion des amendements'))}</div></div>`;
 }
 function bracket(a){const c=a.positionDiscussionCommune, i=a.positionDiscussionIdentique;const p=i||c;if(!p)return '';
   const k=p==='Premier'?'dc-f':(p==='Dernier'?'dc-l':'dc-m');return `${k}${i?' id':''}`;}
@@ -593,7 +668,7 @@ const ARTICLE_OF=a=>a.place||'';
 function rowHtml(a,i,ctx){
   const g=groupOf(a), done=DONE(a.sort), fol=isFol(a,g), isCur=a.uid===S.cur, open=S.open.has(a.uid)||isCur&&!S.open.has('-'+a.uid);
   let eta='';
-  if(!done&&ctx.firstTodo>=0&&i>=ctx.firstTodo){const k=i-ctx.firstTodo;eta=k===0?'':(isLive()?hm(new Date(Date.now()+k/ctx.pc*36e5)):dur(k/ctx.pc));}
+  if(!done&&ctx.firstTodo>=0&&i>=ctx.firstTodo){const k=i-ctx.firstTodo;const h=k/ctx.pc+ctx.off;eta=h<=0?'':(isLive()?hm(new Date(Date.now()+h*36e5)):dur(h));}
   const sortChip=done?`<span class="chip s-${esc(a.sort.split(' ')[0])}">${esc(a.sort)}</span>`:(isCur?'<span class="chip" style="background:var(--accent);color:#fff">En cours</span>':'');
   const det=fiche(a.uid), nc=det&&det.cosList?det.cosList.length:((D.amd[a.uid]||[])[4]||0);
   let h=`<article class="am${done?' done':''}${isCur?' cur':''}${fol?' fol':''}${open?' open':''}" data-uid="${esc(a.uid)}">
@@ -618,7 +693,7 @@ function rowHtml(a,i,ctx){
   return h;
 }
 function renderList(){
-  const curIdx=S.flat.findIndex(a=>a.uid===S.cur), ctx={pc:pace().v,firstTodo:curIdx>=0?curIdx:S.flat.findIndex(a=>!DONE(a.sort))}, q=norm(S.q);
+  const curIdx=S.flat.findIndex(a=>a.uid===S.cur), ctx={pc:pace().v,off:dgOffsetH(),firstTodo:curIdx>=0?curIdx:S.flat.findIndex(a=>!DONE(a.sort))}, q=norm(S.q);
   const L=$('#list'); L.classList.toggle('compact',S.view==='compact');
   let html='',lastPlace=null,shown=0; const pc={}; S.flat.forEach(a=>pc[a.place]=(pc[a.place]||0)+1);
   S.flat.forEach((a,i)=>{
@@ -633,9 +708,9 @@ function renderList(){
   const why=S.filter==='done'&&!nDone?`Aucun amendement de ce texte n'a encore été examiné${S.org===AN?' en séance':''} : ils sont tous en attente.${st?` Prochaine réunion : ${st.t.slice(0,10)===parisNow().slice(0,10)?'aujourd\'hui':new Date(st.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${st.t.slice(11,16).replace(':','h')}.`:''} Les sorts apparaîtront ici en direct.`:(S.filter==='fol'&&!S.fol.length?'Vous ne suivez encore personne : ajoutez un député ou un groupe dans « Mes suivis ».':'Aucun amendement ne correspond.');
   document.querySelectorAll('[data-f]').forEach(b=>{const n={all:S.flat.length,todo:S.flat.length-nDone,done:nDone}[b.dataset.f];b.textContent=b.textContent.replace(/ \(\d+\)$/,'')+(n!=null?` (${n})`:'');});
   const stt=L.scrollTop;
-  L.innerHTML=shown?html:`<div class="empty">${S.flat.length?why:'Pas d\'amendement publié pour ce texte.'}</div>`;
+  L.innerHTML=(S.filter!=='done'&&S.filter!=='fol'&&!S.q&&S.fg===''&&!S.fa?dgHtml():'')+(shown?html:`<div class="empty">${S.flat.length?why:'Pas d\'amendement publié pour ce texte.'}</div>`);
   L.scrollTop=stt;
-  const tgt=S.cur||(S.flat[ctx.firstTodo]||{}).uid, tk=S.ex+'|'+tgt;
+  const tgt=S.cur||(S.flat.some(x=>DONE(x.sort))?(S.flat[ctx.firstTodo]||{}).uid:null), tk=S.ex+'|'+tgt;
   if($('#autoScroll').checked&&tgt&&tk!==S.lastCur){S.lastCur=tk;scrollToUid(tgt,!S.cur);}
 }
 function scrollToUid(uid,soft){const el=document.querySelector(`.am[data-uid="${CSS.escape(uid)}"]`);if(!el)return;const L=$('#list');
@@ -944,11 +1019,29 @@ $('#tCsv').onclick=()=>{
   const csv='﻿'+rows.map(r=>r.map(q).join(';')).join('\r\n'), url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
   const l=document.createElement('a');l.href=url;l.download=`derouleur-${ex.texte.bibard||'texte'}-${parisNow().slice(0,10)}.csv`;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);};
 
-// ---------- vidéo ----------
+// ---------- vidéo / audio en direct (flux HLS du portail de l'Assemblée) ----------
+const STREAM='https://assemblee-nationale.akamaized.net/live/live36/stream36.m3u8';
 const VIDS={an:'https://videos.assemblee-nationale.fr/direct.php',lcp:'https://lcp.fr/la-chaine/regarder-lcp-assemblee-nationale-174335'};
-$('#video').onclick=e=>{const b=e.target.closest('button[data-vid]');if(!b)return;
-  const w=window.open(VIDS[b.dataset.vid],'an_direct_'+b.dataset.vid,'popup=yes,width=720,height=460,left='+(screen.availWidth-740)+',top=60');
-  if(!w)window.open(VIDS[b.dataset.vid],'_blank','noopener');};
+let hls=null;
+function loadHls(){return window.Hls?Promise.resolve():new Promise((ok,ko)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js';sc.onload=ok;sc.onerror=ko;document.head.appendChild(sc);});}
+function plMode(m){$('#player').dataset.mode=m;document.querySelectorAll('[data-pm]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pm===m));}
+function plFail(why){$('#plMsg').innerHTML=`${esc(why)} <a href="${VIDS.an}" target="_blank" rel="noopener">Ouvrir le portail vidéo</a>`;}
+async function play(mode){
+  const box=$('#player'),v=$('#plv'); box.hidden=false; plMode(mode); $('#plMsg').textContent='Connexion au flux…';
+  try{
+    if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=STREAM;}
+    else{await loadHls(); if(!Hls.isSupported())throw new Error('nav');
+      if(hls)hls.destroy(); hls=new Hls({liveSyncDurationCount:3}); hls.loadSource(STREAM); hls.attachMedia(v);
+      hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal){plFail(d.type==='networkError'?'Pas de retransmission en ce moment, ou flux inaccessible depuis cette page.':'Lecture impossible.');}});}
+    v.onplaying=()=>{$('#plMsg').textContent='';};
+    v.onerror=()=>plFail('Pas de retransmission en ce moment, ou flux inaccessible.');
+    await v.play();
+  }catch(e){plFail(e&&e.name==='NotAllowedError'?'Cliquez sur la vidéo pour lancer la lecture.':'Pas de retransmission en ce moment, ou flux inaccessible.');}
+}
+$('#video').onclick=e=>{const b=e.target.closest('[data-play]');if(b){play(b.dataset.play);return;}
+  const a=e.target.closest('a[data-pop]');if(a){const w=window.open(a.href,'an_direct_'+a.dataset.pop,'popup=yes,width=720,height=460');if(w)e.preventDefault();}};
+document.querySelectorAll('[data-pm]').forEach(b=>b.onclick=()=>plMode(b.dataset.pm));
+$('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=null;}v.removeAttribute('src');v.load();$('#player').hidden=true;};
 
 // ---------- boot ----------
 $('#dataAsOf').textContent=`Données ouvertes : scrutins jusqu'au ${D.asof.split('-').reverse().join('/')}, données préparées le ${D.built.split('-').reverse().join('/')}.`;
