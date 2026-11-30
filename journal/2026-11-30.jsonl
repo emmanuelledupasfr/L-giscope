@@ -525,3 +525,4 @@
 {"t": "2026-11-30T23:28:41", "prev": "2026-11-30T23:28:08", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000789", "num": "AS789", "sort": "Non soutenu"}
 {"t": "2026-11-30T23:29:14", "prev": "2026-11-30T23:28:41", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3496P0D1", "am": "AMANR5L17PO838901BTC3496P0D1N000026"}
 {"t": "2026-11-30T23:29:15", "prev": "2026-11-30T23:28:41", "k": "sort", "ex": "EXANR5L17PO838901BTC3496P0D1", "am": "AMANR5L17PO838901BTC3496P0D1N000002", "num": "2", "sort": "Rejeté"}
+{"t": "2026-11-30T23:29:47", "prev": "2026-11-30T23:29:15", "k": "ligne", "type": "ADT", "who": "Adt n° 26 de Mme LEVAVASSEUR (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3496P0D1N000026", "phase": "DA", "lib": "FAVORISER LE TRAVAIL EN CONTINU ET EN JOURNÉE VIA LA COMMANDE PUBLIQUE", "bib": "3496"}
