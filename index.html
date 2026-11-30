@@ -335,6 +335,19 @@ header.band nav a[aria-current="page"]{background:#fff;color:#0d2654;opacity:1;b
 .live{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 12px;font-size:.78rem;max-width:100%;min-width:0}
 #liveTxt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:640px){.wm{font-size:1.3rem}.logo svg{width:38px;height:38px}#liveTxt{white-space:normal}}
+.tc{padding-block:18px 60px;display:flex;flex-direction:column;gap:14px}
+.tc-head{display:flex;flex-wrap:wrap;gap:14px 24px;padding:16px 18px;align-items:flex-end}
+.tc-head h2{margin:4px 0;font-size:1.35rem;font-weight:800;letter-spacing:-.01em}
+.tc-ctl{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.tc-stats{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tc-art{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:14px 18px;font-size:.95rem;line-height:1.6;max-width:980px}
+.tc-art.changed{border-left:5px solid var(--ok)}
+.muted-art{opacity:.7}
+.tc-ah{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-bottom:6px}
+.tc-ah h3{margin:0;font-size:1.05rem}
+.tc-art .al{grid-template-columns:36px minmax(0,1fr)}
+ins.proj,del.proj{background:var(--warn-soft);color:var(--warn)}
+ins[title],del[title]{cursor:help}
 /* grand écran (services de la séance, projection) */
 body.big{font-size:18.5px}
 body.big .side>.card:not(#force):not(#now){display:none}
@@ -360,7 +373,7 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <header class="band gut"><div class="inner">
   <a class="brand" href="#derouleur" aria-label="Légiscope, accueil"><span class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lgbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b5fd9"/><stop offset="1" stop-color="#0f2a5c"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#lgbg)"/><circle cx="21.5" cy="21.5" r="13.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M31.5 31.5 39.5 39.5" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="12.05" cy="24.83" r="1.35" fill="#8fb3ff"/><circle cx="13.19" cy="21.70" r="1.35" fill="#8fb3ff"/><circle cx="15.33" cy="19.15" r="1.35" fill="#8fb3ff"/><circle cx="18.22" cy="17.48" r="1.35" fill="#ffffff"/><circle cx="21.50" cy="16.90" r="1.35" fill="#ffffff"/><circle cx="24.78" cy="17.48" r="1.35" fill="#ffffff"/><circle cx="27.67" cy="19.15" r="1.35" fill="#ff4d5e"/><circle cx="29.81" cy="21.70" r="1.35" fill="#ff4d5e"/><circle cx="30.95" cy="24.83" r="1.35" fill="#ff4d5e"/><circle cx="15.32" cy="24.84" r="1.25" fill="#8fb3ff"/><circle cx="16.97" cy="21.97" r="1.25" fill="#8fb3ff"/><circle cx="19.84" cy="20.32" r="1.25" fill="#ffffff"/><circle cx="23.16" cy="20.32" r="1.25" fill="#ffffff"/><circle cx="26.03" cy="21.97" r="1.25" fill="#ff4d5e"/><circle cx="27.68" cy="24.84" r="1.25" fill="#ff4d5e"/><rect x="19.3" y="25.3" width="4.4" height="2.4" rx="1.2" fill="#fff"/></svg></span>
     <span><span class="wm">Légiscope</span><small>Assemblée nationale · séance et commissions en direct</small></span></a>
-  <nav aria-label="Vues"><a href="#derouleur" data-v="derouleur">Dérouleur</a><a href="#forces" data-v="forces">Rapports de force</a><a href="#agenda" data-v="agenda">Agenda</a><a href="#methode" data-v="methode">Méthode</a></nav>
+  <nav aria-label="Vues"><a href="#derouleur" data-v="derouleur">Dérouleur</a><a href="#texte" data-v="texte">Texte consolidé</a><a href="#forces" data-v="forces">Rapports de force</a><a href="#agenda" data-v="agenda">Agenda</a><a href="#methode" data-v="methode">Méthode</a></nav>
   <div class="live" title=""><span class="dot" id="dot"></span><span id="liveTxt">Connexion…</span></div>
 </div></header>
 
@@ -436,6 +449,19 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
   <div id="agendaList" style="display:flex;flex-direction:column;gap:18px"></div>
 </div></div></section>
 
+<section id="v-texte" hidden><div class="gut"><div class="inner tc">
+  <div class="tc-head card">
+    <div style="min-width:0;flex:1 1 380px"><div class="lbl" id="tcOrg"></div><h2 id="tcTitle">Texte consolidé</h2><div class="small muted" id="tcSub"></div></div>
+    <div class="tc-ctl">
+      <span class="seg" role="group" aria-label="Affichage"><button data-tv="diff" aria-pressed="true">Modifications visibles</button><button data-tv="final" aria-pressed="false">Version finale</button></span>
+      <label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="tcProj"> Projeter aussi les amendements à venir à avis favorable probable</label>
+      <span class="seg"><button id="tcOnly" aria-pressed="false">Articles modifiés seulement</button></span>
+    </div>
+  </div>
+  <div class="tc-stats" id="tcStats"></div>
+  <div id="tcBody"></div>
+</div></div></section>
+
 <section id="v-methode" hidden><div class="gut"><div class="inner prose">
   <h2>D'où viennent les informations</h2>
   <p><b>Dérouleur en direct.</b> Ordre d'appel, sorts, discussions communes et identiques, amendement en cours : lus sur eLiasse, le service public de l'Assemblée nationale, toutes les 30 secondes. Rien n'est stocké ailleurs que sur votre appareil.</p>
@@ -458,12 +484,12 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js"></script>
-<script src="consolide.js"></script>
-<script src="fiches.js"></script>
-<script src="agenda.js"></script>
-<script src="feuille.js"></script>
-<script src="orateurs.js"></script>
+<script src="data.js?v=1796040836"></script>
+<script src="consolide.js?v=1796040836"></script>
+<script src="fiches.js?v=1796040836"></script>
+<script src="agenda.js?v=1796040836"></script>
+<script src="feuille.js?v=1796040836"></script>
+<script src="orateurs.js?v=1796040836"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -616,6 +642,63 @@ function defaultPos(a){
   const av=avisOf(a), rapg=(D.exm[S.ex]||{}).rapg||[];
   return G.map((x,k)=>{ if(pour.has(k))return 1; if((av==='F'||g==='gov')&&rapg.includes(k))return 1; return 2;});
 }
+
+// ---------- texte consolidé au fil des adoptions ----------
+const TC={view:'diff',proj:false,only:false};
+function articlesOf(exUid){ // articles du texte connus (texte de l'article visé par au moins un amendement), dans l'ordre du dérouleur
+  const FI=window.FICHES||{a:{},r:{}}, arts=[], seen={};
+  S.flat.forEach(a=>{const f=FI.a[a.uid];if(!f)return;const key=f.r;const isNew=f.aa==='P'||f.aa==='Apres'||f.aa==='V'||f.aa==='Avant';
+    const k=isNew?'new|'+key+'|'+f.aa:key;
+    if(!seen[k]){seen[k]={key,isNew,label:isNew?divLabel({div:{titre:f.t,avantApres:f.aa}},a):(f.t||a.place),ams:[],ref:isNew?null:refArticle(FI.r[key]||'')};arts.push(seen[k]);}
+    seen[k].ams.push(a);});
+  return arts;}
+function consolidated(exUid){
+  const arts=articlesOf(exUid), out=[]; let nAd=0,nApplied=0,nPart=0,nProj=0;
+  arts.forEach(art=>{
+    const adopted=art.ams.filter(a=>a.sort==='Adopté'||(TC.proj&&!DONE(a.sort)&&avisOf(a)==='F'));
+    let cur=art.ref?{title:art.ref.title,al:JSON.parse(JSON.stringify(art.ref.al))}:null, deleted=false, news=[], unknown=[], applied=[];
+    adopted.forEach(a=>{const det=fiche(a.uid);if(!det)return; const proj=a.sort!=='Adopté'; if(proj)nProj++; else nAd++;
+      if(a.estSousAmendement){unknown.push({a,src:'Sous-amendement : modifie un amendement, non appliqué automatiquement.'});return;}
+      const c=consolidate(cur,det.dispositif);
+      const tag=x=>{x.segs&&x.segs.forEach(sg=>{if(sg.k!=='='&&!sg.a){sg.a=a.numero;sg.p=proj;}});};
+      if(c.newart){news.push({a,proj,content:c.newart});}
+      if(cur){c.al.forEach(tag);cur={title:cur.title,al:c.al};}
+      if(c.deleted)deleted={a,proj};
+      if(c.unknown.length){unknown.push(...c.unknown.map(o=>({a,src:o.src})));nPart++;} else nApplied++;
+      applied.push(a);});
+    out.push(Object.assign({},art,{cur,deleted,news,unknown,applied}));});
+  return {arts:out,nAd,nApplied,nPart,nProj};}
+function segHtml2(segs,final){return segs.map(s=>{if(final)return s.k==='-'?'':esc(s.t);
+  const t=s.a?` title="Amendement n° ${esc(s.a)}${s.p?' (projeté)':''}"`:'';
+  return s.k==='+'?`<ins${t}${s.p?' class="proj"':''}>${esc(s.t)}</ins>`:(s.k==='-'?`<del${t}${s.p?' class="proj"':''}>${esc(s.t)}</del>`:esc(s.t));}).join('');}
+function renderTexte(){
+  const ex=S.examens.find(x=>x.uid===S.ex); if(!ex){$('#tcBody').innerHTML='<div class="empty">Choisissez un texte dans le dérouleur.</div>';return;}
+  const org=S.organes.find(o=>o.uid===S.org);
+  $('#tcOrg').textContent=`${S.org===AN?'Séance publique':(org?org.libelleAbrege||org.libelle:'')} · texte n° ${ex.texte.bibard}`;
+  $('#tcTitle').textContent=ex.texte.libelle;
+  const R=consolidated(S.ex), final=TC.view==='final';
+  const nDone=S.flat.filter(a=>DONE(a.sort)).length, nAdT=S.flat.filter(a=>a.sort==='Adopté').length;
+  $('#tcSub').textContent=`Mis à jour en direct : ${nDone} amendement${nDone>1?'s':''} examiné${nDone>1?'s':''} sur ${S.flat.length}, dont ${nAdT} adopté${nAdT>1?'s':''}.`;
+  $('#tcStats').innerHTML=`<span class="chip s-Adopté">${R.nAd} adopté${R.nAd>1?'s':''} intégré${R.nAd>1?'s':''}</span>${R.nProj?`<span class="chip" style="background:var(--warn-soft);color:var(--warn)">${R.nProj} projeté${R.nProj>1?'s':''} (avis favorable probable)</span>`:''}${R.nPart?`<span class="chip">${R.nPart} à vérifier à la main</span>`:''}<span class="small muted">Survolez une modification pour voir l'amendement qui l'a introduite.</span>`;
+  const arts=R.arts.filter(a=>!TC.only||a.applied.length);
+  if(!arts.length){$('#tcBody').innerHTML=`<div class="empty">${TC.only?'Aucun article modifié pour l\'instant.':'Texte des articles indisponible pour ce texte.'}</div>`;return;}
+  $('#tcBody').innerHTML=arts.map(art=>{
+    const ch=art.applied.length, head=`<div class="tc-ah"><h3>${esc(art.cur&&art.cur.title||art.label)}</h3><span class="small muted">${ch?`modifié par ${art.applied.map(a=>`<button class="lnk" data-goam="${esc(a.uid)}">n° ${esc(a.numero)}</button>`).join(', ')}`:`${art.ams.length} amendement${art.ams.length>1?'s':''} déposé${art.ams.length>1?'s':''}, aucun adopté`}</span></div>`;
+    let body='';
+    if(art.isNew){ if(!art.news.length)return TC.only?'':`<article class="tc-art muted-art">${head}<p class="small muted">Article additionnel proposé, non adopté.</p></article>`;
+      body=art.news.map(n=>`<p class="lbl">Article additionnel (amendement n° ${esc(n.a.numero)}${n.proj?', projeté':''})</p>`+n.content.map(p=>`<p>${final?esc(p):`<ins${n.proj?' class="proj"':''}>${esc(p)}</ins>`}</p>`).join('')).join('');}
+    else if(art.deleted&&final){body=`<p class="muted">Article supprimé (amendement n° ${esc(art.deleted.a.numero)}).</p>`;}
+    else if(art.cur){body=art.cur.al.map(x=>{if(final&&x.st==='-')return '';const h=segHtml2(x.segs,final);if(final&&!h.trim())return '';
+      return `<div class="al${x.st!=='='?' st-ch':''}"><span class="no">${x.n?'('+x.n+')':(final?'':'+')}</span><div>${h}</div></div>`;}).join('');}
+    else body='<p class="small muted">Texte de l\'article non disponible.</p>';
+    const warn=art.unknown.length?`<div class="warnbox"><b>À vérifier :</b> ${art.unknown.length} instruction${art.unknown.length>1?'s':''} non appliquée${art.unknown.length>1?'s':''} automatiquement.<ul>${art.unknown.map(u=>`<li>n° ${esc(u.a.numero)} : ${esc(u.src)}</li>`).join('')}</ul></div>`:'';
+    return `<article class="tc-art${ch?' changed':''}">${head}${warn}${body}</article>`;}).join('')+
+    `<p class="small muted">Consolidation automatique : chaque amendement adopté est appliqué au texte de l'article tel que publié dans eLiasse, dans l'ordre de leur adoption. Seuls les articles visés par au moins un amendement sont affichés. Les rédactions entre guillemets sont celles qui modifieront les codes. Ce document de travail ne remplace pas le texte adopté publié par l'Assemblée.</p>`;
+}
+document.querySelectorAll('[data-tv]').forEach(b=>b.onclick=()=>{TC.view=b.dataset.tv;document.querySelectorAll('[data-tv]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderTexte();});
+$('#tcProj').onchange=e=>{TC.proj=e.target.checked;renderTexte();};
+$('#tcOnly').onclick=()=>{TC.only=!TC.only;$('#tcOnly').setAttribute('aria-pressed',TC.only);renderTexte();};
+$('#tcBody').onclick=e=>{const b=e.target.closest('[data-goam]');if(!b)return;S.sel=b.dataset.goam;S.open.add(S.sel);location.hash='#derouleur';setTimeout(()=>{renderList();renderSide();scrollToUid(S.sel);},60);};
 
 // ---------- feuille jaune : discussion générale ----------
 const STOPW=new Set('proposition projet loi visant relative relatif portant les des une pour dans par sur aux avec deuxième lecture modifiée adoptée sénat organique constitutionnelle résolution'.split(' '));
@@ -788,7 +871,7 @@ function renderLive(){
   let nx='';if(!live){const st=sitting(S.org);if(st.next){const d=st.next.t.slice(0,10),today=parisNow().slice(0,10);nx=` · prochaine réunion ${d===today?'aujourd\'hui':new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'})} à ${st.next.t.slice(11,16).replace(':','h')}`;}}
   $('#liveTxt').textContent=S.err?'Connexion à eLiasse impossible, nouvel essai…':(S.lastOk?`${live?'En direct':(S.org===AN?'Pas de séance en cours':'Pas de réunion en cours')+nx} · actualisé à ${S.lastOk.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}`:'Connexion…');
 }
-function render(){renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
+function render(){if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
 
 const AF={f:'all',q:''};
 function kcls(e){if(e.s)return 'seance';if(/^Commission (permanente|spéciale|mixte)|^Commission$/.test(e.k))return 'com';if(/enquête|information|temporaire/i.test(e.k))return 'tmp';return 'oth';}
@@ -992,9 +1075,9 @@ function addFol(){const v=$('#folIn').value.trim();if(!v)return;const gi=G.findI
 $('#folIn').oninput=()=>$('#folIn').setCustomValidity('');
 $('#folAdd').onclick=addFol;$('#folIn').onkeydown=e=>{if(e.key==='Enter')addFol();};
 $('#folTags').onclick=e=>{const b=e.target.closest('button[data-i]');if(!b)return;S.fol.splice(+b.dataset.i,1);ls.set('fol',S.fol);render();};
-function route(){const v=(location.hash||'#derouleur').slice(1);const ok=['derouleur','forces','agenda','methode'].includes(v)?v:'derouleur';
-  ['derouleur','forces','agenda','methode'].forEach(x=>{$('#v-'+x).hidden=x!==ok;document.querySelector(`nav a[data-v="${x}"]`).setAttribute('aria-current',x===ok?'page':'false')});}
-window.addEventListener('hashchange',()=>{route();if(location.hash==='#forces')renderForces();});
+function route(){const v=(location.hash||'#derouleur').slice(1);const ok=['derouleur','texte','forces','agenda','methode'].includes(v)?v:'derouleur';
+  ['derouleur','texte','forces','agenda','methode'].forEach(x=>{$('#v-'+x).hidden=x!==ok;document.querySelector(`nav a[data-v="${x}"]`).setAttribute('aria-current',x===ok?'page':'false')});}
+window.addEventListener('hashchange',()=>{route();if(location.hash==='#forces')renderForces();if(location.hash==='#texte')renderTexte();});
 function fail(e){S.err=e;renderLive();}
 
 // ---------- bandeau, outils ----------

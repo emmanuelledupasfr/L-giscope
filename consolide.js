@@ -40,6 +40,8 @@ function parseOps(disp){
     else if(/^(apr[eè]s|avant) l'article/.test(tl)&&/ins[ée]rer/.test(tl)){op={k:'newart',content:[]};cur=op;rest=true;op.src=raw;ops.push(op);continue;}
     else if(/supprimer (?:l'alin[ée]a|les alin[ée]as)/.test(tl)&&alm)op={k:'delal',a:ctxAl};
     else if(/^substituer aux? alin[ée]as?/.test(tl)&&alm)op={k:'repal',a:ctxAl,range:true,content:q.length?[q.join(' ')]:[],wants:!q.length};
+    else if(/^r[ée]diger ainsi les alin[ée]as/.test(tl)&&alm)op={k:'repal',a:ctxAl,range:true,content:q.length?[q.join(' ')]:[],wants:!q.length};
+    else if(/^supprimer la (premi[eè]re|deuxi[eè]me|seconde|troisi[eè]me|derni[eè]re) phrase/.test(tl)&&alm&&!q.length)op={k:'delphr',a:ctxAl,n:/premi/.test(tl)?1:(/deuxi|seconde/.test(tl)?2:(/troisi/.test(tl)?3:-1))};
     else if(/r[ée]diger ainsi l'alin[ée]a/.test(tl)&&alm)op={k:'repal',a:ctxAl,content:q.length?[q.join(' ')]:[],wants:!q.length};
     else if(/^(apr[eè]s|avant) l'alin[ée]a/.test(tl)&&/ins[ée]r/.test(tl)&&alm)op={k:'insal',before:/^avant/.test(tl),a:ctxAl,content:[],wants:true};
     else if(/^compl[ée]ter cet article/.test(tl))op={k:'append',content:q.length?[q.join(' ')]:[],wants:!q.length};
@@ -79,6 +81,9 @@ function consolidate(ref,disp){
       if(o.pos){let txt=x.segs.map(s=>s.t).join(''),cnt=0,cut=-1;const re=/[.!?»](\s)/g;let m;while((m=re.exec(txt))){cnt++;if(cnt===o.pos){cut=m.index+1;break;}}
         if(cut>0&&x.segs.length===1&&x.segs[0].k==='='){x.segs=[{t:txt.slice(0,cut),k:'='},{t:' '+o.content.join(' '),k:'+'},{t:txt.slice(cut),k:'='}];x.st='~';continue;}}
       o.content.forEach(c=>x.segs.push({t:' '+c,k:'+'}));x.st='~';continue;}
+    if(o.k==='delphr'){const x=res.al[T[0]];if(x.segs.length!==1||x.segs[0].k!=='='){fail(o);continue;}
+      const ph=x.segs[0].t.match(/[^.!?]+(?:[.!?]+(?:\s+|$)|$)/g)||[];const n=o.n<0?ph.length:o.n;if(n<1||n>ph.length){fail(o);continue;}
+      x.segs=ph.map((p,j)=>({t:p,k:j===n-1?'-':'='}));x.st='~';continue;}
     if(o.k==='preal'){const x=res.al[T[0]];x.segs.unshift({t:o.w+' ',k:'+'});x.st='~';continue;}
     if(o.k==='subst'){if(!T.some(i=>inSegs(res.al[i],o.from,f=>[{t:f,k:'-'},{t:o.to,k:'+'}])))fail(o);else T.forEach(i=>res.al[i].st=res.al[i].st==='='?'~':res.al[i].st);continue;}
     if(o.k==='delw'){let ok=true;o.w.forEach(w=>{if(!T.some(i=>inSegs(res.al[i],w,f=>[{t:f,k:'-'}])))ok=false;});if(!ok)fail(o);else T.forEach(i=>res.al[i].st='~');continue;}
