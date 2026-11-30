@@ -484,12 +484,12 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796040836"></script>
-<script src="consolide.js?v=1796040836"></script>
-<script src="fiches.js?v=1796040836"></script>
-<script src="agenda.js?v=1796040836"></script>
-<script src="feuille.js?v=1796040836"></script>
-<script src="orateurs.js?v=1796040836"></script>
+<script src="data.js?v=1796054062"></script>
+<script src="consolide.js?v=1796054062"></script>
+<script src="fiches.js?v=1796054062"></script>
+<script src="agenda.js?v=1796054062"></script>
+<script src="feuille.js?v=1796054062"></script>
+<script src="orateurs.js?v=1796054062"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -724,7 +724,11 @@ function dgPlan(exUid){
     const t=ora[G[k].abbr]||(top[k]?Object.entries(top[k]).sort((x,y)=>y[1]-x[1])[0]:null);gl.push({g:k,min:m,name:t?t[0]:'',n:t?t[1]:0});});
   const total=rows.reduce((s,r)=>s+r.min,0)+gl.reduce((s,r)=>s+r.min,0);
   return {it,rows,gl,total};}
-function dgOffsetH(){const n=S.flat.filter(a=>DONE(a.sort)).length; if(n||S.cur)return 0; const p=dgPlan(S.ex); return p?p.total/60:0;}
+function inDebate(){ // l'amendement « prochain à discuter » est-il réellement en discussion ? (sinon : discussion générale en cours ou à venir)
+  return !!S.cur&&(S.flat.some(a=>DONE(a.sort))||S.events.length>0);}
+function dgOffsetH(){const n=S.flat.filter(a=>DONE(a.sort)).length; if(n)return 0; const p=dgPlan(S.ex); if(!p)return 0;
+  const st=isLive()?sitting(S.org).cur:null; if(!st)return p.total/60;
+  const el=(Date.parse(parisNow()+':00Z')-Date.parse(st.t+':00Z'))/6e4; return Math.max(5,p.total-el)/60;}
 function dgHtml(){
   const p=dgPlan(S.ex); if(!p)return '';
   const started=S.flat.some(a=>DONE(a.sort))||!!S.cur, F=window.FEUILLE;
@@ -752,7 +756,7 @@ function rowHtml(a,i,ctx){
   const g=groupOf(a), done=DONE(a.sort), fol=isFol(a,g), isCur=a.uid===S.cur, open=S.open.has(a.uid)||isCur&&!S.open.has('-'+a.uid);
   let eta='';
   if(!done&&ctx.firstTodo>=0&&i>=ctx.firstTodo){const k=i-ctx.firstTodo;const h=k/ctx.pc+ctx.off;eta=h<=0?'':(isLive()?hm(new Date(Date.now()+h*36e5)):dur(h));}
-  const sortChip=done?`<span class="chip s-${esc(a.sort.split(' ')[0])}">${esc(a.sort)}</span>`:(isCur?'<span class="chip" style="background:var(--accent);color:#fff">En cours</span>':'');
+  const sortChip=done?`<span class="chip s-${esc(a.sort.split(' ')[0])}">${esc(a.sort)}</span>`:(isCur?(inDebate()?'<span class="chip" style="background:var(--accent);color:#fff">En cours</span>':'<span class="chip" style="background:var(--accent-soft);color:var(--accent)">Prochain appelé</span>'):'');
   const det=fiche(a.uid), nc=det&&det.cosList?det.cosList.length:((D.amd[a.uid]||[])[4]||0);
   let h=`<article class="am${done?' done':''}${isCur?' cur':''}${fol?' fol':''}${open?' open':''}" data-uid="${esc(a.uid)}">
     <div class="am-h" tabindex="0" role="button" aria-expanded="${open}"><span class="br ${bracket(a)}"></span><span class="n">n° ${esc(a.numero)}${a.rectification?'<span class="muted small"> rect.</span>':''}${a.estSousAmendement?'<span class="muted small"> ss-am.</span>':''}</span>
@@ -833,7 +837,7 @@ function renderSide(){
   const cg={};(det.cosList||[]).forEach(c=>{const k=c.g==null?-1:c.g;cg[k]=(cg[k]||0)+1;});
   const cgHtml=Object.entries(cg).sort((x,y)=>y[1]-x[1]).map(([k,n])=>k<0?`<span class="chip">Autres ${n}</span>`:`<span class="chip"><span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)} ${n}</span>`).join('');
   const divT=det.div&&det.div.titre?((det.div.avantApres==='P'||det.div.avantApres==='Apres'?'Après ':(det.div.avantApres==='V'||det.div.avantApres==='Avant'?'Avant ':''))+det.div.titre):a.place;
-  $('#now').innerHTML=`<div class="lbl">${isCur?'En discussion':(a.uid===S.sel?'Fiche de l\'amendement':'Prochain amendement appelé')}</div>
+  $('#now').innerHTML=`<div class="lbl">${isCur?(inDebate()?'En discussion':'Prochain amendement appelé'):(a.uid===S.sel?'Fiche de l\'amendement':'Prochain amendement appelé')}</div>
     <h2 class="num">n° ${esc(a.numero)}${a.estSousAmendement?' <span class="small muted">sous-amendement</span>':''}</h2><div class="art">${esc(divT)}</div>
     <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><b>${esc((a.auteur||{}).libelle)}</b>${gChip(g)}${DONE(a.sort)?`<span class="chip s-${esc(a.sort.split(' ')[0])}">${esc(a.sort)}</span>`:''}</div>
     ${objet||exp1?`<div class="objet"><b>Objet</b>${objet?`<div style="font-weight:600">${esc(objet)}</div>`:''}${exp1?`<div>${esc(exp1)}</div>`:''}</div>`:(det.unavailable?`<div class="small muted" style="margin-top:10px">Fiche détaillée pas encore préchargée pour cet amendement. <a href="https://www.assemblee-nationale.fr/dyn/17/amendements/${esc(a.uid)}" target="_blank" rel="noopener">Voir sur le site de l'Assemblée</a></div>`:(det.dispositif===undefined?'<div class="small muted" style="margin-top:10px">Chargement de la fiche…</div>':''))}
@@ -963,7 +967,7 @@ function renderFCur(){
   const det=S.detail[a.uid]; if(!det)loadDetail(a.uid).then(()=>renderFCur());
   const g=groupOf(a), av=avisOf(a), objet=det&&det.dispositif?opSummary(det.dispositif):'';
   const ex1=det&&det.dispositif!==undefined?objetOf(det):'';
-  $('#fCur').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="lbl">${live?'<span class="dot on" style="display:inline-block;margin-right:6px;vertical-align:middle"></span>Amendement en discussion':'Prochain amendement appelé'}</div>${av&&AVL[av]?`<span class="av av-${AVL[av][0]}">${AVL[av][1]}</span>`:''}</div>
+  $('#fCur').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="lbl">${live?'<span class="dot on" style="display:inline-block;margin-right:6px;vertical-align:middle"></span>'+(inDebate()?'Amendement en discussion':'Premier amendement appelé'):'Prochain amendement appelé'}</div>${av&&AVL[av]?`<span class="av av-${AVL[av][0]}">${AVL[av][1]}</span>`:''}</div>
     <div class="curam" style="margin-top:8px"><span class="big">n° ${esc(a.numero)}</span><div><b>${esc((a.auteur||{}).libelle)}</b> ${gChip(g)}<div class="small muted">${esc(a.place)}${det&&det.cosList?` · ${det.cosList.length} cosignataire${det.cosList.length>1?'s':''}`:''}</div></div></div>
     ${objet||ex1?`<div class="objet"><b>Objet</b>${objet?`<div style="font-weight:600">${esc(objet)}</div>`:''}${ex1?`<div>${esc(ex1)}</div>`:''}</div>`:''}
     <div class="btns"><button id="fUseCur">Appliquer les positions présumées</button><a href="#derouleur" class="small" style="align-self:center" id="fSeeFiche">Voir la fiche complète</a></div>`;
@@ -1084,7 +1088,7 @@ function fail(e){S.err=e;renderLive();}
 function renderBanner(){
   const b=$('#banner'), live=isLive(), a=S.flat.find(x=>x.uid===S.cur), st=sitting(S.org), ex=S.examens.find(x=>x.uid===S.ex);
   b.classList.toggle('on',!!(live&&a));
-  if(live&&a){b.innerHTML=`<span class="st"><span class="dot on"></span>${S.org===AN?'En séance':'En réunion'}</span><span class="bt">Amendement <b>n° ${esc(a.numero)}</b> en discussion · ${esc(a.place)} · ${esc((a.auteur||{}).libelle)}</span><button id="bGo">Afficher</button>`;$('#bGo').onclick=()=>{S.lastCur=null;scrollToUid(a.uid);};return;}
+  if(live&&a){b.innerHTML=`<span class="st"><span class="dot on"></span>${S.org===AN?'En séance':'En réunion'}</span><span class="bt">${inDebate()?`Amendement <b>n° ${esc(a.numero)}</b> en discussion · `:`${dgPlan(S.ex)?'Discussion générale en cours ou à venir · ':''}premier amendement appelé : <b>n° ${esc(a.numero)}</b> · `}${esc(a.place)} · ${esc((a.auteur||{}).libelle)}</span><button id="bGo">Afficher</button>`;$('#bGo').onclick=()=>{S.lastCur=null;scrollToUid(a.uid);};return;}
   const nx=st.next, today=parisNow().slice(0,10);
   const when=nx?`${nx.t.slice(0,10)===today?'aujourd\'hui':new Date(nx.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${nx.t.slice(11,16).replace(':','h')}`:'';
   const nxt=nx?(nx.p.flatMap(p=>p.d.map(d=>d.t))[0]||String((nx.p[0]||{}).o||'')).slice(0,160):'';
