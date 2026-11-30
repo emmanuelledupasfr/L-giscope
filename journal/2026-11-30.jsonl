@@ -395,3 +395,4 @@
 {"t": "2026-11-30T22:03:43", "prev": "2026-11-30T22:03:11", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000471", "num": "AS471", "sort": "Non soutenu"}
 {"t": "2026-11-30T22:05:19", "prev": "2026-11-30T22:04:48", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000254"}
 {"t": "2026-11-30T22:05:19", "prev": "2026-11-30T22:04:48", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000435", "num": "AS435", "sort": "Retiré"}
+{"t": "2026-11-30T22:06:23", "prev": "2026-11-30T22:05:53", "k": "ligne", "type": "INSCRITDG", "who": "M. Yannick FAVENNEC-BÉCOT", "grp": "Libertés, Indépendants, Outre-mer et Territoires", "min": "5", "am": "", "phase": "DG", "lib": "FAVORISER LE TRAVAIL EN CONTINU ET EN JOURNÉE VIA LA COMMANDE PUBLIQUE", "bib": "3496"}
