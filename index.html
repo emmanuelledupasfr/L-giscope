@@ -615,11 +615,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796112180"></script>
-<script src="consolide.js?v=1796112180"></script>
-<script src="agenda.js?v=1796112180"></script>
-<script src="feuille.js?v=1796112180"></script>
-<script src="orateurs.js?v=1796112180"></script>
+<script src="data.js?v=1796145342"></script>
+<script src="consolide.js?v=1796145342"></script>
+<script src="agenda.js?v=1796145342"></script>
+<script src="feuille.js?v=1796145342"></script>
+<script src="orateurs.js?v=1796145342"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -702,7 +702,9 @@ async function refreshDer(){
   S.prev[key]=Object.fromEntries(flat.map(a=>[a.uid,a.sort]));
   S.der=der;S.stats=st;S.flat=flat;
   const live=p.find(x=>x.uidOrgane===S.org&&x.uidExamen===S.ex);
-  const cu=live&&isLive()&&live.uidAmendement; if(cu!==S.cur){S.cur=cu;S.posKey=null;}
+  let cu=live&&isLive()&&live.uidAmendement; const jc=jFresh()?jCur():null;
+  if(S.org===AN&&jc&&jc.l.t==='ADT'&&flat.some(a=>a.uid===jc.l.u))cu=jc.l.u;
+  if(cu!==S.cur){S.cur=cu;S.posKey=null;}
   S.lastOk=new Date();S.err=null;
   render(); if(S.cur)loadDetail(S.cur,true);
   fetchMissing();
@@ -785,7 +787,8 @@ function defaultPos(a){
   const g=groupOf(a), det=S.detail[a.uid]||{}, m=D.amd[a.uid];
   const pour=new Set(); if(typeof g==='number'&&g>=0)pour.add(g); ((m&&m[3])||det.cosG||[]).forEach(x=>pour.add(x));
   const av=avisOf(a), rapg=(D.exm[S.ex]||{}).rapg||[];
-  return G.map((x,k)=>{ if(pour.has(k))return 1; if((av==='F'||g==='gov')&&rapg.includes(k))return 1; return 2;});
+  const SOCLE=new Set(['EPR','DEM','HOR','DR']), favo=g==='gov'||av==='F'||av==='G', defa=av==='D'||av==='d';
+  return G.map((x,k)=>{ if(pour.has(k))return 1; if((favo)&&(rapg.includes(k)||SOCLE.has(x.abbr)))return 1; if(g==='gov')return 3; if(!favo&&!defa&&!SOCLE.has(x.abbr))return 3; return 2;});
 }
 
 // ---------- texte consolidé au fil des adoptions ----------
@@ -870,6 +873,7 @@ function dgPlan(exUid){
   const total=rows.reduce((s,r)=>s+r.min,0)+gl.reduce((s,r)=>s+r.min,0);
   return {it,rows,gl,total};}
 function inDebate(){ // l'amendement « prochain à discuter » est-il réellement en discussion ? (sinon : discussion générale en cours ou à venir)
+  if(S.org===AN&&S.cur&&jFresh()){const c=jCur(); if(c&&c.l.t==='ADT')return c.l.u===S.cur; if(c&&SPK(c.l)){const j=jFor(S.ex); if(j&&j.ph.some(p=>p.i===c.i))return false;}}
   return !!S.cur&&(S.flat.some(a=>DONE(a.sort))||S.events.length>0);}
 function dgOffsetH(){const n=S.flat.filter(a=>DONE(a.sort)).length; if(n)return 0; const jr=jRemainH(S.ex); if(jr!=null)return jr; const p=dgPlan(S.ex); if(!p)return 0;
   const st=isLive()?sitting(S.org).cur:null; if(!st)return p.total/60;
@@ -1066,7 +1070,7 @@ function brief(det){ if(!det||!det.dispositif)return ''; if(det._br!==undefined)
     case 'delart':t='Supprime l\'article';break;
     case 'rewrite':t='Réécrit l\'article : '+qq((o.content||[]).join(' '),90);break;
     case 'newart':t='Article additionnel : '+qq((o.content||[]).join(' '),90);break;
-    case 'delal':t='Supprime l\''+alTxt(o.a).replace('al.','alinéa').replace(/^alinéa (\d+) (à|et)/,'alinéas $1 $2');break;
+    case 'delal':t=o.a&&o.a[0]!==o.a[1]?`Supprime les alinéas ${o.a[0]}${o.a[2]?' et ':' à '}${o.a[1]}`:`Supprime l'alinéa ${o.a?o.a[0]:''}`;break;
     case 'repal':t=`Réécrit l'${alTxt(o.a).replace('al.','alinéa')} : `+qq((o.content||[]).join(' '),80);break;
     case 'insal':t=`Insère ${o.before?'avant':'après'} l'${alTxt(o.a).replace('al.','alinéa')} : `+qq((o.content||[]).join(' '),80);break;
     case 'append':t='Complète l\'article : '+qq((o.content||[]).join(' '),80);break;
