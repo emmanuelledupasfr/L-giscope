@@ -593,3 +593,4 @@
 {"t": "2026-12-01T18:53:50", "prev": "2026-12-01T18:53:17", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000395", "num": "AS395", "sort": "Tombé"}
 {"t": "2026-12-01T18:56:05", "prev": "2026-12-01T18:55:34", "k": "ligne", "type": "INSCRITDG", "who": "M. Emmanuel BLAIRY", "grp": "Rassemblement National", "min": "5", "am": "", "phase": "DG", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
 {"t": "2026-12-01T18:56:05", "prev": "2026-12-01T18:55:34", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000414"}
+{"t": "2026-12-01T18:56:41", "prev": "2026-12-01T18:56:08", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000702"}
