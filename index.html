@@ -615,11 +615,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796145342"></script>
-<script src="consolide.js?v=1796145342"></script>
-<script src="agenda.js?v=1796145342"></script>
-<script src="feuille.js?v=1796145342"></script>
-<script src="orateurs.js?v=1796145342"></script>
+<script src="data.js?v=1796145354"></script>
+<script src="consolide.js?v=1796145354"></script>
+<script src="agenda.js?v=1796145354"></script>
+<script src="feuille.js?v=1796145354"></script>
+<script src="orateurs.js?v=1796145354"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -1603,6 +1603,11 @@ $('#video').onclick=e=>{const b=e.target.closest('[data-play]');if(b){play(b.dat
 document.querySelectorAll('[data-pm]').forEach(b=>b.onclick=()=>plMode(b.dataset.pm));
 $('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=null;}v.removeAttribute('src');v.load();$('#player').hidden=true;};
 
+
+// ---------- mise à jour automatique de l'application (évite de devoir recharger à la main) ----------
+const APPV='1796145354';
+setInterval(async()=>{try{const r=await fetch('version.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
+  if(v&&v!==APPV&&$('#drawer').hidden){location.reload();}}catch(e){}},5*60e3);
 // ---------- boot ----------
 $('#dataAsOf').textContent=`Données ouvertes : scrutins jusqu'au ${D.asof.split('-').reverse().join('/')}, données préparées le ${D.built.split('-').reverse().join('/')}.`;
 {const fb=(window.FICHES||{}).built||'';const t=fb?`${fb.slice(8,10)}/${fb.slice(5,7)} à ${fb.slice(11,16).replace(':','h')}`:'';$('#dataAsOf').textContent+=t?` Texte des amendements préchargé le ${t} (UTC).`:'';
