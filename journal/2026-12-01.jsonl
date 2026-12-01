@@ -642,3 +642,4 @@
 {"t": "2026-12-01T19:32:53", "prev": "2026-12-01T19:32:22", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000824"}
 {"t": "2026-12-01T19:32:55", "prev": "2026-12-01T19:32:22", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000828", "num": "AS828", "sort": "Adopté"}
 {"t": "2026-12-01T19:33:29", "prev": "2026-12-01T19:32:56", "k": "ligne", "type": "INSCRITDG", "who": "M. Pierrick COURBON", "grp": "Socialistes et apparentés", "min": "5", "am": "", "phase": "DG", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
+{"t": "2026-12-01T19:34:39", "prev": "2026-12-01T19:34:07", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000042"}
