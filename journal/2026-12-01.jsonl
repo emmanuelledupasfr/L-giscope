@@ -131,3 +131,4 @@
 {"t": "2026-12-01T16:51:44", "prev": "2026-12-01T16:51:12", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000240", "num": "AS240", "sort": "Non soutenu"}
 {"t": "2026-12-01T16:52:18", "prev": "2026-12-01T16:51:45", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000122"}
 {"t": "2026-12-01T16:52:19", "prev": "2026-12-01T16:51:45", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000053", "num": "AS53", "sort": "Non soutenu"}
+{"t": "2026-12-01T16:52:53", "prev": "2026-12-01T16:52:20", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Mereana REID ARBELOT, rap. cion déf.", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "RECONNAISSANCE DES VICTIMES DE L'EXPOSITION AUX ESSAIS NUCLÉAIRES FRANÇAIS (2ème lecture)", "bib": "3532"}
