@@ -579,3 +579,4 @@
 {"t": "2026-12-01T18:45:46", "prev": "2026-12-01T18:45:15", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
 {"t": "2026-12-01T18:50:55", "prev": "2026-12-01T18:50:23", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000896"}
 {"t": "2026-12-01T18:50:56", "prev": "2026-12-01T18:50:23", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000283", "num": "AS283", "sort": "Rejeté"}
+{"t": "2026-12-01T18:51:30", "prev": "2026-12-01T18:50:57", "k": "ligne", "type": "INSCRITDG", "who": "M. Matthieu BLOCH", "grp": "Union des droites pour la République", "min": "5", "am": "", "phase": "DG", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
