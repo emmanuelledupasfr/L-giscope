@@ -597,3 +597,8 @@
 {"t": "2026-12-01T19:00:38", "prev": "2026-12-01T19:00:08", "k": "ligne", "type": "INSCRITDG", "who": "Mme Corinne VIGNON", "grp": "Ensemble pour la République", "min": "5", "am": "", "phase": "DG", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
 {"t": "2026-12-01T19:04:05", "prev": "2026-12-01T19:03:34", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000001"}
 {"t": "2026-12-01T19:06:22", "prev": "2026-12-01T19:05:52", "k": "ligne", "type": "INSCRITDG", "who": "M. Aymeric CARON", "grp": "App. La France insoumise - Nouveau Front Populaire", "min": "5", "am": "", "phase": "DG", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
+{"t": "2026-12-01T19:06:59", "prev": "2026-12-01T19:06:25", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000320"}
+{"t": "2026-12-01T19:07:00", "prev": "2026-12-01T19:06:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000155", "num": "AS155", "sort": "Adopté"}
+{"t": "2026-12-01T19:07:00", "prev": "2026-12-01T19:06:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000172", "num": "AS172", "sort": "Adopté"}
+{"t": "2026-12-01T19:07:00", "prev": "2026-12-01T19:06:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000414", "num": "AS414", "sort": "Adopté"}
+{"t": "2026-12-01T19:07:00", "prev": "2026-12-01T19:06:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000702", "num": "AS702", "sort": "Adopté"}
