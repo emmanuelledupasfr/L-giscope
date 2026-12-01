@@ -764,3 +764,4 @@
 {"t": "2026-12-01T21:48:18", "prev": "2026-12-01T21:47:45", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000179", "num": "AS179", "sort": "Retiré"}
 {"t": "2026-12-01T21:48:19", "prev": "2026-12-01T21:47:45", "k": "sort", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000023", "num": "23", "sort": "Rejeté"}
 {"t": "2026-12-01T21:48:19", "prev": "2026-12-01T21:47:45", "k": "sort", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000016", "num": "16", "sort": "Rejeté"}
+{"t": "2026-12-01T21:48:51", "prev": "2026-12-01T21:48:19", "k": "ligne", "type": "SSADT", "who": "S/Adt n° 80 de M. COURBON (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3523P0D1N000080", "phase": "DA", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
