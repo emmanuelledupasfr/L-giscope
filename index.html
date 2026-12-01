@@ -615,11 +615,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796056067"></script>
-<script src="consolide.js?v=1796056067"></script>
-<script src="agenda.js?v=1796056067"></script>
-<script src="feuille.js?v=1796056067"></script>
-<script src="orateurs.js?v=1796056067"></script>
+<script src="data.js?v=1796112180"></script>
+<script src="consolide.js?v=1796112180"></script>
+<script src="agenda.js?v=1796112180"></script>
+<script src="feuille.js?v=1796112180"></script>
+<script src="orateurs.js?v=1796112180"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -980,9 +980,9 @@ function blocksOf(flat){const B=[];let cur=null;
   return B;}
 const LOST=s=>/Non soutenu|Retiré|Tombé|Irrecevable/.test(s||'');
 function wOf(blk,flat,r){ // poids d'un bloc en « amendements équivalents »
-  return blk.m.reduce((s,i,j)=>{const a=flat[i]; const base=j===0?1:(blk.kind==='dc'?0.55:(blk.kind==='id'?0.3:0.6)); return s+base*(DONE(a.sort)?1:(1-0.7*r));},0);}
+  return blk.m.reduce((s,i,j)=>{const a=flat[i]; const base=j===0?1:(blk.kind==='dc'?0.2:(blk.kind==='id'?0.05:0.6)); return s+base*(DONE(a.sort)?1:(1-0.7*r));},0);}
 function sortTimes(){ // heures auxquelles chaque sort a été constaté : journal du collecteur (+ cet onglet)
-  const M={}; ((LV.d&&LV.d.events)||[]).forEach(e=>{if(e.k==='sort'&&e.ex===S.ex){const w=evWhen(e);M[e.am]={t:tsMs(e.t),p:e.prev?tsMs(e.prev):null,exact:w.exact,txt:w.txt,tip:w.tip};}});
+  const M={}; ((LV.d&&LV.d.events)||[]).forEach(e=>{if(e.k==='sort'&&e.ex===S.ex&&DONE(e.sort)){const w=evWhen(e);M[e.am]={t:tsMs(e.t),p:e.prev?tsMs(e.prev):null,exact:w.exact,txt:w.txt,tip:w.tip};}});
   Object.entries(S.sortSeen||{}).forEach(([u,t])=>{if(!M[u])M[u]={t,p:t-30e3,exact:true,txt:hm(new Date(t)),tip:'Observé dans cet onglet'};}); return M;}
 function sittingsAhead(){ // séances publiques à venir (début ; fin estimée) — l'agenda ne publie pas l'heure de levée
   const ev=AG.filter(e=>e.s).map(e=>e.t).sort(), out=[];
@@ -1009,20 +1009,22 @@ function computeEta(){
   const ends=B.map(b=>{const ts=b.m.map(i=>M[flat[i].uid]).filter(Boolean);return ts.length===b.m.length&&ts.every(x=>x.exact)?Math.max(...ts.map(x=>x.t)):null;});
   let so=0,sp=0,n=0,last=null;
   for(let j=0;j<B.length;j++){if(ends[j]==null)continue; if(last!=null){const d=(ends[j]-ends[last])/6e4; const pr=prior.slice(last+1,j+1).reduce((s,x)=>s+x,0); if(d>0&&d<25&&j-last<=3){so+=d;sp+=pr;n++;}} last=j;}
-  const kObs=sp>0?so/sp:1; T.nObs=n; T.k=Math.min(3,Math.max(0.3,(n*kObs+3)/(n+3)));
+  const kObs=sp>0?so/sp:1; T.nObs=n; T.k=Math.min(3,Math.max(0.2,(n*kObs+10)/(n+10)));
   // point de départ : maintenant si la séance est en cours, sinon début de la prochaine séance (ou durée relative)
   const live=textLive(), now=Date.now(), cal=S.org===AN?sittingsAhead():[];
-  const firstTodo=B.findIndex(b=>b.m.some(i=>!DONE(flat[i].sort)));
+  // on repart du dernier bloc examiné : les blocs restés en arrière (réservés, non appelés) ne comptent pas
+  const lastDone=B.reduce((m,b,j)=>b.m.some(i=>DONE(flat[i].sort))?j:m,-1), curB=S.cur&&flat.findIndex(a=>a.uid===S.cur)>=0?flat.find(a=>a.uid===S.cur)._b:-1;
+  const st0=curB>=0?curB:Math.max(0,lastDone), firstTodo=B.findIndex((b,j)=>j>=st0&&b.m.some(i=>!DONE(flat[i].sort)));
   if(firstTodo<0)return;
   // temps déjà écoulé dans le bloc en cours (depuis la dernière décision mesurée)
   const lastEnd=Math.max(0,...ends.filter(x=>x!=null)); const elapsed=live&&lastEnd&&now-lastEnd<45*6e4?(now-lastEnd)/6e4:0;
   let cum=live?dgOffsetH()*60:dgOffsetH()*60, v=0;
-  for(let j=firstTodo;j<B.length;j++){
+  for(let j=firstTodo;j<B.length;j++){ if(B[j].m.every(i=>DONE(flat[i].sort)))continue;
     const d=prior[j]*T.k, startCum=cum, sd0=Math.sqrt(v);
     let dj=d; if(j===firstTodo&&elapsed)dj=Math.max(d*0.25,d-elapsed);
-    B[j].m.forEach(i=>{const a=flat[i]; if(DONE(a.sort))return; T.eta[a.uid]={mid:startCum,sd:Math.sqrt(sd0*sd0+(0.15*startCum)**2),blk:j};});
-    cum+=dj; v+=(0.7*dj)**2;}
-  T.endMin=cum; T.endSd=Math.sqrt(v+(0.15*cum)**2);
+    B[j].m.forEach(i=>{const a=flat[i]; if(DONE(a.sort))return; T.eta[a.uid]={mid:startCum,sd:Math.sqrt(sd0*sd0+(0.35*startCum)**2),blk:j};});
+    cum+=dj; v+=(1.8*dj)**2;}
+  T.endMin=cum; T.endSd=Math.sqrt(v+(0.35*cum)**2);
   Object.values(T.eta).forEach(e=>{e.lo=Math.max(0,e.mid-e.sd); e.hi=e.mid+e.sd; const w=e.hi-e.lo; e.conf=w<=20?'élevée':(w<=60?'moyenne':'faible');
     if(live){const a=place(now,e.lo,cal),b=place(now,e.hi,cal),c2=place(now,e.mid,cal); e.loMs=a.ms;e.hiMs=b.ms;e.midMs=c2.ms;e.jumps=b.jumps;}});
   T.live=live; T.info=`${T.nObs?`recalé sur ${T.nObs} durée${T.nObs>1?'s':''} mesurée${T.nObs>1?'s':''} aujourd'hui`:'rythme historique du texte'}, ${B.length} blocs (discussions communes et identiques regroupées)`;}
