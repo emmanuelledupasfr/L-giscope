@@ -149,3 +149,14 @@
 {"t": "2026-12-01T16:58:00", "prev": "2026-12-01T16:57:28", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000427", "num": "AS427", "sort": "Tombé"}
 {"t": "2026-12-01T16:58:00", "prev": "2026-12-01T16:57:28", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000564", "num": "AS564", "sort": "Tombé"}
 {"t": "2026-12-01T16:58:00", "prev": "2026-12-01T16:57:28", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000332", "num": "AS332", "sort": "Tombé"}
+{"t": "2026-12-01T16:58:33", "prev": "2026-12-01T16:58:01", "k": "ligne", "type": "INSCRITDG", "who": "M. Jean-Louis THIÉRIOT", "grp": "Droite Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "RECONNAISSANCE DES VICTIMES DE L'EXPOSITION AUX ESSAIS NUCLÉAIRES FRANÇAIS (2ème lecture)", "bib": "3532"}
+{"t": "2026-12-01T16:58:34", "prev": "2026-12-01T16:58:01", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000261"}
+{"t": "2026-12-01T16:58:35", "prev": "2026-12-01T16:58:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000707", "num": "AS707", "sort": "Tombé"}
+{"t": "2026-12-01T16:58:35", "prev": "2026-12-01T16:58:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000741", "num": "AS741", "sort": "Tombé"}
+{"t": "2026-12-01T16:58:35", "prev": "2026-12-01T16:58:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000611", "num": "AS611", "sort": "Tombé"}
+{"t": "2026-12-01T16:58:35", "prev": "2026-12-01T16:58:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000256", "num": "AS256", "sort": "Tombé"}
+{"t": "2026-12-01T16:58:35", "prev": "2026-12-01T16:58:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000131", "num": "AS131", "sort": "Tombé"}
+{"t": "2026-12-01T16:58:35", "prev": "2026-12-01T16:58:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000511", "num": "AS511", "sort": "Tombé"}
+{"t": "2026-12-01T16:58:35", "prev": "2026-12-01T16:58:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000742", "num": "AS742", "sort": "Tombé"}
+{"t": "2026-12-01T16:58:35", "prev": "2026-12-01T16:58:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000138", "num": "AS138", "sort": "Tombé"}
+{"t": "2026-12-01T16:58:35", "prev": "2026-12-01T16:58:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000312", "num": "AS312", "sort": "Tombé"}
