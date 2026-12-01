@@ -729,3 +729,6 @@
 {"t": "2026-12-01T21:19:24", "prev": "2026-12-01T21:18:50", "k": "sort", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000083", "num": "83", "sort": "Aucun"}
 {"t": "2026-12-01T21:30:50", "prev": "2026-12-01T21:30:19", "k": "ligne", "type": "ADT", "who": "Adt n° 64 de M. BOUCARD", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3523P0D1N000064", "phase": "DA", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
 {"t": "2026-12-01T21:30:50", "prev": "2026-12-01T21:30:19", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - MARDI 1ER DÉCEMBRE 21H30"}
+{"t": "2026-12-01T21:31:27", "prev": "2026-12-01T21:30:53", "k": "ligne", "type": "ADT", "who": "Adt n° 37 de M. BLAIRY (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3523P0D1N000037", "phase": "DA", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
+{"t": "2026-12-01T21:31:27", "prev": "2026-12-01T21:30:53", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000036"}
+{"t": "2026-12-01T21:31:30", "prev": "2026-12-01T21:30:53", "k": "sort", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000064", "num": "64", "sort": "Retiré"}
