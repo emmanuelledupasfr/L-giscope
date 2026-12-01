@@ -667,3 +667,11 @@
 {"t": "2026-12-01T19:45:48", "prev": "2026-12-01T19:45:12", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000026", "num": "CL26", "sort": "Non soutenu"}
 {"t": "2026-12-01T19:45:49", "prev": "2026-12-01T19:45:12", "k": "sort", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000079", "num": "79", "sort": "Aucun"}
 {"t": "2026-12-01T19:45:49", "prev": "2026-12-01T19:45:12", "k": "sort", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000080", "num": "80", "sort": "Aucun"}
+{"t": "2026-12-01T19:46:57", "prev": "2026-12-01T19:46:24", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000041"}
+{"t": "2026-12-01T19:46:59", "prev": "2026-12-01T19:46:24", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000012", "num": "CL12", "sort": "Rejeté"}
+{"t": "2026-12-01T19:46:59", "prev": "2026-12-01T19:46:24", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000027", "num": "CL27", "sort": "Non soutenu"}
+{"t": "2026-12-01T19:46:59", "prev": "2026-12-01T19:46:24", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000029", "num": "CL29", "sort": "Non soutenu"}
+{"t": "2026-12-01T19:46:59", "prev": "2026-12-01T19:46:24", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000034", "num": "CL34", "sort": "Non soutenu"}
+{"t": "2026-12-01T19:46:59", "prev": "2026-12-01T19:46:24", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000035", "num": "CL35", "sort": "Non soutenu"}
+{"t": "2026-12-01T19:46:59", "prev": "2026-12-01T19:46:24", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000032", "num": "CL32", "sort": "Non soutenu"}
+{"t": "2026-12-01T19:46:59", "prev": "2026-12-01T19:46:24", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000033", "num": "CL33", "sort": "Non soutenu"}
