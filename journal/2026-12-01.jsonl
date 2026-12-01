@@ -652,3 +652,6 @@
 {"t": "2026-12-01T19:37:32", "prev": "2026-12-01T19:37:01", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000177"}
 {"t": "2026-12-01T19:37:34", "prev": "2026-12-01T19:37:01", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000915", "num": "AS915", "sort": "Adopté"}
 {"t": "2026-12-01T19:38:07", "prev": "2026-12-01T19:37:35", "k": "ligne", "type": "INSCRITDG", "who": "Mme Elsa FAUCILLON", "grp": "Gauche Démocrate et Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
+{"t": "2026-12-01T19:40:26", "prev": "2026-12-01T19:39:55", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000854"}
+{"t": "2026-12-01T19:40:27", "prev": "2026-12-01T19:39:55", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000177", "num": "AS177", "sort": "Adopté"}
+{"t": "2026-12-01T19:40:27", "prev": "2026-12-01T19:39:55", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000853", "num": "AS853", "sort": "Adopté"}
