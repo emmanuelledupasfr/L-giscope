@@ -566,3 +566,4 @@
 {"t": "2026-12-01T18:39:58", "prev": "2026-12-01T18:39:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000150", "num": "AS150", "sort": "Adopté"}
 {"t": "2026-12-01T18:39:58", "prev": "2026-12-01T18:39:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000700", "num": "AS700", "sort": "Tombé"}
 {"t": "2026-12-01T18:41:40", "prev": "2026-12-01T18:41:09", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Ian BOUCARD, rap. cion aff. éco", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
+{"t": "2026-12-01T18:42:16", "prev": "2026-12-01T18:41:43", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000328"}
