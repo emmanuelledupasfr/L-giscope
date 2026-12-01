@@ -555,3 +555,4 @@
 {"t": "2026-12-01T18:28:22", "prev": "2026-12-01T18:27:48", "k": "sort", "ex": "EXANR5L17PO838901BTC3532P0D1", "am": "AMANR5L17PO838901BTC3532P0D1N000001", "num": "1", "sort": "Rejeté"}
 {"t": "2026-12-01T18:28:55", "prev": "2026-12-01T18:28:22", "k": "ligne", "type": "ADT", "who": "Adt n° 2 du Gouvernement (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3532P0D1N000002", "phase": "DA", "lib": "RECONNAISSANCE DES VICTIMES DE L'EXPOSITION AUX ESSAIS NUCLÉAIRES FRANÇAIS (scrutin public)", "bib": "3532"}
 {"t": "2026-12-01T18:29:33", "prev": "2026-12-01T18:28:58", "k": "sort", "ex": "EXANR5L17PO838901BTC3532P0D1", "am": "AMANR5L17PO838901BTC3532P0D1N000002", "num": "2", "sort": "Rejeté"}
+{"t": "2026-12-01T18:30:07", "prev": "2026-12-01T18:29:33", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000012"}
