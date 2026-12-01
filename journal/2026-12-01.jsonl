@@ -443,3 +443,6 @@
 {"t": "2026-12-01T17:27:40", "prev": "2026-12-01T17:27:09", "k": "ligne", "type": "INSCRITDG", "who": "M. Matthieu BLOCH", "grp": "Union des droites pour la République", "min": "5", "am": "", "phase": "DG", "lib": "RECONNAISSANCE DES VICTIMES DE L'EXPOSITION AUX ESSAIS NUCLÉAIRES FRANÇAIS (2ème lecture)", "bib": "3532"}
 {"t": "2026-12-01T17:28:15", "prev": "2026-12-01T17:27:42", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000276"}
 {"t": "2026-12-01T17:28:16", "prev": "2026-12-01T17:27:42", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000273", "num": "AS273", "sort": "Rejeté"}
+{"t": "2026-12-01T17:31:03", "prev": "2026-12-01T17:30:32", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3414P0D1", "am": "AMANR5L17PO59051B3414P0D1N000003"}
+{"t": "2026-12-01T17:31:05", "prev": "2026-12-01T17:30:32", "k": "sort", "ex": "EXANR5L17PO59051B3414P0D1", "am": "AMANR5L17PO59051B3414P0D1N000004", "num": "CL4", "sort": "Rejeté"}
+{"t": "2026-12-01T17:31:05", "prev": "2026-12-01T17:30:32", "k": "sort", "ex": "EXANR5L17PO59051B3414P0D1", "am": "AMANR5L17PO59051B3414P0D1N000011", "num": "CL11", "sort": "Rejeté"}
