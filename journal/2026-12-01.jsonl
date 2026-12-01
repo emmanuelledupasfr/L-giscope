@@ -562,3 +562,6 @@
 {"t": "2026-12-01T18:32:29", "prev": "2026-12-01T18:31:56", "k": "ligne", "type": "EXPLVOTE", "who": "M. Moerani FRÉBAULT", "grp": "Ensemble pour la République", "min": "", "am": "", "phase": "DA", "lib": "RECONNAISSANCE DES VICTIMES DE L'EXPOSITION AUX ESSAIS NUCLÉAIRES FRANÇAIS (scrutin public)", "bib": ""}
 {"t": "2026-12-01T18:34:14", "prev": "2026-12-01T18:33:43", "k": "etape-close", "phase": "DA", "lib": "RECONNAISSANCE DES VICTIMES DE L'EXPOSITION AUX ESSAIS NUCLÉAIRES FRANÇAIS"}
 {"t": "2026-12-01T18:37:41", "prev": "2026-12-01T18:37:08", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000163", "num": "AS163", "sort": "Non soutenu"}
+{"t": "2026-12-01T18:39:57", "prev": "2026-12-01T18:39:25", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000895"}
+{"t": "2026-12-01T18:39:58", "prev": "2026-12-01T18:39:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000150", "num": "AS150", "sort": "Adopté"}
+{"t": "2026-12-01T18:39:58", "prev": "2026-12-01T18:39:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000700", "num": "AS700", "sort": "Tombé"}
