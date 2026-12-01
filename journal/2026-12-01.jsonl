@@ -114,3 +114,5 @@
 {"t": "2026-12-01T16:31:07", "prev": "2026-12-01T16:30:36", "k": "etape-close", "phase": "DG", "lib": "MODERNISER LES COMMUNICATIONS D’URGENCE"}
 {"t": "2026-12-01T16:31:07", "prev": "2026-12-01T16:30:36", "k": "etape-close", "phase": "DA", "lib": "MODERNISER LES COMMUNICATIONS D’URGENCE"}
 {"t": "2026-12-01T16:34:59", "prev": "2026-12-01T16:34:28", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "RECONNAISSANCE DES VICTIMES DE L'EXPOSITION AUX ESSAIS NUCLÉAIRES FRANÇAIS (2ème lecture)", "bib": "3532"}
+{"t": "2026-12-01T16:39:23", "prev": "2026-12-01T16:38:51", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000353", "num": "AS353", "sort": "Non soutenu"}
+{"t": "2026-12-01T16:39:23", "prev": "2026-12-01T16:38:51", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000666", "num": "AS666", "sort": "Non soutenu"}
