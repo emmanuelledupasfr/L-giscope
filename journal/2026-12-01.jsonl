@@ -542,3 +542,4 @@
 {"t": "2026-12-01T18:18:34", "prev": "2026-12-01T18:18:00", "k": "sort", "ex": "EXANR5L17PO838901BTC3532P0D1", "am": "AMANR5L17PO838901BTC3532P0D1N000003", "num": "3", "sort": "Rejeté"}
 {"t": "2026-12-01T18:19:07", "prev": "2026-12-01T18:18:34", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3532P0D1", "am": "AMANR5L17PO838901BTC3532P0D1N000007"}
 {"t": "2026-12-01T18:19:10", "prev": "2026-12-01T18:18:34", "k": "sort", "ex": "EXANR5L17PO838901BTC3532P0D1", "am": "AMANR5L17PO838901BTC3532P0D1N000005", "num": "5", "sort": "Rejeté"}
+{"t": "2026-12-01T18:19:42", "prev": "2026-12-01T18:19:10", "k": "ligne", "type": "ADT", "who": "Adt n° 7 du Gouvernement (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3532P0D1N000007", "phase": "DA", "lib": "RECONNAISSANCE DES VICTIMES DE L'EXPOSITION AUX ESSAIS NUCLÉAIRES FRANÇAIS (2ème lecture)", "bib": "3532"}
