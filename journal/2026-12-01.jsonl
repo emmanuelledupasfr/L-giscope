@@ -664,3 +664,6 @@
 {"t": "2026-12-01T19:44:32", "prev": "2026-12-01T19:43:59", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000851", "num": "AS851", "sort": "Retiré"}
 {"t": "2026-12-01T19:45:11", "prev": "2026-12-01T19:44:33", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000039", "num": "CL39", "sort": "Non soutenu"}
 {"t": "2026-12-01T19:45:11", "prev": "2026-12-01T19:44:33", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000040", "num": "CL40", "sort": "Non soutenu"}
+{"t": "2026-12-01T19:45:48", "prev": "2026-12-01T19:45:12", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000026", "num": "CL26", "sort": "Non soutenu"}
+{"t": "2026-12-01T19:45:49", "prev": "2026-12-01T19:45:12", "k": "sort", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000079", "num": "79", "sort": "Aucun"}
+{"t": "2026-12-01T19:45:49", "prev": "2026-12-01T19:45:12", "k": "sort", "ex": "EXANR5L17PO838901BTC3523P0D1", "am": "AMANR5L17PO838901BTC3523P0D1N000080", "num": "80", "sort": "Aucun"}
