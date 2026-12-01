@@ -660,3 +660,5 @@
 {"t": "2026-12-01T19:43:21", "prev": "2026-12-01T19:42:48", "k": "ligne", "type": "INSCRITDG", "who": "Mme Véronique BESSE", "grp": "Non inscrit", "min": "5", "am": "", "phase": "DG", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS", "bib": "3523"}
 {"t": "2026-12-01T19:43:21", "prev": "2026-12-01T19:42:48", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000012"}
 {"t": "2026-12-01T19:43:23", "prev": "2026-12-01T19:42:48", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000013", "num": "CL13", "sort": "Rejeté"}
+{"t": "2026-12-01T19:44:31", "prev": "2026-12-01T19:43:59", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000848"}
+{"t": "2026-12-01T19:44:32", "prev": "2026-12-01T19:43:59", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000851", "num": "AS851", "sort": "Retiré"}
