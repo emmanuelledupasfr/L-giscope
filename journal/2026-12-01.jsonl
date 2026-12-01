@@ -704,3 +704,12 @@
 {"t": "2026-12-01T20:00:13", "prev": "2026-12-01T19:59:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000350", "num": "AS350", "sort": "Tombé"}
 {"t": "2026-12-01T20:00:13", "prev": "2026-12-01T19:59:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000307", "num": "AS307", "sort": "Tombé"}
 {"t": "2026-12-01T20:00:13", "prev": "2026-12-01T19:59:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000753", "num": "AS753", "sort": "Tombé"}
+{"t": "2026-12-01T20:01:22", "prev": "2026-12-01T20:00:50", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000014"}
+{"t": "2026-12-01T20:01:23", "prev": "2026-12-01T20:00:50", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000008", "num": "CL8", "sort": "Rejeté"}
+{"t": "2026-12-01T20:01:23", "prev": "2026-12-01T20:00:50", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000018", "num": "CL18", "sort": "Non soutenu"}
+{"t": "2026-12-01T20:01:23", "prev": "2026-12-01T20:00:50", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000021", "num": "CL21", "sort": "Non soutenu"}
+{"t": "2026-12-01T20:01:23", "prev": "2026-12-01T20:00:50", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000022", "num": "CL22", "sort": "Non soutenu"}
+{"t": "2026-12-01T20:01:23", "prev": "2026-12-01T20:00:50", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000019", "num": "CL19", "sort": "Non soutenu"}
+{"t": "2026-12-01T20:01:23", "prev": "2026-12-01T20:00:50", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000020", "num": "CL20", "sort": "Non soutenu"}
+{"t": "2026-12-01T20:01:23", "prev": "2026-12-01T20:00:50", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000023", "num": "CL23", "sort": "Non soutenu"}
+{"t": "2026-12-01T20:01:23", "prev": "2026-12-01T20:00:50", "k": "sort", "ex": "EXANR5L17PO59051B3395P0D1", "am": "AMANR5L17PO59051B3395P0D1N000024", "num": "CL24", "sort": "Non soutenu"}
