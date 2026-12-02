@@ -520,3 +520,4 @@
 {"t": "2026-12-02T16:53:30", "prev": "2026-12-02T16:52:58", "k": "ligne", "type": "ADT", "who": "Adt n° 23 de M. GERNIGON (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3498P0D1N000023", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
 {"t": "2026-12-02T16:53:30", "prev": "2026-12-02T16:52:58", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000023"}
 {"t": "2026-12-02T16:53:33", "prev": "2026-12-02T16:52:58", "k": "sort", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000003", "num": "3", "sort": "Rejeté"}
+{"t": "2026-12-02T16:54:43", "prev": "2026-12-02T16:54:09", "k": "sort", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000033", "num": "33", "sort": "Aucun"}
