@@ -840,3 +840,8 @@
 {"t": "2026-12-02T23:00:48", "prev": "2026-12-02T23:00:17", "k": "ligne", "type": "ADT", "who": "Adt n° 124 de M. BAZIN", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000124", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
 {"t": "2026-12-02T23:03:02", "prev": "2026-12-02T23:02:31", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000068"}
 {"t": "2026-12-02T23:03:37", "prev": "2026-12-02T23:03:05", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000124"}
+{"t": "2026-12-02T23:09:10", "prev": "2026-12-02T23:08:39", "k": "etape-close", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES"}
+{"t": "2026-12-02T23:09:10", "prev": "2026-12-02T23:08:39", "k": "etape-close", "phase": "DG", "lib": "RÉFORME DE LA LOI SUR LES FRAUDES EN MATIÈRE ARTISTIQUE"}
+{"t": "2026-12-02T23:09:10", "prev": "2026-12-02T23:08:39", "k": "etape-close", "phase": "DA", "lib": "RÉFORME DE LA LOI SUR LES FRAUDES EN MATIÈRE ARTISTIQUE"}
+{"t": "2026-12-02T23:09:10", "prev": "2026-12-02T23:08:39", "k": "etape-close", "phase": "DG", "lib": "POLITIQUE NATIONALE D'ADAPTATION AU CHANGEMENT CLIMATIQUE"}
+{"t": "2026-12-02T23:09:10", "prev": "2026-12-02T23:08:39", "k": "etape-close", "phase": "DA", "lib": "POLITIQUE NATIONALE D'ADAPTATION AU CHANGEMENT CLIMATIQUE"}
