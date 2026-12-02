@@ -549,3 +549,4 @@
 {"t": "2026-12-02T17:09:50", "prev": "2026-12-02T17:09:18", "k": "ligne", "type": "INSCRIT", "who": "M. Daniel LABARONNE", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES (scrutin public)", "bib": "3498"}
 {"t": "2026-12-02T17:09:51", "prev": "2026-12-02T17:09:18", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000002"}
 {"t": "2026-12-02T17:09:54", "prev": "2026-12-02T17:09:18", "k": "sort", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000032", "num": "32", "sort": "Adopté"}
+{"t": "2026-12-02T17:12:09", "prev": "2026-12-02T17:11:37", "k": "ligne", "type": "ADT", "who": "Adt n° 2 de M. PILATO", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3498P0D1N000002", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES (scrutin public)", "bib": "3498"}
