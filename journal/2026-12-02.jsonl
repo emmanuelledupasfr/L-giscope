@@ -418,3 +418,4 @@
 {"t": "2026-12-02T15:37:07", "prev": "2026-12-02T15:36:34", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099"}
 {"t": "2026-12-02T15:37:09", "prev": "2026-12-02T15:36:34", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099", "num": "CD99", "sort": "Adopté"}
 {"t": "2026-12-02T15:37:09", "prev": "2026-12-02T15:36:34", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000101", "num": "CD101", "sort": "Adopté"}
+{"t": "2026-12-02T15:40:11", "prev": "2026-12-02T15:39:39", "k": "ligne", "type": "INSCRITDG", "who": "M. Arnaud SIMION", "grp": "Socialistes et apparentés", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
