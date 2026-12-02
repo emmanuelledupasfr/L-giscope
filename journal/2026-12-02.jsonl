@@ -718,3 +718,10 @@
 {"t": "2026-12-02T21:40:28", "prev": "2026-12-02T21:39:56", "k": "ligne", "type": "ADT", "who": "Adt n° 93 de M. HETZEL", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000093", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
 {"t": "2026-12-02T21:40:28", "prev": "2026-12-02T21:39:56", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000093"}
 {"t": "2026-12-02T21:40:32", "prev": "2026-12-02T21:39:56", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000031", "num": "31", "sort": "Non soutenu"}
+{"t": "2026-12-02T21:42:46", "prev": "2026-12-02T21:42:16", "k": "ligne", "type": "ADT", "who": "Adt n° 115 de M. BAZIN", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000115", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
+{"t": "2026-12-02T21:42:47", "prev": "2026-12-02T21:42:16", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000097"}
+{"t": "2026-12-02T21:42:50", "prev": "2026-12-02T21:42:16", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000093", "num": "93", "sort": "Rejeté"}
+{"t": "2026-12-02T21:42:50", "prev": "2026-12-02T21:42:16", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000023", "num": "23", "sort": "Non soutenu"}
+{"t": "2026-12-02T21:42:50", "prev": "2026-12-02T21:42:16", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000022", "num": "22", "sort": "Non soutenu"}
+{"t": "2026-12-02T21:42:50", "prev": "2026-12-02T21:42:16", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000036", "num": "36", "sort": "Non soutenu"}
+{"t": "2026-12-02T21:42:50", "prev": "2026-12-02T21:42:16", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000040", "num": "40", "sort": "Non soutenu"}
