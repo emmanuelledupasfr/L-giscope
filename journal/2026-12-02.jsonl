@@ -829,3 +829,8 @@
 {"t": "2026-12-02T22:58:30", "prev": "2026-12-02T22:58:00", "k": "ligne", "type": "ADT", "who": "Adt n° 28 de Mme BLIN", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000028", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
 {"t": "2026-12-02T22:58:31", "prev": "2026-12-02T22:58:00", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000028"}
 {"t": "2026-12-02T22:58:33", "prev": "2026-12-02T22:58:00", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000104", "num": "104", "sort": "Rejeté"}
+{"t": "2026-12-02T22:59:05", "prev": "2026-12-02T22:58:33", "k": "ligne", "type": "ADT", "who": "Adt n° 11 de Mme BLIN", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000011", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
+{"t": "2026-12-02T22:59:05", "prev": "2026-12-02T22:58:33", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000011"}
+{"t": "2026-12-02T22:59:08", "prev": "2026-12-02T22:58:33", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000013", "num": "13", "sort": "Rejeté"}
+{"t": "2026-12-02T22:59:08", "prev": "2026-12-02T22:58:33", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000028", "num": "28", "sort": "Rejeté"}
+{"t": "2026-12-02T22:59:08", "prev": "2026-12-02T22:58:33", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000117", "num": "117", "sort": "Rejeté"}
