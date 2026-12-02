@@ -406,3 +406,5 @@
 {"t": "2026-12-02T15:30:19", "prev": "2026-12-02T15:29:47", "k": "ligne", "type": "INSCRITDG", "who": "Mme Nicole DUBRÉ-CHIRAT", "grp": "Ensemble pour la République", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
 {"t": "2026-12-02T15:30:58", "prev": "2026-12-02T15:30:24", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000093"}
 {"t": "2026-12-02T15:30:59", "prev": "2026-12-02T15:30:24", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000045", "num": "CD45", "sort": "Adopté"}
+{"t": "2026-12-02T15:32:11", "prev": "2026-12-02T15:31:40", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099"}
+{"t": "2026-12-02T15:32:12", "prev": "2026-12-02T15:31:40", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000093", "num": "CD93", "sort": "Adopté"}
