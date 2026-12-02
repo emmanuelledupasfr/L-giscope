@@ -856,3 +856,4 @@
 {"t": "2026-12-02T23:24:50", "prev": "2026-12-02T23:24:20", "k": "ligne", "type": "EXPLVOTE", "who": "Mme Sabine GERVAIS", "grp": "Les Démocrates", "min": "", "am": "", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": ""}
 {"t": "2026-12-02T23:26:31", "prev": "2026-12-02T23:26:00", "k": "ligne", "type": "EXPLVOTE", "who": "M. Vincent THIÉBAUT", "grp": "Horizons & Indépendants", "min": "", "am": "", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": ""}
 {"t": "2026-12-02T23:28:11", "prev": "2026-12-02T23:27:41", "k": "ligne", "type": "EXPLVOTE", "who": "M. Christophe BENTZ", "grp": "Rassemblement National", "min": "", "am": "", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": ""}
+{"t": "2026-12-02T23:36:30", "prev": "2026-12-02T23:36:00", "k": "etape-close", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES"}
