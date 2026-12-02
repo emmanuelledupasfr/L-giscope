@@ -431,3 +431,4 @@
 {"t": "2026-12-02T15:52:55", "prev": "2026-12-02T15:52:23", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000800"}
 {"t": "2026-12-02T15:52:57", "prev": "2026-12-02T15:52:23", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000762", "num": "AS762", "sort": "Non soutenu"}
 {"t": "2026-12-02T15:57:43", "prev": "2026-12-02T15:57:12", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000919"}
+{"t": "2026-12-02T15:58:21", "prev": "2026-12-02T15:57:48", "k": "ligne", "type": "INSCRITDG", "who": "M. Pierre MARLE", "grp": "App. Horizons & Indépendants", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
