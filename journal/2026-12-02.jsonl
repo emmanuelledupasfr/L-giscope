@@ -411,3 +411,6 @@
 {"t": "2026-12-02T15:32:49", "prev": "2026-12-02T15:32:16", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000013"}
 {"t": "2026-12-02T15:32:50", "prev": "2026-12-02T15:32:16", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099", "num": "CD99", "sort": "Adopté"}
 {"t": "2026-12-02T15:32:50", "prev": "2026-12-02T15:32:16", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000100", "num": "CD100", "sort": "Adopté"}
+{"t": "2026-12-02T15:35:13", "prev": "2026-12-02T15:34:42", "k": "ligne", "type": "INSCRITDG", "who": "M. René PILATO", "grp": "La France insoumise - Nouveau Front Populaire", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
+{"t": "2026-12-02T15:35:13", "prev": "2026-12-02T15:34:42", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000101"}
+{"t": "2026-12-02T15:35:15", "prev": "2026-12-02T15:34:42", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000013", "num": "CD13", "sort": "Rejeté"}
