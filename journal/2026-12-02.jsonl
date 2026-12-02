@@ -354,3 +354,4 @@
 {"t": "2026-12-02T15:04:38", "prev": "2026-12-02T15:04:03", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000085", "num": "CD85", "sort": "Adopté"}
 {"t": "2026-12-02T15:04:38", "prev": "2026-12-02T15:04:03", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000086", "num": "CD86", "sort": "Adopté"}
 {"t": "2026-12-02T15:05:14", "prev": "2026-12-02T15:04:41", "k": "etape-close", "phase": "DA", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS"}
+{"t": "2026-12-02T15:05:51", "prev": "2026-12-02T15:05:19", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. François GERNIGON, rap. cion aff. soc.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
