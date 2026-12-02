@@ -509,3 +509,6 @@
 {"t": "2026-12-02T16:50:01", "prev": "2026-12-02T16:49:25", "k": "sort", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000004", "num": "4", "sort": "Non soutenu"}
 {"t": "2026-12-02T16:50:33", "prev": "2026-12-02T16:50:01", "k": "ligne", "type": "ADT", "who": "Adt n° 25 de M. TURQUOIS", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3498P0D1N000025", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
 {"t": "2026-12-02T16:50:37", "prev": "2026-12-02T16:50:01", "k": "sort", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000027", "num": "27", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:51:43", "prev": "2026-12-02T16:51:12", "k": "ligne", "type": "ADT", "who": "Adt n° 3 de M. PILATO (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3498P0D1N000003", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
+{"t": "2026-12-02T16:51:43", "prev": "2026-12-02T16:51:12", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000003"}
+{"t": "2026-12-02T16:51:46", "prev": "2026-12-02T16:51:12", "k": "sort", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000025", "num": "25", "sort": "Rejeté"}
