@@ -523,3 +523,4 @@
 {"t": "2026-12-02T16:54:43", "prev": "2026-12-02T16:54:09", "k": "sort", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000033", "num": "33", "sort": "Aucun"}
 {"t": "2026-12-02T16:55:52", "prev": "2026-12-02T16:55:19", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000005"}
 {"t": "2026-12-02T16:55:55", "prev": "2026-12-02T16:55:19", "k": "sort", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000023", "num": "23", "sort": "Adopté"}
+{"t": "2026-12-02T16:56:27", "prev": "2026-12-02T16:55:55", "k": "ligne", "type": "ADT", "who": "Adt n° 5 de M. FRAPPÉ", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3498P0D1N000005", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
