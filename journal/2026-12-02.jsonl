@@ -626,3 +626,8 @@
 {"t": "2026-12-02T17:38:18", "prev": "2026-12-02T17:37:47", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000505"}
 {"t": "2026-12-02T17:38:54", "prev": "2026-12-02T17:38:21", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000866"}
 {"t": "2026-12-02T17:40:38", "prev": "2026-12-02T17:40:07", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Constance de PÉLICHY, rap. cion aff. soc.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
+{"t": "2026-12-02T17:41:14", "prev": "2026-12-02T17:40:41", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000068"}
+{"t": "2026-12-02T17:41:16", "prev": "2026-12-02T17:40:41", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000866", "num": "AS866", "sort": "Adopté"}
+{"t": "2026-12-02T17:41:16", "prev": "2026-12-02T17:40:41", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000069", "num": "AS69", "sort": "Adopté"}
+{"t": "2026-12-02T17:41:16", "prev": "2026-12-02T17:40:41", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000250", "num": "AS250", "sort": "Adopté"}
+{"t": "2026-12-02T17:41:16", "prev": "2026-12-02T17:40:41", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000505", "num": "AS505", "sort": "Adopté"}
