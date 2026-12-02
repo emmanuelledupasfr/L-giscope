@@ -430,3 +430,5 @@
 {"t": "2026-12-02T16:16:11", "prev": "2026-12-02T16:15:40", "k": "ligne", "type": "INSCRIT", "who": "M. Daniel LABARONNE", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
 {"t": "2026-12-02T16:16:11", "prev": "2026-12-02T16:15:40", "k": "etape-close", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES"}
 {"t": "2026-12-02T16:17:55", "prev": "2026-12-02T16:17:24", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000815"}
+{"t": "2026-12-02T16:18:31", "prev": "2026-12-02T16:17:58", "k": "ligne", "type": "INSCRIT", "who": "Mme Sandrine ROUSSEAU", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
+{"t": "2026-12-02T16:18:31", "prev": "2026-12-02T16:17:58", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000889"}
