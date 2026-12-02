@@ -442,3 +442,4 @@
 {"t": "2026-12-02T16:20:18", "prev": "2026-12-02T16:19:45", "k": "ligne", "type": "INSCRIT", "who": "M. Nicolas TURQUOIS", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
 {"t": "2026-12-02T16:20:55", "prev": "2026-12-02T16:20:21", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000486"}
 {"t": "2026-12-02T16:20:56", "prev": "2026-12-02T16:20:21", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000071", "num": "AS71", "sort": "Adopté"}
+{"t": "2026-12-02T16:21:30", "prev": "2026-12-02T16:20:58", "k": "ligne", "type": "ADT", "who": "Adt n° 1 de M. PILATO (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3498P0D1N000001", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
