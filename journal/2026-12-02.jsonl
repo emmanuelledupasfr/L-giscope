@@ -427,3 +427,6 @@
 {"t": "2026-12-02T15:48:40", "prev": "2026-12-02T15:48:09", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sandrine ROUSSEAU", "grp": "Écologiste et Social", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
 {"t": "2026-12-02T15:50:30", "prev": "2026-12-02T15:49:58", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000539"}
 {"t": "2026-12-02T15:50:32", "prev": "2026-12-02T15:49:58", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000420", "num": "AS420", "sort": "Non soutenu"}
+{"t": "2026-12-02T15:52:54", "prev": "2026-12-02T15:52:23", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sabine GERVAIS", "grp": "Les Démocrates", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
+{"t": "2026-12-02T15:52:55", "prev": "2026-12-02T15:52:23", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000800"}
+{"t": "2026-12-02T15:52:57", "prev": "2026-12-02T15:52:23", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000762", "num": "AS762", "sort": "Non soutenu"}
