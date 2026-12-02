@@ -380,3 +380,6 @@
 {"t": "2026-12-02T15:19:20", "prev": "2026-12-02T15:18:46", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000198", "num": "AS198", "sort": "Adopté"}
 {"t": "2026-12-02T15:19:54", "prev": "2026-12-02T15:19:21", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Frédéric VALLETOUX, pdt cion aff. soc.", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
 {"t": "2026-12-02T15:21:44", "prev": "2026-12-02T15:21:13", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000602"}
+{"t": "2026-12-02T15:22:58", "prev": "2026-12-02T15:22:26", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000051"}
+{"t": "2026-12-02T15:22:59", "prev": "2026-12-02T15:22:26", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000043", "num": "CD43", "sort": "Rejeté"}
+{"t": "2026-12-02T15:22:59", "prev": "2026-12-02T15:22:26", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000050", "num": "CD50", "sort": "Rejeté"}
