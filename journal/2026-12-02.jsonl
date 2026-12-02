@@ -446,3 +446,5 @@
 {"t": "2026-12-02T16:02:42", "prev": "2026-12-02T16:02:06", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000268", "num": "AS268", "sort": "Adopté"}
 {"t": "2026-12-02T16:02:42", "prev": "2026-12-02T16:02:06", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000520", "num": "AS520", "sort": "Non soutenu"}
 {"t": "2026-12-02T16:03:16", "prev": "2026-12-02T16:02:43", "k": "ligne", "type": "INSCRITDG", "who": "M. Éric GÉRARD", "grp": "Libertés, Indépendants, Outre-mer et Territoires", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
+{"t": "2026-12-02T16:03:54", "prev": "2026-12-02T16:03:21", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000864"}
+{"t": "2026-12-02T16:03:57", "prev": "2026-12-02T16:03:21", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000460", "num": "AS460", "sort": "Adopté"}
