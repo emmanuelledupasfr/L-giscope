@@ -679,3 +679,4 @@
 {"t": "2026-12-02T19:38:08", "prev": "2026-12-02T19:37:36", "k": "ligne", "type": "ADT", "who": "Adt n° 129 de M. BERNHARDT", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000129", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
 {"t": "2026-12-02T19:38:09", "prev": "2026-12-02T19:37:36", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000129"}
 {"t": "2026-12-02T19:38:12", "prev": "2026-12-02T19:37:36", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000042", "num": "42", "sort": "Rejeté"}
+{"t": "2026-12-02T19:38:44", "prev": "2026-12-02T19:38:12", "k": "ligne", "type": "ADT", "who": "Adt n° 129 de M. BERNHARDT (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000129", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
