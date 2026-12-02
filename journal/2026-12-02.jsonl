@@ -858,3 +858,4 @@
 {"t": "2026-12-02T23:28:11", "prev": "2026-12-02T23:27:41", "k": "ligne", "type": "EXPLVOTE", "who": "M. Christophe BENTZ", "grp": "Rassemblement National", "min": "", "am": "", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": ""}
 {"t": "2026-12-02T23:36:30", "prev": "2026-12-02T23:36:00", "k": "etape-close", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES"}
 {"t": "2026-12-02T23:41:28", "prev": "2026-12-02T23:40:58", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "RÉFORME DE LA LOI SUR LES FRAUDES EN MATIÈRE ARTISTIQUE", "bib": "3497"}
+{"t": "2026-12-02T23:49:13", "prev": "2026-12-02T23:48:43", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Céline CALVEZ, rap. cion aff. cult.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "RÉFORME DE LA LOI SUR LES FRAUDES EN MATIÈRE ARTISTIQUE", "bib": "3497"}
