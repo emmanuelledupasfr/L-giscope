@@ -424,3 +424,4 @@
 {"t": "2026-12-02T15:43:50", "prev": "2026-12-02T15:43:16", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000409", "num": "AS409", "sort": "Rejeté"}
 {"t": "2026-12-02T15:43:50", "prev": "2026-12-02T15:43:16", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000410", "num": "AS410", "sort": "Rejeté"}
 {"t": "2026-12-02T15:44:26", "prev": "2026-12-02T15:43:52", "k": "ligne", "type": "INSCRITDG", "who": "Mme Justine GRUET", "grp": "Droite Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
+{"t": "2026-12-02T15:48:40", "prev": "2026-12-02T15:48:09", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sandrine ROUSSEAU", "grp": "Écologiste et Social", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
