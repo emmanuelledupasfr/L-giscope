@@ -640,3 +640,4 @@
 {"t": "2026-12-02T17:47:39", "prev": "2026-12-02T17:47:06", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000402", "num": "AS402", "sort": "Adopté"}
 {"t": "2026-12-02T17:47:39", "prev": "2026-12-02T17:47:06", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000504", "num": "AS504", "sort": "Adopté"}
 {"t": "2026-12-02T17:50:29", "prev": "2026-12-02T17:49:58", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
+{"t": "2026-12-02T17:56:14", "prev": "2026-12-02T17:55:42", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Frédéric VALLETOUX, pdt cion aff. soc.", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
