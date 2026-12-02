@@ -715,3 +715,6 @@
 {"t": "2026-12-02T21:39:56", "prev": "2026-12-02T21:39:21", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000081", "num": "81", "sort": "Rejeté"}
 {"t": "2026-12-02T21:39:56", "prev": "2026-12-02T21:39:21", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000034", "num": "34", "sort": "Non soutenu"}
 {"t": "2026-12-02T21:39:56", "prev": "2026-12-02T21:39:21", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000033", "num": "33", "sort": "Non soutenu"}
+{"t": "2026-12-02T21:40:28", "prev": "2026-12-02T21:39:56", "k": "ligne", "type": "ADT", "who": "Adt n° 93 de M. HETZEL", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000093", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
+{"t": "2026-12-02T21:40:28", "prev": "2026-12-02T21:39:56", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000093"}
+{"t": "2026-12-02T21:40:32", "prev": "2026-12-02T21:39:56", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000031", "num": "31", "sort": "Non soutenu"}
