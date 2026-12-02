@@ -445,3 +445,5 @@
 {"t": "2026-12-02T16:21:30", "prev": "2026-12-02T16:20:58", "k": "ligne", "type": "ADT", "who": "Adt n° 1 de M. PILATO (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3498P0D1N000001", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
 {"t": "2026-12-02T16:22:41", "prev": "2026-12-02T16:22:10", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000399"}
 {"t": "2026-12-02T16:22:43", "prev": "2026-12-02T16:22:10", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000486", "num": "AS486", "sort": "Adopté"}
+{"t": "2026-12-02T16:30:07", "prev": "2026-12-02T16:29:36", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000044"}
+{"t": "2026-12-02T16:30:09", "prev": "2026-12-02T16:29:36", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000399", "num": "AS399", "sort": "Adopté"}
