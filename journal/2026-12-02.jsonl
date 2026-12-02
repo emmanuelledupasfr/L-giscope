@@ -837,3 +837,4 @@
 {"t": "2026-12-02T22:59:40", "prev": "2026-12-02T22:59:08", "k": "ligne", "type": "ARTICLE", "who": "ARTICLE 5", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
 {"t": "2026-12-02T22:59:40", "prev": "2026-12-02T22:59:08", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000015"}
 {"t": "2026-12-02T22:59:42", "prev": "2026-12-02T22:59:08", "k": "sort", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000011", "num": "11", "sort": "Rejeté"}
+{"t": "2026-12-02T23:00:48", "prev": "2026-12-02T23:00:17", "k": "ligne", "type": "ADT", "who": "Adt n° 124 de M. BAZIN", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000124", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
