@@ -542,3 +542,4 @@
 {"t": "2026-12-02T17:00:36", "prev": "2026-12-02T17:00:02", "k": "sort", "ex": "EXANR5L17PO838901BTC3498P0D1", "am": "AMANR5L17PO838901BTC3498P0D1N000008", "num": "8", "sort": "Rejeté"}
 {"t": "2026-12-02T17:01:08", "prev": "2026-12-02T17:00:36", "k": "ligne", "type": "SSADT", "who": "S/Adt n° 33 de Mme Sandrine ROUSSEAU", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3498P0D1N000033", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES (scrutin public)", "bib": "3498"}
 {"t": "2026-12-02T17:01:08", "prev": "2026-12-02T17:00:36", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000345"}
+{"t": "2026-12-02T17:02:18", "prev": "2026-12-02T17:01:47", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000509"}
