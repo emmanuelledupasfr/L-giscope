@@ -850,3 +850,4 @@
 {"t": "2026-12-02T23:10:17", "prev": "2026-12-02T23:09:47", "k": "etape-close", "phase": "DG", "lib": "FACILITER LA CRÉATION ET LE FONCTIONNEMENT DES COMMUNES NOUVELLES"}
 {"t": "2026-12-02T23:14:46", "prev": "2026-12-02T23:14:16", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3497P0D1", "am": "AMANR5L17PO838901BTC3497P0D1N000001"}
 {"t": "2026-12-02T23:15:21", "prev": "2026-12-02T23:14:50", "k": "ligne", "type": "EXPLVOTE", "who": "Mme Nicole DUBRÉ-CHIRAT", "grp": "Ensemble pour la République", "min": "", "am": "", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": ""}
+{"t": "2026-12-02T23:16:31", "prev": "2026-12-02T23:15:59", "k": "ligne", "type": "EXPLVOTE", "who": "Mme Gabrielle CATHALA", "grp": "La France insoumise - Nouveau Front Populaire", "min": "", "am": "", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": ""}
