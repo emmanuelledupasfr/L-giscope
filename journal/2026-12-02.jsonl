@@ -606,3 +606,4 @@
 {"t": "2026-12-02T17:16:50", "prev": "2026-12-02T17:16:19", "k": "ligne", "type": "EXPLVOTE", "who": "Mme Nicole DUBRÉ-CHIRAT", "grp": "Ensemble pour la République", "min": "", "am": "", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES (scrutin public)", "bib": ""}
 {"t": "2026-12-02T17:17:26", "prev": "2026-12-02T17:16:53", "k": "ligne", "type": "EXPLVOTE", "who": "M. René PILATO", "grp": "La France insoumise - Nouveau Front Populaire", "min": "", "am": "", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES (scrutin public)", "bib": ""}
 {"t": "2026-12-02T17:24:22", "prev": "2026-12-02T17:23:51", "k": "etape-close", "phase": "DA", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES"}
+{"t": "2026-12-02T17:26:41", "prev": "2026-12-02T17:26:10", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000922"}
