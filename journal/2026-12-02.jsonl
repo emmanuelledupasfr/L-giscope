@@ -345,112 +345,60 @@
 {"t": "2026-12-02T13:02:09", "prev": "2026-12-02T13:01:38", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000920"}
 {"t": "2026-12-02T13:02:12", "prev": "2026-12-02T13:01:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000882", "num": "AS882", "sort": "Adopté"}
 {"t": "2026-12-02T13:02:12", "prev": "2026-12-02T13:01:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000704", "num": "AS704", "sort": "Tombé"}
-{"t": "2026-12-02T15:01:34", "prev": "2026-12-02T15:01:03", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000044"}
-{"t": "2026-12-02T15:01:35", "prev": "2026-12-02T15:01:03", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000048", "num": "CD48", "sort": "Non soutenu"}
-{"t": "2026-12-02T15:03:59", "prev": "2026-12-02T15:03:27", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000085"}
-{"t": "2026-12-02T15:04:00", "prev": "2026-12-02T15:03:27", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000044", "num": "CD44", "sort": "Adopté"}
-{"t": "2026-12-02T15:04:00", "prev": "2026-12-02T15:03:27", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000069", "num": "CD69", "sort": "Adopté"}
-{"t": "2026-12-02T15:04:37", "prev": "2026-12-02T15:04:03", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000068"}
-{"t": "2026-12-02T15:04:38", "prev": "2026-12-02T15:04:03", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000085", "num": "CD85", "sort": "Adopté"}
-{"t": "2026-12-02T15:04:38", "prev": "2026-12-02T15:04:03", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000086", "num": "CD86", "sort": "Adopté"}
-{"t": "2026-12-02T15:05:14", "prev": "2026-12-02T15:04:41", "k": "etape-close", "phase": "DA", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS"}
-{"t": "2026-12-02T15:05:51", "prev": "2026-12-02T15:05:19", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. François GERNIGON, rap. cion aff. soc.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:07:41", "prev": "2026-12-02T15:07:09", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000106"}
-{"t": "2026-12-02T15:07:42", "prev": "2026-12-02T15:07:09", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000068", "num": "CD68", "sort": "Adopté"}
-{"t": "2026-12-02T15:08:19", "prev": "2026-12-02T15:07:45", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000323"}
-{"t": "2026-12-02T15:08:56", "prev": "2026-12-02T15:08:23", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000087"}
-{"t": "2026-12-02T15:08:56", "prev": "2026-12-02T15:08:23", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000920"}
-{"t": "2026-12-02T15:08:58", "prev": "2026-12-02T15:08:23", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000106", "num": "CD106", "sort": "Rejeté"}
-{"t": "2026-12-02T15:08:59", "prev": "2026-12-02T15:08:23", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000760", "num": "AS760", "sort": "Non soutenu"}
-{"t": "2026-12-02T15:10:11", "prev": "2026-12-02T15:09:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000087", "num": "CD87", "sort": "Adopté"}
-{"t": "2026-12-02T15:10:47", "prev": "2026-12-02T15:10:14", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000010"}
-{"t": "2026-12-02T15:12:37", "prev": "2026-12-02T15:12:05", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000011"}
-{"t": "2026-12-02T15:12:38", "prev": "2026-12-02T15:12:05", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000010", "num": "CD10", "sort": "Rejeté"}
-{"t": "2026-12-02T15:14:25", "prev": "2026-12-02T15:13:54", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000012"}
-{"t": "2026-12-02T15:14:26", "prev": "2026-12-02T15:13:54", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000011", "num": "CD11", "sort": "Rejeté"}
-{"t": "2026-12-02T15:16:16", "prev": "2026-12-02T15:15:43", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:16:16", "prev": "2026-12-02T15:15:43", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000043"}
-{"t": "2026-12-02T15:16:16", "prev": "2026-12-02T15:15:43", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000198"}
-{"t": "2026-12-02T15:16:18", "prev": "2026-12-02T15:15:43", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000012", "num": "CD12", "sort": "Rejeté"}
-{"t": "2026-12-02T15:16:18", "prev": "2026-12-02T15:15:43", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000088", "num": "CD88", "sort": "Adopté"}
-{"t": "2026-12-02T15:16:18", "prev": "2026-12-02T15:15:43", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000089", "num": "CD89", "sort": "Adopté"}
-{"t": "2026-12-02T15:16:19", "prev": "2026-12-02T15:15:43", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000920", "num": "AS920", "sort": "Rejeté"}
-{"t": "2026-12-02T15:16:19", "prev": "2026-12-02T15:15:43", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000323", "num": "AS323", "sort": "Rejeté"}
-{"t": "2026-12-02T15:19:17", "prev": "2026-12-02T15:18:46", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000923"}
-{"t": "2026-12-02T15:19:20", "prev": "2026-12-02T15:18:46", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000198", "num": "AS198", "sort": "Adopté"}
-{"t": "2026-12-02T15:19:54", "prev": "2026-12-02T15:19:21", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Frédéric VALLETOUX, pdt cion aff. soc.", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:21:44", "prev": "2026-12-02T15:21:13", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000602"}
-{"t": "2026-12-02T15:22:58", "prev": "2026-12-02T15:22:26", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000051"}
-{"t": "2026-12-02T15:22:59", "prev": "2026-12-02T15:22:26", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000043", "num": "CD43", "sort": "Rejeté"}
-{"t": "2026-12-02T15:22:59", "prev": "2026-12-02T15:22:26", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000050", "num": "CD50", "sort": "Rejeté"}
-{"t": "2026-12-02T15:24:47", "prev": "2026-12-02T15:24:15", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000886"}
-{"t": "2026-12-02T15:24:49", "prev": "2026-12-02T15:24:15", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000923", "num": "AS923", "sort": "Adopté"}
-{"t": "2026-12-02T15:24:49", "prev": "2026-12-02T15:24:15", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000602", "num": "AS602", "sort": "Adopté"}
-{"t": "2026-12-02T15:25:24", "prev": "2026-12-02T15:24:51", "k": "ligne", "type": "INSCRITDG", "who": "M. Thierry FRAPPÉ", "grp": "Rassemblement National", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:25:24", "prev": "2026-12-02T15:24:51", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000001"}
-{"t": "2026-12-02T15:25:26", "prev": "2026-12-02T15:24:51", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000051", "num": "CD51", "sort": "Rejeté"}
-{"t": "2026-12-02T15:25:26", "prev": "2026-12-02T15:24:51", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000090", "num": "CD90", "sort": "Adopté"}
-{"t": "2026-12-02T15:26:38", "prev": "2026-12-02T15:26:06", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000409"}
-{"t": "2026-12-02T15:27:51", "prev": "2026-12-02T15:27:19", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000052"}
-{"t": "2026-12-02T15:27:51", "prev": "2026-12-02T15:27:19", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000410"}
-{"t": "2026-12-02T15:27:52", "prev": "2026-12-02T15:27:19", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000001", "num": "CD1", "sort": "Rejeté"}
-{"t": "2026-12-02T15:27:52", "prev": "2026-12-02T15:27:19", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000091", "num": "CD91", "sort": "Adopté"}
-{"t": "2026-12-02T15:27:52", "prev": "2026-12-02T15:27:19", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000092", "num": "CD92", "sort": "Adopté"}
-{"t": "2026-12-02T15:29:04", "prev": "2026-12-02T15:28:33", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000886"}
-{"t": "2026-12-02T15:29:07", "prev": "2026-12-02T15:28:33", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000439", "num": "AS439", "sort": "Non soutenu"}
-{"t": "2026-12-02T15:29:07", "prev": "2026-12-02T15:28:33", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000636", "num": "AS636", "sort": "Non soutenu"}
-{"t": "2026-12-02T15:29:07", "prev": "2026-12-02T15:28:33", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000438", "num": "AS438", "sort": "Non soutenu"}
-{"t": "2026-12-02T15:29:07", "prev": "2026-12-02T15:28:33", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000440", "num": "AS440", "sort": "Non soutenu"}
-{"t": "2026-12-02T15:29:42", "prev": "2026-12-02T15:29:09", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000045"}
-{"t": "2026-12-02T15:29:43", "prev": "2026-12-02T15:29:09", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000052", "num": "CD52", "sort": "Rejeté"}
-{"t": "2026-12-02T15:30:19", "prev": "2026-12-02T15:29:47", "k": "ligne", "type": "INSCRITDG", "who": "Mme Nicole DUBRÉ-CHIRAT", "grp": "Ensemble pour la République", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:30:58", "prev": "2026-12-02T15:30:24", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000093"}
-{"t": "2026-12-02T15:30:59", "prev": "2026-12-02T15:30:24", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000045", "num": "CD45", "sort": "Adopté"}
-{"t": "2026-12-02T15:32:11", "prev": "2026-12-02T15:31:40", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099"}
-{"t": "2026-12-02T15:32:12", "prev": "2026-12-02T15:31:40", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000093", "num": "CD93", "sort": "Adopté"}
-{"t": "2026-12-02T15:32:49", "prev": "2026-12-02T15:32:16", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000013"}
-{"t": "2026-12-02T15:32:50", "prev": "2026-12-02T15:32:16", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099", "num": "CD99", "sort": "Adopté"}
-{"t": "2026-12-02T15:32:50", "prev": "2026-12-02T15:32:16", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000100", "num": "CD100", "sort": "Adopté"}
-{"t": "2026-12-02T15:35:13", "prev": "2026-12-02T15:34:42", "k": "ligne", "type": "INSCRITDG", "who": "M. René PILATO", "grp": "La France insoumise - Nouveau Front Populaire", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:35:13", "prev": "2026-12-02T15:34:42", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000101"}
-{"t": "2026-12-02T15:35:15", "prev": "2026-12-02T15:34:42", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000013", "num": "CD13", "sort": "Rejeté"}
-{"t": "2026-12-02T15:35:52", "prev": "2026-12-02T15:35:18", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099", "num": "CD99", "sort": "Aucun"}
-{"t": "2026-12-02T15:37:07", "prev": "2026-12-02T15:36:34", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099"}
-{"t": "2026-12-02T15:37:09", "prev": "2026-12-02T15:36:34", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099", "num": "CD99", "sort": "Adopté"}
-{"t": "2026-12-02T15:37:09", "prev": "2026-12-02T15:36:34", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000101", "num": "CD101", "sort": "Adopté"}
-{"t": "2026-12-02T15:40:11", "prev": "2026-12-02T15:39:39", "k": "ligne", "type": "INSCRITDG", "who": "M. Arnaud SIMION", "grp": "Socialistes et apparentés", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:43:48", "prev": "2026-12-02T15:43:16", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000919"}
-{"t": "2026-12-02T15:43:50", "prev": "2026-12-02T15:43:16", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000886", "num": "AS886", "sort": "Rejeté"}
-{"t": "2026-12-02T15:43:50", "prev": "2026-12-02T15:43:16", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000409", "num": "AS409", "sort": "Rejeté"}
-{"t": "2026-12-02T15:43:50", "prev": "2026-12-02T15:43:16", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000410", "num": "AS410", "sort": "Rejeté"}
-{"t": "2026-12-02T15:44:26", "prev": "2026-12-02T15:43:52", "k": "ligne", "type": "INSCRITDG", "who": "Mme Justine GRUET", "grp": "Droite Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:48:40", "prev": "2026-12-02T15:48:09", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sandrine ROUSSEAU", "grp": "Écologiste et Social", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:50:30", "prev": "2026-12-02T15:49:58", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000539"}
-{"t": "2026-12-02T15:50:32", "prev": "2026-12-02T15:49:58", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000420", "num": "AS420", "sort": "Non soutenu"}
-{"t": "2026-12-02T15:52:54", "prev": "2026-12-02T15:52:23", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sabine GERVAIS", "grp": "Les Démocrates", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:52:55", "prev": "2026-12-02T15:52:23", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000800"}
-{"t": "2026-12-02T15:52:57", "prev": "2026-12-02T15:52:23", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000762", "num": "AS762", "sort": "Non soutenu"}
-{"t": "2026-12-02T15:57:43", "prev": "2026-12-02T15:57:12", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000919"}
-{"t": "2026-12-02T15:58:21", "prev": "2026-12-02T15:57:48", "k": "ligne", "type": "INSCRITDG", "who": "M. Pierre MARLE", "grp": "App. Horizons & Indépendants", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T15:58:58", "prev": "2026-12-02T15:58:25", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000887"}
-{"t": "2026-12-02T15:59:01", "prev": "2026-12-02T15:58:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000919", "num": "AS919", "sort": "Adopté"}
-{"t": "2026-12-02T15:59:01", "prev": "2026-12-02T15:58:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000202", "num": "AS202", "sort": "Adopté"}
-{"t": "2026-12-02T15:59:01", "prev": "2026-12-02T15:58:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000539", "num": "AS539", "sort": "Adopté"}
-{"t": "2026-12-02T15:59:01", "prev": "2026-12-02T15:58:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000710", "num": "AS710", "sort": "Adopté"}
-{"t": "2026-12-02T15:59:01", "prev": "2026-12-02T15:58:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000800", "num": "AS800", "sort": "Adopté"}
-{"t": "2026-12-02T16:01:23", "prev": "2026-12-02T16:00:52", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000863"}
-{"t": "2026-12-02T16:02:01", "prev": "2026-12-02T16:01:28", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000887"}
-{"t": "2026-12-02T16:02:39", "prev": "2026-12-02T16:02:06", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000460"}
-{"t": "2026-12-02T16:02:42", "prev": "2026-12-02T16:02:06", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000887", "num": "AS887", "sort": "Adopté"}
-{"t": "2026-12-02T16:02:42", "prev": "2026-12-02T16:02:06", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000863", "num": "AS863", "sort": "Adopté"}
-{"t": "2026-12-02T16:02:42", "prev": "2026-12-02T16:02:06", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000268", "num": "AS268", "sort": "Adopté"}
-{"t": "2026-12-02T16:02:42", "prev": "2026-12-02T16:02:06", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000520", "num": "AS520", "sort": "Non soutenu"}
-{"t": "2026-12-02T16:03:16", "prev": "2026-12-02T16:02:43", "k": "ligne", "type": "INSCRITDG", "who": "M. Éric GÉRARD", "grp": "Libertés, Indépendants, Outre-mer et Territoires", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T16:03:54", "prev": "2026-12-02T16:03:21", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000864"}
-{"t": "2026-12-02T16:03:57", "prev": "2026-12-02T16:03:21", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000460", "num": "AS460", "sort": "Adopté"}
-{"t": "2026-12-02T16:05:08", "prev": "2026-12-02T16:04:37", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000204"}
-{"t": "2026-12-02T16:06:21", "prev": "2026-12-02T16:05:50", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000453"}
-{"t": "2026-12-02T16:06:59", "prev": "2026-12-02T16:06:25", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000864"}
-{"t": "2026-12-02T16:07:01", "prev": "2026-12-02T16:06:25", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000766", "num": "AS766", "sort": "Non soutenu"}
-{"t": "2026-12-02T16:07:36", "prev": "2026-12-02T16:07:03", "k": "ligne", "type": "INSCRITDG", "who": "M. Yannick MONNET", "grp": "Gauche Démocrate et Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
-{"t": "2026-12-02T16:11:12", "prev": "2026-12-02T16:10:41", "k": "ligne", "type": "INSCRITDG", "who": "M. Éric MICHOUX", "grp": "Union des droites pour la République", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
+{"t": "2026-12-02T16:11:30", "prev": "2026-12-02T14:49:38", "k": "ligne", "type": "INSCRITDG", "who": "M. Éric MICHOUX", "grp": "Union des droites pour la République", "min": "5", "am": "", "phase": "DG", "lib": "CRÉATION D'UN ORDRE NATIONAL DES AUDIOPROTHÉSISTES", "bib": "3498"}
+{"t": "2026-12-02T16:11:30", "prev": "2026-12-02T14:49:38", "k": "etape-close", "phase": "DA", "lib": "INTERDIRE LA CESSION D’ANIMAUX DE COMPAGNIE DANS LES FOIRES, SALONS ET AUTRES MANIFESTATIONS"}
+{"t": "2026-12-02T16:11:31", "prev": "2026-12-02T14:49:38", "k": "appel", "org": "PO419865", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099"}
+{"t": "2026-12-02T16:11:31", "prev": "2026-12-02T14:49:38", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000864"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000048", "num": "CD48", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000044", "num": "CD44", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000069", "num": "CD69", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000085", "num": "CD85", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000086", "num": "CD86", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000068", "num": "CD68", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000106", "num": "CD106", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000087", "num": "CD87", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000010", "num": "CD10", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000011", "num": "CD11", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000012", "num": "CD12", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000088", "num": "CD88", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000089", "num": "CD89", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000043", "num": "CD43", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000050", "num": "CD50", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000051", "num": "CD51", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000090", "num": "CD90", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000001", "num": "CD1", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000091", "num": "CD91", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000092", "num": "CD92", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000052", "num": "CD52", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000045", "num": "CD45", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000093", "num": "CD93", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000099", "num": "CD99", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000100", "num": "CD100", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000013", "num": "CD13", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO419865B3419P0D1", "am": "AMANR5L17PO419865B3419P0D1N000101", "num": "CD101", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000920", "num": "AS920", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000323", "num": "AS323", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000760", "num": "AS760", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000198", "num": "AS198", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000923", "num": "AS923", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000602", "num": "AS602", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000886", "num": "AS886", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000409", "num": "AS409", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000410", "num": "AS410", "sort": "Rejeté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000439", "num": "AS439", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000636", "num": "AS636", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000438", "num": "AS438", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000440", "num": "AS440", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000919", "num": "AS919", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000202", "num": "AS202", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000420", "num": "AS420", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000539", "num": "AS539", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000710", "num": "AS710", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000762", "num": "AS762", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000800", "num": "AS800", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000887", "num": "AS887", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000863", "num": "AS863", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000268", "num": "AS268", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000520", "num": "AS520", "sort": "Non soutenu"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000460", "num": "AS460", "sort": "Adopté"}
+{"t": "2026-12-02T16:11:32", "prev": "2026-12-02T14:49:38", "k": "sort", "ex": "EXANR5L17PO420120B3488P0D1", "am": "AMANR5L17PO420120B3488P0D1N000766", "num": "AS766", "sort": "Non soutenu"}
