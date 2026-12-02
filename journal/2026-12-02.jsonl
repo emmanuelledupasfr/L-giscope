@@ -705,3 +705,4 @@
 {"t": "2026-12-02T21:31:08", "prev": "2026-12-02T21:30:37", "k": "ligne", "type": "ARTICLE", "who": "ARTICLE PREMIER", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES (suite)", "bib": "3531"}
 {"t": "2026-12-02T21:31:08", "prev": "2026-12-02T21:30:37", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - MERCREDI 2 DÉCEMBRE - 21H30"}
 {"t": "2026-12-02T21:31:44", "prev": "2026-12-02T21:31:12", "k": "ligne", "type": "ADT", "who": "Adt n° 86 de Mme DE PÉLICHY (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3531P0D1N000086", "phase": "DA", "lib": "DIAGNOSTIC PRÉIMPLANTATOIRE DES ANEUPLOÏDIES", "bib": "3531"}
+{"t": "2026-12-02T21:32:54", "prev": "2026-12-02T21:32:23", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3531P0D1", "am": "AMANR5L17PO838901BTC3531P0D1N000086"}
