@@ -223,3 +223,6 @@
 {"t": "2026-12-03T18:13:22", "prev": "2026-12-03T18:12:50", "k": "ligne", "type": "ADT", "who": "Adt n° 62 de Mme MAUSSION", "grp": "", "min": "", "am": "AMANR5L17PO838901B3373P0D1N000062", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
 {"t": "2026-12-03T18:13:23", "prev": "2026-12-03T18:12:50", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000062"}
 {"t": "2026-12-03T18:13:27", "prev": "2026-12-03T18:12:50", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000057", "num": "57", "sort": "Rejeté"}
+{"t": "2026-12-03T18:14:35", "prev": "2026-12-03T18:14:04", "k": "ligne", "type": "ARTICLE", "who": "ARTICLE 3", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
+{"t": "2026-12-03T18:14:35", "prev": "2026-12-03T18:14:04", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000047"}
+{"t": "2026-12-03T18:14:39", "prev": "2026-12-03T18:14:04", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000062", "num": "62", "sort": "Rejeté"}
