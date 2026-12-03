@@ -229,3 +229,4 @@
 {"t": "2026-12-03T18:15:12", "prev": "2026-12-03T18:14:39", "k": "ligne", "type": "ADT", "who": "Adt n° 37 de M. MICHOUX (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901B3373P0D1N000037", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
 {"t": "2026-12-03T18:15:12", "prev": "2026-12-03T18:14:39", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000037"}
 {"t": "2026-12-03T18:15:17", "prev": "2026-12-03T18:14:39", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000047", "num": "47", "sort": "Rejeté"}
+{"t": "2026-12-03T18:15:54", "prev": "2026-12-03T18:15:17", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000037", "num": "37", "sort": "Rejeté"}
