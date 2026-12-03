@@ -241,3 +241,4 @@
 {"t": "2026-12-03T18:36:18", "prev": "2026-12-03T18:35:47", "k": "etape-close", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ"}
 {"t": "2026-12-03T18:36:56", "prev": "2026-12-03T18:36:23", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Hendrik DAVI, rap. cion dev. dur.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
 {"t": "2026-12-03T18:41:41", "prev": "2026-12-03T18:41:11", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
+{"t": "2026-12-03T18:51:14", "prev": "2026-12-03T18:50:43", "k": "ligne", "type": "INSCRITDG", "who": "Mme Marie POCHON", "grp": "Écologiste et Social", "min": "10", "am": "", "phase": "DG", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
