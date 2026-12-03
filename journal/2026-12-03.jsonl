@@ -75,3 +75,4 @@
 {"t": "2026-12-03T16:19:45", "prev": "2026-12-03T15:50:22", "k": "ligne", "type": "INSCRITDG", "who": "M. Pierrick COURBON", "grp": "Socialistes et apparentés", "min": "5", "am": "", "phase": "DG", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
 {"t": "2026-12-03T16:19:46", "prev": "2026-12-03T15:50:22", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000025"}
 {"t": "2026-12-03T16:19:50", "prev": "2026-12-03T15:50:22", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000065", "num": "65", "sort": "Aucun"}
+{"t": "2026-12-03T16:23:59", "prev": "2026-12-03T16:23:28", "k": "ligne", "type": "INSCRITDG", "who": "M. Eric LIÉGEON", "grp": "Droite Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
