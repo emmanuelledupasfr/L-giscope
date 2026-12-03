@@ -381,3 +381,6 @@
 {"t": "2026-12-03T22:50:55", "prev": "2026-12-03T22:50:24", "k": "ligne", "type": "ADT", "who": "Adt n° 3 de M. HUMBERT (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3533P0D1N000003", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
 {"t": "2026-12-03T22:50:56", "prev": "2026-12-03T22:50:24", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000003"}
 {"t": "2026-12-03T22:50:58", "prev": "2026-12-03T22:50:24", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000064", "num": "64", "sort": "Rejeté"}
+{"t": "2026-12-03T22:55:58", "prev": "2026-12-03T22:55:28", "k": "ligne", "type": "ADT", "who": "Adt n° 4 de M. HUMBERT (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3533P0D1N000004", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
+{"t": "2026-12-03T22:55:59", "prev": "2026-12-03T22:55:28", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000004"}
+{"t": "2026-12-03T22:56:01", "prev": "2026-12-03T22:55:28", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000003", "num": "3", "sort": "Rejeté"}
