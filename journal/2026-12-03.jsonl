@@ -319,3 +319,9 @@
 {"t": "2026-12-03T21:59:38", "prev": "2026-12-03T21:59:05", "k": "ligne", "type": "ADT", "who": "Adt n° 13 de Mme PANONACLE (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3533P0D1N000013", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
 {"t": "2026-12-03T21:59:42", "prev": "2026-12-03T21:59:05", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000041", "num": "41", "sort": "Adopté"}
 {"t": "2026-12-03T21:59:42", "prev": "2026-12-03T21:59:05", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000053", "num": "53", "sort": "Tombé"}
+{"t": "2026-12-03T22:03:50", "prev": "2026-12-03T22:03:19", "k": "ligne", "type": "ARTICLE", "who": "ARTICLE PREMIER", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
+{"t": "2026-12-03T22:03:50", "prev": "2026-12-03T22:03:19", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000001"}
+{"t": "2026-12-03T22:03:54", "prev": "2026-12-03T22:03:19", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000013", "num": "13", "sort": "Adopté"}
+{"t": "2026-12-03T22:03:54", "prev": "2026-12-03T22:03:19", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000054", "num": "54", "sort": "Tombé"}
+{"t": "2026-12-03T22:03:54", "prev": "2026-12-03T22:03:19", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000055", "num": "55", "sort": "Tombé"}
+{"t": "2026-12-03T22:03:54", "prev": "2026-12-03T22:03:19", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000056", "num": "56", "sort": "Tombé"}
