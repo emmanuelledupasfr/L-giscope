@@ -254,3 +254,4 @@
 {"t": "2026-12-03T19:38:54", "prev": "2026-12-03T19:38:18", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000122", "num": "122", "sort": "Aucun"}
 {"t": "2026-12-03T19:44:14", "prev": "2026-12-03T19:43:43", "k": "etape-close", "phase": "DG", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES"}
 {"t": "2026-12-03T19:47:14", "prev": "2026-12-03T19:46:43", "k": "ligne", "type": "ADT", "who": "Adt n° 98 de M. ALFANDARI", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3533P0D1N000098", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
+{"t": "2026-12-03T19:50:12", "prev": "2026-12-03T19:49:42", "k": "ligne", "type": "ADT", "who": "Adt n° 98 de M. ALFANDARI (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3533P0D1N000098", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
