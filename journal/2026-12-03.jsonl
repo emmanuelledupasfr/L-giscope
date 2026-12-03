@@ -157,3 +157,7 @@
 {"t": "2026-12-03T17:30:25", "prev": "2026-12-03T17:29:49", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000063", "num": "63", "sort": "Rejeté"}
 {"t": "2026-12-03T17:30:58", "prev": "2026-12-03T17:30:25", "k": "ligne", "type": "ADT", "who": "Adt n° 31 de Mme BUFFET", "grp": "", "min": "", "am": "AMANR5L17PO838901B3373P0D1N000031", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
 {"t": "2026-12-03T17:30:59", "prev": "2026-12-03T17:30:25", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000031"}
+{"t": "2026-12-03T17:31:35", "prev": "2026-12-03T17:31:03", "k": "ligne", "type": "ADT", "who": "Adt n° 32 de Mme BUFFET", "grp": "", "min": "", "am": "AMANR5L17PO838901B3373P0D1N000032", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
+{"t": "2026-12-03T17:31:36", "prev": "2026-12-03T17:31:03", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000050"}
+{"t": "2026-12-03T17:31:40", "prev": "2026-12-03T17:31:03", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000031", "num": "31", "sort": "Rejeté"}
+{"t": "2026-12-03T17:31:40", "prev": "2026-12-03T17:31:03", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000032", "num": "32", "sort": "Rejeté"}
