@@ -67,3 +67,4 @@
 {"t": "2026-12-03T15:21:17", "prev": "2026-12-03T15:20:46", "k": "etape-close", "phase": "DG", "lib": "FAIRE CONTRIBUER DAVANTAGE LES HÉRITIERS LES PLUS FORTUNÉS"}
 {"t": "2026-12-03T15:21:17", "prev": "2026-12-03T15:20:46", "k": "etape-close", "phase": "DA", "lib": "FAIRE CONTRIBUER DAVANTAGE LES HÉRITIERS LES PLUS FORTUNÉS"}
 {"t": "2026-12-03T15:21:17", "prev": "2026-12-03T15:20:46", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000016"}
+{"t": "2026-12-03T15:27:06", "prev": "2026-12-03T15:26:35", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
