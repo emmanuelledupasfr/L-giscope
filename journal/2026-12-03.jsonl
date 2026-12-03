@@ -57,3 +57,5 @@
 {"t": "2026-12-03T13:00:55", "prev": "2026-12-03T13:00:24", "k": "etape-close", "phase": "DA", "lib": "MIEUX INDEMNISER LES DÉGÂTS CAUSÉS PAR LE RETRAIT-GONFLEMENT DE L'ARGILE"}
 {"t": "2026-12-03T13:03:49", "prev": "2026-12-03T13:03:18", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 15 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO - JEUDI 3 DÉCEMBRE 15H00", "bib": ""}
 {"t": "2026-12-03T13:03:49", "prev": "2026-12-03T13:03:18", "k": "etape-close", "phase": "DA", "lib": "MIEUX INDEMNISER LES DÉGÂTS CAUSÉS PAR LE RETRAIT-GONFLEMENT DE L'ARGILE (2e lecture)"}
+{"t": "2026-12-03T15:01:27", "prev": "2026-12-03T15:00:56", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Damien GIRARD, rap. cion aff. soc.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "RENFORCER LE DROIT DE RETRAIT EN PÉRIODE DE CANICULE ET INSTAURER UN CONGÉ CLIMATIQUE", "bib": "3534"}
+{"t": "2026-12-03T15:01:27", "prev": "2026-12-03T15:00:56", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - JEUDI 3 DÉCEMBRE 15H00"}
