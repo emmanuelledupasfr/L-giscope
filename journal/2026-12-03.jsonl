@@ -307,3 +307,4 @@
 {"t": "2026-12-03T21:55:23", "prev": "2026-12-03T21:54:52", "k": "ligne", "type": "ADT", "who": "Adt n° 53 de Mme Florence GOULET (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3533P0D1N000053", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
 {"t": "2026-12-03T21:55:23", "prev": "2026-12-03T21:54:52", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000052"}
 {"t": "2026-12-03T21:55:27", "prev": "2026-12-03T21:54:52", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000099", "num": "99", "sort": "Rejeté"}
+{"t": "2026-12-03T21:56:00", "prev": "2026-12-03T21:55:27", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000041"}
