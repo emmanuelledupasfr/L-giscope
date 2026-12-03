@@ -192,3 +192,6 @@
 {"t": "2026-12-03T17:52:53", "prev": "2026-12-03T17:52:20", "k": "ligne", "type": "ADT", "who": "Adt n° 26 de Mme HIGNET", "grp": "", "min": "", "am": "AMANR5L17PO838901B3373P0D1N000026", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
 {"t": "2026-12-03T17:52:53", "prev": "2026-12-03T17:52:20", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000026"}
 {"t": "2026-12-03T17:52:58", "prev": "2026-12-03T17:52:20", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000044", "num": "44", "sort": "Rejeté"}
+{"t": "2026-12-03T17:57:04", "prev": "2026-12-03T17:56:33", "k": "ligne", "type": "ADT", "who": "Adt n° 24 de M. JORDAN (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901B3373P0D1N000024", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
+{"t": "2026-12-03T17:57:04", "prev": "2026-12-03T17:56:33", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000013"}
+{"t": "2026-12-03T17:57:08", "prev": "2026-12-03T17:56:33", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000026", "num": "26", "sort": "Rejeté"}
