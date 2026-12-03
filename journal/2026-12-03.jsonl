@@ -91,3 +91,11 @@
 {"t": "2026-12-03T16:52:54", "prev": "2026-12-03T16:52:19", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000065", "num": "65", "sort": "Rejeté"}
 {"t": "2026-12-03T16:52:54", "prev": "2026-12-03T16:52:19", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000069", "num": "69", "sort": "Rejeté"}
 {"t": "2026-12-03T16:52:54", "prev": "2026-12-03T16:52:19", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000072", "num": "72", "sort": "Rejeté"}
+{"t": "2026-12-03T16:53:27", "prev": "2026-12-03T16:52:54", "k": "ligne", "type": "ARTICLE", "who": "ARTICLE PREMIER", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
+{"t": "2026-12-03T16:53:27", "prev": "2026-12-03T16:52:54", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000002"}
+{"t": "2026-12-03T16:53:32", "prev": "2026-12-03T16:52:54", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000025", "num": "25", "sort": "Adopté"}
+{"t": "2026-12-03T16:53:32", "prev": "2026-12-03T16:52:54", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000055", "num": "55", "sort": "Tombé"}
+{"t": "2026-12-03T16:53:32", "prev": "2026-12-03T16:52:54", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000001", "num": "1", "sort": "Tombé"}
+{"t": "2026-12-03T16:53:32", "prev": "2026-12-03T16:52:54", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000034", "num": "34", "sort": "Tombé"}
+{"t": "2026-12-03T16:53:32", "prev": "2026-12-03T16:52:54", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000046", "num": "46", "sort": "Tombé"}
+{"t": "2026-12-03T16:53:32", "prev": "2026-12-03T16:52:54", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000005", "num": "5", "sort": "Tombé"}
