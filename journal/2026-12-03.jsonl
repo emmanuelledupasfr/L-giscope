@@ -171,3 +171,4 @@
 {"t": "2026-12-03T17:34:40", "prev": "2026-12-03T17:34:07", "k": "ligne", "type": "ADT", "who": "Adt n° 14 de M. JORDAN (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901B3373P0D1N000014", "phase": "DA", "lib": "GARANTIR L'ACCÈS À UN PANIER DIVERSIFIÉ DE DENRÉES ALIMENTAIRES FAVORABLES À LA SANTÉ", "bib": "3373"}
 {"t": "2026-12-03T17:34:41", "prev": "2026-12-03T17:34:07", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000014"}
 {"t": "2026-12-03T17:34:45", "prev": "2026-12-03T17:34:07", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000009", "num": "9", "sort": "Adopté"}
+{"t": "2026-12-03T17:37:08", "prev": "2026-12-03T17:36:33", "k": "sort", "ex": "EXANR5L17PO838901B3373P0D1", "am": "AMANR5L17PO838901B3373P0D1N000014", "num": "14", "sort": "Rejeté"}
