@@ -62,3 +62,4 @@
 {"t": "2026-12-03T15:11:56", "prev": "2026-12-03T15:11:25", "k": "etape-close", "phase": "DG", "lib": "RENFORCER LE DROIT DE RETRAIT EN PÉRIODE DE CANICULE ET INSTAURER UN CONGÉ CLIMATIQUE"}
 {"t": "2026-12-03T15:11:56", "prev": "2026-12-03T15:11:25", "k": "etape-close", "phase": "DA", "lib": "RENFORCER LE DROIT DE RETRAIT EN PÉRIODE DE CANICULE ET INSTAURER UN CONGÉ CLIMATIQUE"}
 {"t": "2026-12-03T15:11:56", "prev": "2026-12-03T15:11:25", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3374P0D1", "am": "AMANR5L17PO838901B3374P0D1N000006"}
+{"t": "2026-12-03T15:13:07", "prev": "2026-12-03T15:12:37", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Tristan LAHAIS, rap. cion fin.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "FAIRE CONTRIBUER DAVANTAGE LES HÉRITIERS LES PLUS FORTUNÉS", "bib": "3374"}
