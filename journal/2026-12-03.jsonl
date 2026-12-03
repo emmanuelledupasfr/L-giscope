@@ -384,3 +384,6 @@
 {"t": "2026-12-03T22:55:58", "prev": "2026-12-03T22:55:28", "k": "ligne", "type": "ADT", "who": "Adt n° 4 de M. HUMBERT (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3533P0D1N000004", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
 {"t": "2026-12-03T22:55:59", "prev": "2026-12-03T22:55:28", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000004"}
 {"t": "2026-12-03T22:56:01", "prev": "2026-12-03T22:55:28", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000003", "num": "3", "sort": "Rejeté"}
+{"t": "2026-12-03T22:59:54", "prev": "2026-12-03T22:59:23", "k": "ligne", "type": "ADT", "who": "Adt n° 66 de Mme Florence GOULET (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3533P0D1N000066", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES", "bib": "3533"}
+{"t": "2026-12-03T22:59:54", "prev": "2026-12-03T22:59:23", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000066"}
+{"t": "2026-12-03T22:59:57", "prev": "2026-12-03T22:59:23", "k": "sort", "ex": "EXANR5L17PO838901BTC3533P0D1", "am": "AMANR5L17PO838901BTC3533P0D1N000004", "num": "4", "sort": "Rejeté"}
