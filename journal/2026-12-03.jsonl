@@ -414,3 +414,4 @@
 {"t": "2026-12-03T23:40:31", "prev": "2026-12-03T23:40:00", "k": "etape-close", "phase": "DA", "lib": "PROTÉGER NOS FORÊTS EN ENCADRANT LES COUPES RASES"}
 {"t": "2026-12-03T23:40:31", "prev": "2026-12-03T23:40:00", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3527P0D1", "am": "AMANR5L17PO838901BTC3527P0D1N000002"}
 {"t": "2026-12-03T23:43:19", "prev": "2026-12-03T23:42:49", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Christine ARRIGHI, rap. cion dev. dur.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "CRÉER UN PARC SOCIAL D'UN MILLION D'AUTOMOBILES ÉLECTRIQUES À LOYER MODÉRÉ", "bib": "3527"}
+{"t": "2026-12-03T23:52:48", "prev": "2026-12-03T23:52:18", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "CRÉER UN PARC SOCIAL D'UN MILLION D'AUTOMOBILES ÉLECTRIQUES À LOYER MODÉRÉ", "bib": "3527"}
