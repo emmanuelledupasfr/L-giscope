@@ -38,3 +38,4 @@
 {"t": "2026-12-04T09:34:31", "prev": "2026-12-04T09:33:58", "k": "sort", "ex": "EXANR5L17PO838901BTC3497P0D1", "am": "AMANR5L17PO838901BTC3497P0D1N000014", "num": "14", "sort": "Adopté"}
 {"t": "2026-12-04T09:35:03", "prev": "2026-12-04T09:34:31", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3499P0D1", "am": "AMANR5L17PO838901BTC3499P0D1N000004"}
 {"t": "2026-12-04T09:36:42", "prev": "2026-12-04T09:36:12", "k": "etape-close", "phase": "DA", "lib": "RÉFORME DE LA LOI SUR LES FRAUDES EN MATIÈRE ARTISTIQUE"}
+{"t": "2026-12-04T09:37:16", "prev": "2026-12-04T09:36:45", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "POLITIQUE NATIONALE D'ADAPTATION AU CHANGEMENT CLIMATIQUE", "bib": "3499"}
