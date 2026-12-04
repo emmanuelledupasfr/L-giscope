@@ -49,3 +49,5 @@
 {"t": "2026-12-04T10:23:15", "prev": "2026-12-04T10:22:45", "k": "ligne", "type": "INSCRITDG", "who": "M. Romain ESKENAZI", "grp": "Socialistes et apparentés", "min": "5", "am": "", "phase": "DG", "lib": "POLITIQUE NATIONALE D'ADAPTATION AU CHANGEMENT CLIMATIQUE", "bib": "3499"}
 {"t": "2026-12-04T10:32:06", "prev": "2026-12-04T10:31:36", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3499P0D1", "am": "AMANR5L17PO838901BTC3499P0D1N000005"}
 {"t": "2026-12-04T10:32:09", "prev": "2026-12-04T10:31:36", "k": "sort", "ex": "EXANR5L17PO838901BTC3499P0D1", "am": "AMANR5L17PO838901BTC3499P0D1N000004", "num": "4", "sort": "Rejeté"}
+{"t": "2026-12-04T10:34:20", "prev": "2026-12-04T10:33:49", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3499P0D1", "am": "AMANR5L17PO838901BTC3499P0D1N000006"}
+{"t": "2026-12-04T10:34:22", "prev": "2026-12-04T10:33:49", "k": "sort", "ex": "EXANR5L17PO838901BTC3499P0D1", "am": "AMANR5L17PO838901BTC3499P0D1N000005", "num": "5", "sort": "Rejeté"}
