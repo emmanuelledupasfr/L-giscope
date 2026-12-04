@@ -4,3 +4,10 @@
 {"t": "2026-12-04T02:02:03", "prev": "2026-12-03T23:36:05", "k": "etape-close", "phase": "DA", "lib": "CRÉER UN PARC SOCIAL D'UN MILLION D'AUTOMOBILES ÉLECTRIQUES À LOYER MODÉRÉ"}
 {"t": "2026-12-04T02:02:03", "prev": "2026-12-03T23:36:05", "k": "etape-close", "phase": "DG", "lib": "EXCLUSIVITÉ DE LA RÉVISION CONSTITUTIONNELLE PAR LA PROCÉDURE PRÉVUE À L'ART. 89 C"}
 {"t": "2026-12-04T02:02:03", "prev": "2026-12-03T23:36:05", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3497P0D1", "am": "AMANR5L17PO838901BTC3497P0D1N000001"}
+{"t": "2026-12-04T09:26:36", "prev": "2026-12-04T02:02:07", "k": "ligne", "type": "ADT", "who": "Adt n° 4 de Mme CALVEZ", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3497P0D1N000004", "phase": "DA", "lib": "RÉFORME DE LA LOI SUR LES FRAUDES EN MATIÈRE ARTISTIQUE", "bib": "3497"}
+{"t": "2026-12-04T09:26:36", "prev": "2026-12-04T02:02:07", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - VENDREDI 4 DÉCEMBRE - 9H"}
+{"t": "2026-12-04T09:26:36", "prev": "2026-12-04T02:02:07", "k": "etape-close", "phase": "DG", "lib": "RÉFORME DE LA LOI SUR LES FRAUDES EN MATIÈRE ARTISTIQUE"}
+{"t": "2026-12-04T09:26:37", "prev": "2026-12-04T02:02:07", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3497P0D1", "am": "AMANR5L17PO838901BTC3497P0D1N000004"}
+{"t": "2026-12-04T09:26:39", "prev": "2026-12-04T02:02:07", "k": "sort", "ex": "EXANR5L17PO838901BTC3497P0D1", "am": "AMANR5L17PO838901BTC3497P0D1N000001", "num": "1", "sort": "Adopté"}
+{"t": "2026-12-04T09:26:39", "prev": "2026-12-04T02:02:07", "k": "sort", "ex": "EXANR5L17PO838901BTC3497P0D1", "am": "AMANR5L17PO838901BTC3497P0D1N000002", "num": "2", "sort": "Adopté"}
+{"t": "2026-12-04T09:26:39", "prev": "2026-12-04T02:02:07", "k": "sort", "ex": "EXANR5L17PO838901BTC3497P0D1", "am": "AMANR5L17PO838901BTC3497P0D1N000003", "num": "3", "sort": "Adopté"}
