@@ -23,3 +23,5 @@
 {"t": "2026-12-08T12:36:14", "prev": "2026-12-08T12:35:41", "k": "sort", "ex": "EXANR5L17PO838901B3488P0D1", "am": "AMANR5L17PO838901B3488P0D1N001173", "num": "1173", "sort": "Aucun"}
 {"t": "2026-12-08T12:37:55", "prev": "2026-12-08T12:37:22", "k": "sort", "ex": "EXANR5L17PO838901B3488P0D1", "am": "AMANR5L17PO838901B3488P0D1N001330", "num": "1330", "sort": "Aucun"}
 {"t": "2026-12-08T15:51:44", "prev": "2026-12-08T15:51:11", "k": "sort", "ex": "EXANR5L17PO838901B3488P0D1", "am": "AMANR5L17PO838901B3488P0D1N001335", "num": "1335", "sort": "Aucun"}
+{"t": "2026-12-08T15:54:27", "prev": "2026-12-08T15:53:56", "k": "ligne", "type": "INSCRITQAG", "who": "Mme Sabrina SEBAIHI", "grp": "Écologiste et Social", "min": "", "am": "", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT", "bib": ""}
+{"t": "2026-12-08T15:54:27", "prev": "2026-12-08T15:53:56", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO"}
