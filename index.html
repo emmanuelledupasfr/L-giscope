@@ -493,6 +493,7 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 .st-g span{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
 .st-g b{font-size:1.15rem}.st-g small{font-size:.74rem;color:var(--muted)}
 .st-ad{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.86rem;margin-top:4px}
+.dot.warn{background:var(--warn);box-shadow:0 0 0 3px var(--warn-soft)}
 </style>
 </head>
 <body>
@@ -615,11 +616,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796746499"></script>
-<script src="consolide.js?v=1796746499"></script>
-<script src="agenda.js?v=1796746499"></script>
-<script src="feuille.js?v=1796746499"></script>
-<script src="orateurs.js?v=1796746499"></script>
+<script src="data.js?v=1796759604"></script>
+<script src="consolide.js?v=1796759604"></script>
+<script src="agenda.js?v=1796759604"></script>
+<script src="feuille.js?v=1796759604"></script>
+<script src="orateurs.js?v=1796759604"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -657,11 +658,33 @@ function isFol(a,g){const lib=norm((a.auteur||{}).libelle);return S.fol.some(f=>
 
 const parisNow=()=>new Date().toLocaleString('sv-SE',{timeZone:'Europe/Paris'}).replace(' ','T').slice(0,16);
 const addMin=(t,m)=>{const d=new Date(t+':00Z');d.setUTCMinutes(d.getUTCMinutes()+m);return d.toISOString().slice(0,16);};
+
+// ---------- état réel de la séance publique (feuille jaune de la Direction de la séance) ----------
+// « PROCHAINE SÉANCE … » surligné = séance levée ; ligne « suspension » surlignée = suspendue ; sinon ligne surlignée du jour = en séance.
+const MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+function seanceState(){
+  const fs=[J.d&&J.d.seen,LV.d&&LV.d.health&&LV.d.health.jaune==='ok'&&LV.d.seen].filter(Boolean).sort().pop();
+  if(!J.d||!fs||Date.now()-Date.parse(fs+'+01:00')>20*6e4)return {st:'unknown'};
+  const today=parisNow().slice(0,10), hl=[]; J.d.phases.forEach(p=>p.l.forEach(l=>{if(l.h)hl.push({...l,ph:p.type});}));
+  const nxt=hl.filter(l=>/^NEXTSEANCE/.test(l.t)).map(l=>l.l);
+  let next=null;
+  if(nxt.length){const t=nxt.join(' ').toLowerCase(), m=t.match(/(\d{1,2})(?:er)?\s+([a-zéû]+)/), h=t.match(/(\d{1,2})\s*heures?(?:\s*(\d{2}))?/);
+    if(m&&MOIS.includes(m[2])){const y=+today.slice(0,4)+((MOIS.indexOf(m[2])+1)<+today.slice(5,7)?1:0);
+      next=`${y}-${String(MOIS.indexOf(m[2])+1).padStart(2,'0')}-${String(m[1]).padStart(2,'0')}T${String(h?h[1]:15).padStart(2,'0')}:${h&&h[2]?h[2]:'00'}`;}
+    return {st:'closed',next,label:nxt.join(' ').toLowerCase().replace(/^prochaine séance\s*/,'')};}
+  if(hl.some(l=>/SUSP/i.test(l.t)||/suspen/i.test(l.l)))return {st:'suspended',since:J.d.extract||J.d.seen};
+  if(J.d.date&&J.d.date.slice(0,10)>today)return {st:'closed',next:J.d.date.slice(0,16)};
+  if(J.d.date&&J.d.date.slice(0,10)===today&&hl.some(l=>l.t!=='LIBRE'))return {st:'open'};
+  return {st:'unknown'};}
 function sitting(org){ // réunion de l'agenda en cours, ou prochaine, pour cet organe
   const now=parisNow(), ev=AG.filter(e=>org===AN?e.s:e.o===org);
   const cur=ev.find(e=>addMin(e.t,-15)<=now&&now<=(e.f?e.t.slice(0,11)+e.f:addMin(e.t,360)));
-  const next=ev.find(e=>e.t>now); return {cur,next,known:ev.length>0&&AG.length&&AG[AG.length-1].t>now};}
+  let next=ev.find(e=>e.t>now);
+  if(org===AN){const ss=seanceState(); if(ss.st==='closed'){const n2=ss.next?(ev.find(e=>e.t===ss.next)||{t:ss.next,p:[],s:1}):ev.find(e=>e.t>now&&e.t.slice(0,10)>now.slice(0,10)); return {cur:null,next:n2||next,known:true,closed:true,ss};}
+    if(ss.st==='open'||ss.st==='suspended'){const c2=cur||ev.filter(e=>e.t<=now).pop()||{t:now,p:[],s:1}; return {cur:c2,next,known:true,ss};}}
+  return {cur,next,known:ev.length>0&&AG.length&&AG[AG.length-1].t>now};}
 function isLive(){
+  if(S.org===AN){const ss=seanceState(); if(ss.st==='closed'||ss.st==='suspended')return false;}
   const flag=S.prochains.some(p=>p.uidOrgane===S.org&&p.uidAmendement&&S.examens.some(e=>e.uid===p.uidExamen&&e.statut==='En cours'));
   if(!flag)return false;
   if(S.events.some(t=>Date.now()-t<20*60e3))return true; // un sort vient de changer
@@ -953,13 +976,14 @@ function evHtmlLine(e){const w=evWhen(e); let what='',cls='';
     else{const k=gIdx(e.grp);what=`<b>${esc(spkName({t:e.type,l:e.who}).nm)}</b>${k>=0?` <span class="chip"><span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)}</span>`:''} à la tribune <span class="muted">· ${esc((PHL[e.phase]||e.phase||'').toLowerCase())}</span>`;cls='spk';}}
   else if(e.k==='sort'){what=`N° ${esc(e.num)} : <b>${esc(e.sort.toLowerCase())}</b>`;cls=/Adopt/.test(e.sort)?'ok':'ko';}
   else if(e.k==='appel'){const a=S.flat.find(x=>x.uid===e.am);if(!a)return '';what=`N° ${esc(a.numero)} appelé`;cls='am';}
+  else if(e.k==='seance'){what=`<b>${esc({open:'Séance ouverte',suspended:'Séance suspendue',closed:'Séance levée'}[e.etat]||e.etat)}</b>${e.etat==='closed'&&e.next?` <span class="muted">· prochaine séance ${esc(e.next)}</span>`:''}`;cls='step';}
   else if(e.k==='etape-close'){if(J.d&&J.d.phases.some(p=>p.type===e.phase&&lbN(p.lib)===lbN(e.lib)))return '';what=`Fin : ${esc((PHL[e.phase]||e.phase).toLowerCase())} <span class="muted">· ${esc(cap(e.lib))}</span>`;cls='step';}
   else return '';
   return `<li class="ev-${cls}"${e.am?` data-goam="${esc(e.am)}"`:''}><time title="${esc(w.tip)}" class="${w.exact?'':'approx'}">${w.txt}</time><span>${what}</span></li>`;}
 const cap=t=>{t=String(t||'').toLowerCase();return t.charAt(0).toUpperCase()+t.slice(1);};
 function renderFil(){const box=$('#fil'); if(!box)return; const d=LV.d; if(!d||!d.events){box.hidden=true;return;}
   const ex=S.examens.find(x=>x.uid===S.ex), b=ex?bib(ex.texte.bibard):'';
-  const evs=d.events.filter(e=>e.t.slice(0,10)===parisNow().slice(0,10)).filter(e=>S.org===AN?(e.k==='ligne'||e.k==='etape-close'||e.ex===S.ex||(e.k==='appel'&&e.org===AN)):(e.ex===S.ex||(e.k==='appel'&&e.org===S.org)));
+  const evs=d.events.filter(e=>e.t.slice(0,10)===parisNow().slice(0,10)).filter(e=>S.org===AN?(e.k==='seance'||e.k==='ligne'&&!/^NEXTSEANCE/.test(e.type)||e.k==='etape-close'||e.ex===S.ex||(e.k==='appel'&&e.org===AN)):(e.ex===S.ex||(e.k==='appel'&&e.org===S.org)));
   const items=evs.slice().reverse().map(evHtmlLine).filter(Boolean).slice(0,30);
   box.hidden=false; const st=liveStale();
   box.innerHTML=`<div class="lbl">Fil de la séance${items.length?` <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:500">· ${items.length} événement${items.length>1?'s':''} aujourd'hui</span>`:''}</div>
@@ -1247,6 +1271,8 @@ function renderLive(){
   const ok=S.lastOk&&!S.err, live=isLive();
   $('#dot').className='dot'+(ok&&live?' on':'');
   let nx='';if(!live){const st=sitting(S.org);if(st.next){const d=st.next.t.slice(0,10),today=parisNow().slice(0,10);nx=` · prochaine réunion ${d===today?'aujourd\'hui':new Date(d+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'})} à ${st.next.t.slice(11,16).replace(':','h')}`;}}
+  const ssH=S.org===AN?seanceState().st:'';
+  if(ssH==='closed'||ssH==='suspended'){const n=sitting(AN).next;$('#liveTxt').textContent=(ssH==='closed'?'Séance levée':'Séance suspendue')+(ssH==='closed'&&n?` · reprise ${n.t.slice(0,10)===parisNow().slice(0,10)?'aujourd\'hui':new Date(n.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'})} à ${n.t.slice(11,16).replace(':','h')}`:'');return;}
   $('#liveTxt').textContent=S.err?'Connexion à eLiasse impossible, nouvel essai…':(S.lastOk?`${live?'En direct':(S.org===AN?'Pas de séance en cours':'Pas de réunion en cours')+nx} · actualisé à ${S.lastOk.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}`:'Connexion…');
 }
 function render(){computeEta();if(!$('#v-direct').hidden)renderHome();if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();renderStats();recordPreds();checkAlerts();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
@@ -1470,7 +1496,7 @@ function renderHome(){
   const isS=curEx&&S.ex===curEx.uid, n=isS?S.flat.length:0, nd=isS?S.flat.filter(a=>DONE(a.sort)).length:0;
   const nx=st.next, when=nx?`${nx.t.slice(0,10)===today?'aujourd\'hui':new Date(nx.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${nx.t.slice(11,16).replace(':','h')}`:'';
   const seance=`<article class="h-card h-seance${inSeance?' on':''}"><div class="lbl">Séance publique</div>
-    <div class="h-state">${inSeance?'<span class="dot on"></span> En séance':'<span class="dot"></span> Pas de séance en cours'}</div>
+    <div class="h-state">${st.ss&&st.ss.st==='suspended'?'<span class="dot warn"></span> Séance suspendue':(inSeance?'<span class="dot on"></span> En séance':(st.closed?'<span class="dot"></span> Séance levée':'<span class="dot"></span> Pas de séance en cours'))}</div>
     ${inSeance&&curEx?`<h2>${esc(curEx.texte.libelle)}</h2>${what}${isS&&n?`<div class="h-prog"><div class="progress"><i style="width:${nd/n*100}%"></i></div><span>${nd} / ${n} amendements${T.live&&T.endMin!=null?` · fin estimée ${(()=>{const cal=sittingsAhead(),ev=evPlan(S.ex)?evPlan(S.ex).total:0,a=place(Date.now(),Math.max(0,T.endMin+ev-T.endSd),cal),b=place(Date.now(),T.endMin+ev+T.endSd,cal);return hmS(a.ms)+'–'+hmS(b.ms);})()}`:''}</span></div>`:''}
       <button class="pri" data-goex="${esc(curEx.uid)}" data-org="${AN}">Suivre le dérouleur</button>`
       :`<p class="muted">${nx?`Prochaine séance ${esc(when)}`:'Aucune séance annoncée dans l\'agenda.'}</p>${nx&&nx.p?`<ul class="h-odj">${nx.p.flatMap(p=>p.d.map(d=>d.t)).filter(Boolean).slice(0,4).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}`}</article>`;
@@ -1562,10 +1588,12 @@ function renderBanner(){
     b.innerHTML=`<span class="st"><span class="dot on"></span>À la tribune</span><span class="bt"><b>${esc(jb.nm)}</b>${k>=0?` · ${esc(G[k].abbr)}`:''}${role?` · ${esc(ROLE(role))}`:''} · ${esc((PHL[jb.c.p.type]||jb.c.p.type).toLowerCase())}${jb.c.l.m?` · ${esc(jb.c.l.m)} min`:''}${jb.ex&&jb.ex.uid!==S.ex?` · ${esc(jb.ex.texte.libelle.slice(0,90))}`:''}</span>${jb.ex&&jb.ex.uid!==S.ex?'<button id="bGo">Afficher ce texte</button>':''}`;
     const bg=$('#bGo'); if(bg)bg.onclick=()=>{S.org=AN;S.ex=jb.ex.uid;S.sel=null;S.lastCur=null;$('#selOrg').value=S.org;fillEx();$('#selEx').value=S.ex;refreshDer().catch(fail);};return;}
   if(live&&a){b.innerHTML=`<span class="st"><span class="dot on"></span>${S.org===AN?'En séance':'En réunion'}</span><span class="bt">${inDebate()?`Amendement <b>n° ${esc(a.numero)}</b> en discussion · `:`${dgPlan(S.ex)?'Discussion générale en cours ou à venir · ':''}premier amendement appelé : <b>n° ${esc(a.numero)}</b> · `}${esc(a.place)} · ${esc((a.auteur||{}).libelle)}</span><button id="bGo">Afficher</button>`;$('#bGo').onclick=()=>{S.lastCur=null;scrollToUid(a.uid);};return;}
+  const ss=S.org===AN?seanceState():{st:'unknown'};
+  if(ss.st==='suspended'){b.classList.add('on');b.innerHTML=`<span class="st"><span class="dot warn"></span>Séance suspendue</span><span class="bt">depuis ${esc(hhmm(ss.since))} environ, d'après la Direction de la séance</span>`;return;}
   const nx=st.next, today=parisNow().slice(0,10);
   const when=nx?`${nx.t.slice(0,10)===today?'aujourd\'hui':new Date(nx.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${nx.t.slice(11,16).replace(':','h')}`:'';
   const nxt=nx?(nx.p.flatMap(p=>p.d.map(d=>d.t))[0]||String((nx.p[0]||{}).o||'')).slice(0,160):'';
-  b.innerHTML=`<span class="st"><span class="dot"></span>${S.org===AN?'Pas de séance en cours':'Pas de réunion en cours'}</span><span class="bt">${nx?`Prochaine ${S.org===AN?'séance':'réunion'} <b style="font-family:var(--sans)">${esc(when)}</b>${nxt?` · <span class="muted" style="font-weight:500">${esc(nxt)}</span>`:''}`:(ex?esc(ex.texte.libelle):'')}</span>`;
+  b.innerHTML=`<span class="st"><span class="dot"></span>${S.org===AN?(ss.st==='closed'?'Séance levée':'Pas de séance en cours'):'Pas de réunion en cours'}</span><span class="bt">${nx?`Prochaine ${S.org===AN?'séance':'réunion'} <b style="font-family:var(--sans)">${esc(when)}</b>${nxt?` · <span class="muted" style="font-weight:500">${esc(nxt)}</span>`:''}`:(ex?esc(ex.texte.libelle):'')}</span>`;
 }
 $('#tBig').onclick=()=>{const on=!document.body.classList.contains('big');document.body.classList.toggle('big',on);$('#tBig').setAttribute('aria-pressed',on);ls.set('big',on);S.lastCur=null;renderList();};
 if(ls.get('big',false)){document.body.classList.add('big');$('#tBig').setAttribute('aria-pressed','true');}
@@ -1606,7 +1634,7 @@ $('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=nul
 
 
 // ---------- mise à jour automatique de l'application (évite de devoir recharger à la main) ----------
-const APPV='1796746499';
+const APPV='1796759604';
 setInterval(async()=>{try{const r=await fetch('version.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
   if(v&&v!==APPV&&$('#drawer').hidden){location.reload();}}catch(e){}},5*60e3);
 // ---------- boot ----------
