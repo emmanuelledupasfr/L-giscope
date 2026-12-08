@@ -615,11 +615,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796145354"></script>
-<script src="consolide.js?v=1796145354"></script>
-<script src="agenda.js?v=1796145354"></script>
-<script src="feuille.js?v=1796145354"></script>
-<script src="orateurs.js?v=1796145354"></script>
+<script src="data.js?v=1796746440"></script>
+<script src="consolide.js?v=1796746440"></script>
+<script src="agenda.js?v=1796746440"></script>
+<script src="feuille.js?v=1796746440"></script>
+<script src="orateurs.js?v=1796746440"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -901,7 +901,7 @@ const PHL={DG:'Discussion générale',DA:'Discussion des articles',EV:'Explicati
 const lbN=l=>String(l||'').replace(/\s*\([^)]*\)\s*$/,'');
 const SPK=l=>l.t!=='LIBRE'&&l.t!=='ARTICLE'&&l.t!=='ADT';
 const bib=s=>String(s||'').replace(/\D/g,'');
-function jFresh(){if(!J.d||!J.d.seen)return false;const t=Date.parse(J.d.seen+'+01:00');return Date.now()-t<14*36e5&&J.d.seen.slice(0,10)===parisNow().slice(0,10);}
+function jFresh(){if(!J.d||!J.d.seen)return false;const t=Date.parse(J.d.seen+'+01:00');return Date.now()-t<14*36e5&&J.d.seen.slice(0,10)===parisNow().slice(0,10)&&(!J.d.date||J.d.date.slice(0,10)===parisNow().slice(0,10));} // la feuille jaune du lendemain est publiée dès la fin de séance
 function jFor(exUid){ // phases de la feuille jaune pour ce texte (repérées par le numéro du texte sur les lignes d'amendements)
   const ex=S.examens.find(x=>x.uid===exUid); if(!J.d||!ex||ex.organeRef!==AN)return null;
   const b=bib(ex.texte.bibard), libs=new Set(J.d.phases.filter(p=>p.l.some(l=>bib(l.b)===b)).map(p=>lbN(p.lib)));
@@ -1605,7 +1605,7 @@ $('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=nul
 
 
 // ---------- mise à jour automatique de l'application (évite de devoir recharger à la main) ----------
-const APPV='1796145354';
+const APPV='1796746440';
 setInterval(async()=>{try{const r=await fetch('version.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
   if(v&&v!==APPV&&$('#drawer').hidden){location.reload();}}catch(e){}},5*60e3);
 // ---------- boot ----------

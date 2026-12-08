@@ -34,9 +34,10 @@ def push(msg, files):
 
 def slim(raw):
     r = raw['racine']; ph = []
-    for p in r['contenu'].get('phase') or []:
+    lst = lambda x: x if isinstance(x, list) else ([x] if isinstance(x, dict) else [])  # un seul élément : l'AN publie un objet, pas une liste
+    for p in lst((r.get('contenu') or {}).get('phase')):
         L = []
-        for l in p.get('ligne') or []:
+        for l in lst(p.get('ligne')):
             o = {'t': l.get('ligne_type'), 'l': l.get('ligne_libelle_1', '')}
             for k, s in (('ligne_libelle_2', 'g'), ('ligne_duree', 'm'), ('texte_bibard', 'b'), ('ligne_amendement_uid', 'u'), ('depute_tribun_id', 'd'), ('ligne_amdts_identiques', 'i')):
                 if l.get(k): o[s] = l[k]
