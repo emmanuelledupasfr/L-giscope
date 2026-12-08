@@ -108,3 +108,6 @@
 {"t": "2026-12-08T17:17:06", "prev": "2026-12-08T17:16:33", "k": "sort", "ex": "EXANR5L17PO419604B2860P0D1", "am": "AMANR5L17PO419604B2860P0D1N000099", "num": "AC99", "sort": "Adopté"}
 {"t": "2026-12-08T17:18:14", "prev": "2026-12-08T17:17:44", "k": "appel", "org": "PO419610", "ex": "EXANR5L17PO419610B3561P0D1", "am": "AMANR5L17PO419610B3561P0D1N000261"}
 {"t": "2026-12-08T17:18:49", "prev": "2026-12-08T17:18:17", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B2860P0D1", "am": "AMANR5L17PO419604B2860P0D1N000173"}
+{"t": "2026-12-08T17:19:19", "prev": "2026-12-08T17:18:53", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 14 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO", "bib": ""}
+{"t": "2026-12-08T17:19:19", "prev": "2026-12-08T17:18:53", "k": "etape-close", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT"}
+{"t": "2026-12-08T17:19:19", "prev": "2026-12-08T17:18:53", "k": "etape-close", "phase": "DG", "lib": "PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ SOCIALE POUR 2027"}
