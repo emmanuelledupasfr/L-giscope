@@ -495,6 +495,18 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 .st-ad{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.86rem;margin-top:4px}
 .dot.warn{background:var(--warn);box-shadow:0 0 0 3px var(--warn-soft)}
 .h-chrono summary{cursor:pointer;font-weight:600}.h-chrono ol{margin-top:.6rem}
+.spk{margin-top:12px;padding:12px 16px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.spk-h{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.spk-lbl{font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink,inherit)}
+.spk-sec{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--off);font-weight:700}
+.spk-now{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(225,0,15,.07)}
+.spk-nx{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:0;list-style:none;counter-reset:n}
+.spk-nx li{counter-increment:n}.spk-nx li::before{content:counter(n) ". ";color:var(--off);font-size:.85em}
+.spk-g{font-size:.82em;color:var(--off);display:inline-flex;align-items:center;gap:4px}
+.spk-tg{margin-left:auto}
+.spk-body{margin-top:12px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px}
+.spk-body>p{grid-column:1/-1}
+@media(max-width:800px){.spk-body{grid-template-columns:1fr}.spk-tg{margin-left:0}}
 </style>
 </head>
 <body>
@@ -516,6 +528,7 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <div class="gut"><div class="inner">
   <div id="followAlert"></div>
   <div class="banner" id="banner"></div>
+  <div class="spk" id="spk" hidden></div>
   <div class="card ov" id="overview"></div>
   <div class="strip" id="strip"></div>
   <div class="main">
@@ -617,11 +630,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796759984"></script>
-<script src="consolide.js?v=1796759984"></script>
-<script src="agenda.js?v=1796759984"></script>
-<script src="feuille.js?v=1796759984"></script>
-<script src="orateurs.js?v=1796759984"></script>
+<script src="data.js?v=1796762090"></script>
+<script src="consolide.js?v=1796762090"></script>
+<script src="agenda.js?v=1796762090"></script>
+<script src="feuille.js?v=1796762090"></script>
+<script src="orateurs.js?v=1796762090"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -964,6 +977,34 @@ function jBanner(){ // orateur à la tribune, s'il s'agit d'une prise de parole 
   return {c,ex,nm:spkName(c.l).nm};}
 
 
+// ---------- barre « Orateurs » : au micro, à venir, liste complète des inscrits ----------
+function renderSpk(){
+  const box=$('#spk'); if(!box)return; if(S.org!==AN){box.hidden=true;return;}
+  const today=parisNow().slice(0,10), jd=J.d&&J.d.date?J.d.date.slice(0,10):'', jOk=J.d&&(jd===today?jFresh():jd>today);
+  const all=jOk?{talk:J.d.phases.map((p,i)=>({...p,i})).filter(p=>p.type!=='DA'&&p.l.some(SPK))}:{talk:[]};
+  const ss=seanceState(), open=ss.st==='open', vn=vNow(), c=jd===today&&jFresh()?jCur():null, st=jState(all);
+  // au micro : index vidéo en priorité (instant exact), sinon ligne surlignée de la feuille jaune
+  let now='';
+  if(open&&vn&&vn.sp)now=`<span class="spk-now"><span class="dot on"></span><b>${esc(vn.sp.l)}</b><span class="muted"> depuis ${esc(hhmm(vn.sp.t))}${vn.ctx?' · '+esc(vn.ctx.l):''}</span></span>`;
+  else if(open&&c&&SPK(c.l)){const k=gIdx(c.l.g);now=`<span class="spk-now"><span class="dot on"></span><b>${esc(spkName(c.l).nm)}</b>${k>=0?' '+gChip(k):''}<span class="muted"> · ${esc((PHL[c.p.type]||'').toLowerCase())}${c.l.m?' · '+esc(c.l.m)+' min':''}</span></span>`;}
+  else if(ss.st==='suspended')now='<span class="spk-now"><span class="dot warn"></span><b>Séance suspendue</b></span>';
+  // à venir : lignes de parole non encore atteintes
+  const next=[]; all.talk.forEach(p=>p.l.forEach((l,k)=>{if(SPK(l)&&st(p,k)==='todo')next.push({p,l});}));
+  const chipOf=l=>{const k=gIdx(l.g);return k>=0?`<span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)}`:(l.t==='INTERVGVT'?'Gouv.':'');};
+  let acc=open&&c&&SPK(c.l)?jMin(c.l)/2:0; const nowMs=Date.now();
+  const nx=next.slice(0,5).map(({p,l})=>{const eta=open?new Date(nowMs+acc*6e4).toLocaleTimeString('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'}).replace(':','h'):''; acc+=jMin(l);
+    return `<li><b>${esc(spkName(l).nm)}</b> <span class="spk-g">${chipOf(l)}${l.m?` · ${esc(l.m)}’`:''}${eta?` · vers ${eta}`:''}</span></li>`;}).join('');
+  // déjà intervenus aujourd'hui (index vidéo)
+  const past=vToday()?V.d.tl.filter(e=>isPers(e.l)||e.k==='Orateur').slice(-8).reverse():[];
+  if(!now&&!next.length&&!past.length){box.hidden=true;return;}
+  box.hidden=false; const lab=jd>today&&!open?`Orateurs inscrits · séance du ${new Date(jd+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})}`:'Orateurs';
+  const t=all.talk.length?jTable(all,()=>true):null;
+  patchHTML(box,`<div class="spk-h"><span class="spk-lbl">${esc(lab)}</span>${now?`<span class="spk-sec">Au micro</span>${now}`:''}
+    ${next.length?`<span class="spk-sec">${now?'Ensuite':'À venir'}</span><ol class="spk-nx">${nx}</ol>${next.length>5?`<span class="muted small">+ ${next.length-5}</span>`:''}`:(now?'<span class="muted small">Aucun autre orateur inscrit sur la feuille jaune.</span>':'')}
+    <button class="spk-tg" aria-expanded="${!!S.spkOpen}">${S.spkOpen?'Masquer':'Liste complète'}</button></div>
+    ${S.spkOpen?`<div class="spk-body">${t?t.html:'<p class="muted">Pas de liste d\'orateurs inscrits publiée pour le moment.</p>'}${past.length?`<div class="spk-past"><div class="lbl">Derniers au micro (direct vidéo)</div><ol class="fil-l">${past.map(e=>`<li><time>${esc(hhmm(e.t))}</time><span>${esc(e.l)}</span></li>`).join('')}</ol></div>`:''}${jNote()}</div>`:''}`);
+  const b=box.querySelector('.spk-tg'); if(b)b.onclick=()=>{S.spkOpen=!S.spkOpen;renderSpk();};}
+
 // ---------- collecteur : fil de la séance et fraîcheur ----------
 const LV={d:null};
 const V={d:null};
@@ -1289,7 +1330,7 @@ function renderLive(){
   if(ssH==='closed'||ssH==='suspended'){const n=sitting(AN).next;$('#liveTxt').textContent=(ssH==='closed'?'Séance levée':'Séance suspendue')+(ssH==='closed'&&n?` · reprise ${n.t.slice(0,10)===parisNow().slice(0,10)?'aujourd\'hui':new Date(n.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric'})} à ${n.t.slice(11,16).replace(':','h')}`:'');return;}
   $('#liveTxt').textContent=S.err?'Connexion à eLiasse impossible, nouvel essai…':(S.lastOk?`${live?'En direct':(S.org===AN?'Pas de séance en cours':'Pas de réunion en cours')+nx} · actualisé à ${S.lastOk.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}`:'Connexion…');
 }
-function render(){computeEta();if(!$('#v-direct').hidden)renderHome();if(location.hash==='#texte')renderTexte();renderBanner();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();renderStats();recordPreds();checkAlerts();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
+function render(){computeEta();if(!$('#v-direct').hidden)renderHome();if(location.hash==='#texte')renderTexte();renderBanner();renderSpk();renderOverview();renderStrip();renderList();renderSide();renderFollow();renderLive();renderFil();renderStats();recordPreds();checkAlerts();if(S.org===AN||true)loadPress(S.ex,'#pressSide');if(location.hash==='#forces')renderForces();}
 
 const AF={f:'all',q:''};
 function kcls(e){if(e.s)return 'seance';if(/^Commission (permanente|spéciale|mixte)|^Commission$/.test(e.k))return 'com';if(/enquête|information|temporaire/i.test(e.k))return 'tmp';return 'oth';}
@@ -1652,7 +1693,7 @@ $('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=nul
 
 
 // ---------- mise à jour automatique de l'application (évite de devoir recharger à la main) ----------
-const APPV='1796759984';
+const APPV='1796762090';
 setInterval(async()=>{try{const r=await fetch('version.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
   if(v&&v!==APPV&&$('#drawer').hidden){location.reload();}}catch(e){}},5*60e3);
 // ---------- boot ----------
