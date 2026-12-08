@@ -111,3 +111,6 @@
 {"t": "2026-12-08T17:19:19", "prev": "2026-12-08T17:18:53", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 14 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO", "bib": ""}
 {"t": "2026-12-08T17:19:19", "prev": "2026-12-08T17:18:53", "k": "etape-close", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT"}
 {"t": "2026-12-08T17:19:19", "prev": "2026-12-08T17:18:53", "k": "etape-close", "phase": "DG", "lib": "PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ SOCIALE POUR 2027"}
+{"t": "2026-12-08T17:20:36", "prev": "2026-12-08T17:20:03", "k": "sort", "ex": "EXANR5L17PO419610B3561P0D1", "am": "AMANR5L17PO419610B3561P0D1N000286", "num": "CE286", "sort": "Rejeté"}
+{"t": "2026-12-08T17:20:36", "prev": "2026-12-08T17:20:03", "k": "sort", "ex": "EXANR5L17PO419610B3561P0D1", "am": "AMANR5L17PO419610B3561P0D1N000290", "num": "CE290", "sort": "Rejeté"}
+{"t": "2026-12-08T17:20:36", "prev": "2026-12-08T17:20:03", "k": "sort", "ex": "EXANR5L17PO419610B3561P0D1", "am": "AMANR5L17PO419610B3561P0D1N000287", "num": "CE287", "sort": "Rejeté"}
