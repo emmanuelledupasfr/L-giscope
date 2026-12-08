@@ -615,11 +615,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796746440"></script>
-<script src="consolide.js?v=1796746440"></script>
-<script src="agenda.js?v=1796746440"></script>
-<script src="feuille.js?v=1796746440"></script>
-<script src="orateurs.js?v=1796746440"></script>
+<script src="data.js?v=1796746499"></script>
+<script src="consolide.js?v=1796746499"></script>
+<script src="agenda.js?v=1796746499"></script>
+<script src="feuille.js?v=1796746499"></script>
+<script src="orateurs.js?v=1796746499"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -704,6 +704,7 @@ async function refreshDer(){
   const live=p.find(x=>x.uidOrgane===S.org&&x.uidExamen===S.ex);
   let cu=live&&isLive()&&live.uidAmendement; const jc=jFresh()?jCur():null;
   if(S.org===AN&&jc&&jc.l.t==='ADT'&&flat.some(a=>a.uid===jc.l.u))cu=jc.l.u;
+  if(cu){const i=flat.findIndex(x=>x.uid===cu); if(i>=0&&DONE(flat[i].sort)){const nx=flat.slice(i+1).find(x=>!DONE(x.sort)); cu=nx?nx.uid:null;}} // eLiasse garde parfois un amendement déjà tombé ou retiré
   if(cu!==S.cur){S.cur=cu;S.posKey=null;}
   S.lastOk=new Date();S.err=null;
   render(); if(S.cur)loadDetail(S.cur,true);
@@ -1605,7 +1606,7 @@ $('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=nul
 
 
 // ---------- mise à jour automatique de l'application (évite de devoir recharger à la main) ----------
-const APPV='1796746440';
+const APPV='1796746499';
 setInterval(async()=>{try{const r=await fetch('version.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
   if(v&&v!==APPV&&$('#drawer').hidden){location.reload();}}catch(e){}},5*60e3);
 // ---------- boot ----------
