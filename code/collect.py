@@ -6,9 +6,13 @@ Toutes les 30 secondes :
 - interroge eLiasse (« prochain à discuter » de chaque organe, puis le dérouleur des textes en cours) ;
 - consigne chaque changement observé dans journal/AAAA-MM-JJ.jsonl, avec l'heure de détection et l'heure du
   relevé précédent : l'événement a eu lieu entre les deux (« prev » → « t »). Rien n'est inventé ni extrapolé.
-- publie live.json : état courant + événements du jour, lu par l'application.
+- publie live.json : état courant + événements du jour, lu par l'application ;
+- lit le portail vidéo de l'Assemblée (videos.assemblee-nationale.fr) : live/live.txt donne les flux en direct
+  (flux 36 = séance publique), Datas/an/<id>/content/data.nvs les chapitres et orateurs indexés par la régie,
+  content/liveplayer.nvs leurs instants exacts. Écrit video.json (séance retransmise ou non, chronologie horodatée).
 """
 import json, os, re, subprocess, sys, time, urllib.request, datetime, zoneinfo
+import xml.etree.ElementTree as ET
 JAUNE = 'https://www.assemblee-nationale.fr/local/derouleur/derouleur.json'
 EL = 'https://eliasse.assemblee-nationale.fr/api-eliasse/'
 STEP = int(os.environ.get('STEP', '30'))
@@ -21,6 +25,47 @@ def now(): return datetime.datetime.now(PARIS).strftime('%Y-%m-%dT%H:%M:%S')
 def get(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Legiscope)', 'Accept': 'application/json'})
     with urllib.request.urlopen(req, timeout=25) as r: return json.loads(r.read().decode('utf-8'))
+VID = 'https://videos.assemblee-nationale.fr/'
+SEANCE_FLUX = 36
+def getraw(url):
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Legiscope)'})
+    with urllib.request.urlopen(req, timeout=25) as r: return r.read()
+def iso(ts): return datetime.datetime.fromtimestamp(ts, PARIS).strftime('%Y-%m-%dT%H:%M:%S')
+NVS = {}  # cache data.nvs (titre, organe, libellés) par id de vidéo
+def nvs(mid, force=False):
+    if force or mid not in NVS:
+        d = ET.fromstring(getraw(VID + 'Datas/an/%s/content/data.nvs?t=%d' % (mid, time.time())))
+        lab = {}
+        def walk(c, depth):
+            for ch in c.findall('chapter'):
+                ty = ch.find('type'); lab[ch.get('id')] = {'l': ch.get('label', '').strip(), 'k': ty.get('value') if ty is not None else '', 'n': depth}
+                walk(ch, depth + 1)
+        walk(d.find('chapters') if d.find('chapters') is not None else d, 0)
+        for sp in d.iter('speaker'): lab[sp.get('id')] = {'l': (sp.findtext('name') or '').strip(), 'k': 'Orateur', 'n': 9, 'pa': sp.findtext('url') or ''}
+        md = {m.get('name'): m.get('value') for m in d.iter('metadata')}
+        NVS[mid] = {'title': d.get('mediatitle', ''), 'org': md.get('commission', ''), 'type': md.get('video_type', ''), 'lab': lab}
+    return NVS[mid]
+def video():
+    lines = getraw(VID + 'live/live.txt?t=%d' % time.time()).decode('utf-8', 'replace').split('\n')
+    lives = {}
+    for ln in lines:
+        m = re.match(r'\s*(\d+)\s+(\S+)', ln)
+        if m: lives[int(m.group(1))] = m.group(2)
+    out = {'seen': now(), 'live': SEANCE_FLUX in lives, 'lives': []}
+    for f, mid in sorted(lives.items()):
+        try: n = nvs(mid); out['lives'].append({'flux': f, 'id': mid, 'title': n['title'], 'org': n['org']})
+        except Exception: out['lives'].append({'flux': f, 'id': mid})
+    mid = lives.get(SEANCE_FLUX) or state.get('vid_id')
+    if mid:
+        n = nvs(mid, force=True); p = ET.fromstring(getraw(VID + 'Datas/an/%s/content/liveplayer.nvs?t=%d' % (mid, time.time())))
+        st = int(p.get('starttime') or 0); tl = []
+        for x in p.iter('synchro'):
+            lb = n['lab'].get(x.get('id'))
+            if lb and lb['l']: tl.append({'t': iso(st + int(x.get('timecode') or 0) / 1000), **lb})
+        tl.sort(key=lambda e: e['t'])
+        out.update({'id': mid, 'title': n['title'], 'start': iso(st) if st else '', 'tl': tl})
+    return out
+
 def git(*a): return subprocess.run(['git', *a], capture_output=True, text=True)
 def push(msg, files):
     git('add', *files)
@@ -117,6 +162,30 @@ while True:
                     if s and (u not in prev or prev[u][1] != s): log({'k': 'sort', 'ex': ex, 'am': u, 'num': n, 'sort': s})
             if prev != cur: state['sorts'][ex] = cur; changed.append('j')
     except Exception as e: health['eliasse'] = 'erreur'; errors['eliasse'] = str(e)[:200]
+    # 4) portail vidéo : séance publique retransmise ? chapitres et orateurs indexés en direct
+    try:
+        v = video(); health['video'] = 'ok'
+        if v.get('live'): state['vid_id'] = v['id']
+        tl = v.get('tl') or []
+        susp = bool(tl) and re.match(r'suspension', tl[-1]['l'], re.I) is not None
+        etat = ('suspended' if susp else 'open') if v['live'] else 'closed'
+        if etat != state.get('vid_etat'):
+            if 'vid_etat' in state: log({'k': 'seance', 'etat': etat, 'src': 'video', **({'at': tl[-1]['t']} if susp else {})})
+            state['vid_etat'] = etat; changed.append('j')
+        seen_n = state.get('vid_n', {}) if state.get('vid_tlid') == v.get('id') else {}
+        if v.get('live'):
+            for e in tl:
+                key = e['t'] + e['l']
+                if key not in seen_n:
+                    seen_n[key] = 1
+                    if state.get('vid_tlid') == v.get('id'): log({'k': 'video', 'at': e['t'], 'l': e['l'], 'ty': e['k']})
+        state['vid_tlid'] = v.get('id'); state['vid_n'] = seen_n
+        vkey = json.dumps([v['live'], v.get('id'), tl, [l['id'] for l in v['lives']]], ensure_ascii=False)
+        if vkey != state.get('vid_key') or not os.path.exists('video.json'):
+            state['vid_key'] = vkey; v['etat'] = etat
+            json.dump(v, open('video.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':')); changed.append('video.json')
+            if tl and v['live']: label = label or tl[-1]['l']
+    except Exception as e: health['video'] = 'erreur'; errors['video'] = str(e)[:200]
     last_poll = now(); state['last_poll'] = last_poll
     beat = time.time() - last_beat > 300
     if changed or beat:
@@ -125,9 +194,9 @@ while True:
         try: evs = [json.loads(l) for l in open('journal/' + today + '.jsonl', encoding='utf-8')]
         except Exception: evs = []
         json.dump(state, open(ST, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-        json.dump({'seen': last_poll, 'step': STEP, 'health': health, 'errors': errors, 'cur': state['cur'], 'prochains': state['prochains'], 'events': evs[-400:]},
+        json.dump({'seen': last_poll, 'step': STEP, 'health': health, 'errors': errors, 'cur': state['cur'], 'video': state.get('vid_etat'), 'prochains': state['prochains'], 'events': evs[-400:]},
                   open('live.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-        if not ONCE: push('Direct : ' + (label or ('événements' if changed else 'collecteur actif')), ['jaune.json', 'live.json', 'journal'])
+        if not ONCE: push('Direct : ' + (label or ('événements' if changed else 'collecteur actif')), ['jaune.json', 'live.json', 'video.json', 'journal'])
     if ONCE or time.time() - t0 > LIMIT: break
     h = datetime.datetime.now(PARIS).hour
     if 2 <= h < 7: break

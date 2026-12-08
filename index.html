@@ -458,7 +458,7 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 
 #v-direct .inner{padding-top:18px;padding-bottom:40px}
 .h-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
-@media (max-width:1100px){.h-grid{grid-template-columns:1fr 1fr}.h-seance{grid-column:1/-1}}
+@media (max-width:1100px){.h-grid{grid-template-columns:1fr 1fr}.h-seance,.h-scol{grid-column:1/-1}}
 @media (max-width:700px){.h-grid{grid-template-columns:1fr}}
 .h-col{display:flex;flex-direction:column;gap:16px}
 .h-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r,14px);box-shadow:var(--shadow);padding:16px 18px}
@@ -494,6 +494,7 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 .st-g b{font-size:1.15rem}.st-g small{font-size:.74rem;color:var(--muted)}
 .st-ad{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.86rem;margin-top:4px}
 .dot.warn{background:var(--warn);box-shadow:0 0 0 3px var(--warn-soft)}
+.h-chrono summary{cursor:pointer;font-weight:600}.h-chrono ol{margin-top:.6rem}
 </style>
 </head>
 <body>
@@ -616,11 +617,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796759604"></script>
-<script src="consolide.js?v=1796759604"></script>
-<script src="agenda.js?v=1796759604"></script>
-<script src="feuille.js?v=1796759604"></script>
-<script src="orateurs.js?v=1796759604"></script>
+<script src="data.js?v=1796759984"></script>
+<script src="consolide.js?v=1796759984"></script>
+<script src="agenda.js?v=1796759984"></script>
+<script src="feuille.js?v=1796759984"></script>
+<script src="orateurs.js?v=1796759984"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -664,7 +665,9 @@ const addMin=(t,m)=>{const d=new Date(t+':00Z');d.setUTCMinutes(d.getUTCMinutes(
 const MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 function seanceState(){
   const fs=[J.d&&J.d.seen,LV.d&&LV.d.health&&LV.d.health.jaune==='ok'&&LV.d.seen].filter(Boolean).sort().pop();
-  if(!J.d||!fs||Date.now()-Date.parse(fs+'+01:00')>20*6e4)return {st:'unknown'};
+  if(vFresh()&&V.d.live){const L=V.d.tl&&V.d.tl.length?V.d.tl[V.d.tl.length-1]:null;
+    return L&&/^suspension/i.test(L.l)?{st:'suspended',since:L.t,src:'video'}:{st:'open',src:'video'};}
+  if(!J.d||!fs||Date.now()-Date.parse(fs+'+01:00')>20*6e4)return vFresh()&&vToday()?{st:'closed',src:'video'}:{st:'unknown'};
   const today=parisNow().slice(0,10), hl=[]; J.d.phases.forEach(p=>p.l.forEach(l=>{if(l.h)hl.push({...l,ph:p.type});}));
   const nxt=hl.filter(l=>/^NEXTSEANCE/.test(l.t)).map(l=>l.l);
   let next=null;
@@ -674,7 +677,7 @@ function seanceState(){
     return {st:'closed',next,label:nxt.join(' ').toLowerCase().replace(/^prochaine séance\s*/,'')};}
   if(hl.some(l=>/SUSP/i.test(l.t)||/suspen/i.test(l.l)))return {st:'suspended',since:J.d.extract||J.d.seen};
   if(J.d.date&&J.d.date.slice(0,10)>today)return {st:'closed',next:J.d.date.slice(0,16)};
-  if(J.d.date&&J.d.date.slice(0,10)===today&&hl.some(l=>l.t!=='LIBRE'))return {st:'open'};
+  if(J.d.date&&J.d.date.slice(0,10)===today&&hl.some(l=>l.t!=='LIBRE'))return vFresh()?(vToday()?{st:'suspended',since:LV.d&&(LV.d.events||[]).filter(e=>e.k==='seance').map(e=>e.at||e.t).pop(),src:'video'}:{st:'unknown'}):{st:'open'};
   return {st:'unknown'};}
 function sitting(org){ // réunion de l'agenda en cours, ou prochaine, pour cet organe
   const now=parisNow(), ev=AG.filter(e=>org===AN?e.s:e.o===org);
@@ -963,6 +966,16 @@ function jBanner(){ // orateur à la tribune, s'il s'agit d'une prise de parole 
 
 // ---------- collecteur : fil de la séance et fraîcheur ----------
 const LV={d:null};
+const V={d:null};
+async function loadVideo(){try{const r=await fetch('video.json?t='+Date.now(),{cache:'no-store'});if(r.ok)V.d=await r.json();}catch(e){}}
+// direct vidéo de l'AN : retransmission en cours et chapitres/orateurs indexés par la régie (horodatage exact)
+const isPers=l=>/^(M\.|Mme|MM\.|Mmes) /.test(l);
+function vFresh(){return !!(V.d&&LV.d&&LV.d.health&&LV.d.health.video==='ok'&&Date.now()-Date.parse(LV.d.seen+'+01:00')<6*6e4);}
+function vToday(){return !!(V.d&&V.d.tl&&V.d.tl.length&&(V.d.start||V.d.tl[0].t).slice(0,10)===parisNow().slice(0,10));}
+function vNow(){ // orateur au micro et sujet en cours, d'après l'index vidéo
+  if(!vFresh()||!V.d.live||!V.d.tl||!V.d.tl.length||/^suspension/i.test(V.d.tl[V.d.tl.length-1].l))return null; const tl=V.d.tl; let sp=null,ctx=null;
+  for(let i=tl.length-1;i>=0;i--){const e=tl[i]; if(!sp&&(e.k==='Orateur'||isPers(e.l)||/président/i.test(e.l)))sp=e; else if(!ctx&&!isPers(e.l)&&e.k!=='Orateur'&&!/président/i.test(e.l))ctx=e; if(sp&&ctx)break;}
+  return {sp,ctx,last:tl[tl.length-1]};}
 async function loadLive(){try{const r=await fetch('live.json?t='+Date.now(),{cache:'no-store'});if(r.ok)LV.d=await r.json();}catch(e){}}
 const tsMs=t=>Date.parse(t+'+01:00');
 function ago(t){const m=Math.round((Date.now()-tsMs(t))/6e4);return m<1?'à l\'instant':(m<60?`il y a ${m} min`:`il y a ${Math.floor(m/60)} h ${String(m%60).padStart(2,'0')}`);}
@@ -976,6 +989,7 @@ function evHtmlLine(e){const w=evWhen(e); let what='',cls='';
     else{const k=gIdx(e.grp);what=`<b>${esc(spkName({t:e.type,l:e.who}).nm)}</b>${k>=0?` <span class="chip"><span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)}</span>`:''} à la tribune <span class="muted">· ${esc((PHL[e.phase]||e.phase||'').toLowerCase())}</span>`;cls='spk';}}
   else if(e.k==='sort'){what=`N° ${esc(e.num)} : <b>${esc(e.sort.toLowerCase())}</b>`;cls=/Adopt/.test(e.sort)?'ok':'ko';}
   else if(e.k==='appel'){const a=S.flat.find(x=>x.uid===e.am);if(!a)return '';what=`N° ${esc(a.numero)} appelé`;cls='am';}
+  else if(e.k==='video'){return `<li class="ev-${/^suspension/i.test(e.l)?'step':''}"><time title="Instant exact indexé par le direct vidéo">${esc(hhmm(e.at||e.t))}</time><span>${isPers(e.l)||e.ty==='Orateur'?`<b>${esc(e.l)}</b> au micro`:esc(e.l)} <span class="muted">(vidéo)</span></span></li>`;}
   else if(e.k==='seance'){what=`<b>${esc({open:'Séance ouverte',suspended:'Séance suspendue',closed:'Séance levée'}[e.etat]||e.etat)}</b>${e.etat==='closed'&&e.next?` <span class="muted">· prochaine séance ${esc(e.next)}</span>`:''}`;cls='step';}
   else if(e.k==='etape-close'){if(J.d&&J.d.phases.some(p=>p.type===e.phase&&lbN(p.lib)===lbN(e.lib)))return '';what=`Fin : ${esc((PHL[e.phase]||e.phase).toLowerCase())} <span class="muted">· ${esc(cap(e.lib))}</span>`;cls='step';}
   else return '';
@@ -983,7 +997,7 @@ function evHtmlLine(e){const w=evWhen(e); let what='',cls='';
 const cap=t=>{t=String(t||'').toLowerCase();return t.charAt(0).toUpperCase()+t.slice(1);};
 function renderFil(){const box=$('#fil'); if(!box)return; const d=LV.d; if(!d||!d.events){box.hidden=true;return;}
   const ex=S.examens.find(x=>x.uid===S.ex), b=ex?bib(ex.texte.bibard):'';
-  const evs=d.events.filter(e=>e.t.slice(0,10)===parisNow().slice(0,10)).filter(e=>S.org===AN?(e.k==='seance'||e.k==='ligne'&&!/^NEXTSEANCE/.test(e.type)||e.k==='etape-close'||e.ex===S.ex||(e.k==='appel'&&e.org===AN)):(e.ex===S.ex||(e.k==='appel'&&e.org===S.org)));
+  const evs=d.events.filter(e=>e.t.slice(0,10)===parisNow().slice(0,10)).filter(e=>S.org===AN?(e.k==='seance'||e.k==='video'||e.k==='ligne'&&!/^NEXTSEANCE/.test(e.type)||e.k==='etape-close'||e.ex===S.ex||(e.k==='appel'&&e.org===AN)):(e.ex===S.ex||(e.k==='appel'&&e.org===S.org)));
   const items=evs.slice().reverse().map(evHtmlLine).filter(Boolean).slice(0,30);
   box.hidden=false; const st=liveStale();
   box.innerHTML=`<div class="lbl">Fil de la séance${items.length?` <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:500">· ${items.length} événement${items.length>1?'s':''} aujourd'hui</span>`:''}</div>
@@ -1493,6 +1507,8 @@ function renderHome(){
   let what='';
   if(inSeance&&spk)what=`<div class="h-now"><span class="tribune"><span class="dot on"></span>À la tribune</span><b>${esc(spk.nm)}</b>${k>=0?` ${gChip(k)}`:''}<span class="muted"> · ${esc((PHL[c.p.type]||'').toLowerCase())}${c.l.m?` · ${esc(c.l.m)} min`:''}</span></div>`;
   else if(inSeance&&c&&c.l.t==='ADT')what=`<div class="h-now"><span class="tribune"><span class="dot on"></span>En discussion</span><b>amendement n° ${esc(numOf(c.l.u))}</b>${/scrutin public/i.test(c.p.lib)?' <span class="chip c-now">scrutin public</span>':''}</div>`;
+  const vn=vNow(); if(!what&&vn&&vn.sp)what=`<div class="h-now"><span class="tribune"><span class="dot on"></span>Au micro</span><b>${esc(vn.sp.l)}</b><span class="muted"> · depuis ${esc(hhmm(vn.sp.t))}${vn.ctx?` · ${esc(vn.ctx.l)}`:''}</span></div>`;
+  const chrono=vToday()?`<details class="h-chrono"${inSeance?' open':''}><summary>Déroulé de la séance, minute par minute <span class="muted small">(index du direct vidéo)</span></summary><ol class="fil-l">${V.d.tl.slice(-14).reverse().map(e=>`<li class="ev-${/^suspension/i.test(e.l)?'step':(isPers(e.l)||e.k==='Orateur'?'':'am')}"><time>${esc(hhmm(e.t))}</time><span>${isPers(e.l)||e.k==='Orateur'?`<b>${esc(e.l)}</b>`:esc(e.l)}${e.k&&e.k!=='Orateur'&&!isPers(e.k)&&e.k!==e.l?` <span class="muted small">· ${esc(e.k.toLowerCase())}</span>`:''}</span></li>`).join('')}</ol></details>`:'';
   const isS=curEx&&S.ex===curEx.uid, n=isS?S.flat.length:0, nd=isS?S.flat.filter(a=>DONE(a.sort)).length:0;
   const nx=st.next, when=nx?`${nx.t.slice(0,10)===today?'aujourd\'hui':new Date(nx.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${nx.t.slice(11,16).replace(':','h')}`:'';
   const seance=`<article class="h-card h-seance${inSeance?' on':''}"><div class="lbl">Séance publique</div>
@@ -1517,7 +1533,7 @@ function renderHome(){
   // fil
   const evs=((LV.d&&LV.d.events)||[]).filter(e=>e.t.slice(0,10)===today).slice(-6).reverse();
   const fil=`<article class="h-card"><div class="lbl">Derniers événements</div>${evs.length?`<ol class="fil-l">${evs.map(evHtmlLine).join('')}</ol>`:'<p class="muted">Aucun événement relevé aujourd\'hui.</p>'}${LV.d?`<p class="small ${liveStale()?'warn':'muted'}">Relevé ${liveStale()?'interrompu depuis':'automatique'} ${esc(ago(LV.d.seen))}</p>`:''}</article>`;
-  patchHTML(box,`<div class="h-grid">${seance}<div class="h-col">${fol}${com}</div><div class="h-col">${fil}${day}</div></div>`);
+  patchHTML(box,`<div class="h-grid"><div class="h-col h-scol">${seance}${chrono?`<article class="h-card">${chrono}</article>`:''}</div><div class="h-col">${fol}${com}</div><div class="h-col">${fil}${day}</div></div>`);
 }
 $('#homeBody').onclick=e=>{const g=e.target.closest('[data-goex]'); if(g){goEx(g.dataset.org,g.dataset.goex);return;}
   const a=e.target.closest('[data-goam]'); if(a){location.hash='#derouleur';setTimeout(()=>{openDrawer(a.dataset.goam);scrollToUid(a.dataset.goam);},80);}};
@@ -1587,9 +1603,11 @@ function renderBanner(){
   if(jb&&!(live&&a&&inDebate())){b.classList.add('on');const k=gIdx(jb.c.l.g),role=spkName(jb.c.l).role;
     b.innerHTML=`<span class="st"><span class="dot on"></span>À la tribune</span><span class="bt"><b>${esc(jb.nm)}</b>${k>=0?` · ${esc(G[k].abbr)}`:''}${role?` · ${esc(ROLE(role))}`:''} · ${esc((PHL[jb.c.p.type]||jb.c.p.type).toLowerCase())}${jb.c.l.m?` · ${esc(jb.c.l.m)} min`:''}${jb.ex&&jb.ex.uid!==S.ex?` · ${esc(jb.ex.texte.libelle.slice(0,90))}`:''}</span>${jb.ex&&jb.ex.uid!==S.ex?'<button id="bGo">Afficher ce texte</button>':''}`;
     const bg=$('#bGo'); if(bg)bg.onclick=()=>{S.org=AN;S.ex=jb.ex.uid;S.sel=null;S.lastCur=null;$('#selOrg').value=S.org;fillEx();$('#selEx').value=S.ex;refreshDer().catch(fail);};return;}
-  if(live&&a){b.innerHTML=`<span class="st"><span class="dot on"></span>${S.org===AN?'En séance':'En réunion'}</span><span class="bt">${inDebate()?`Amendement <b>n° ${esc(a.numero)}</b> en discussion · `:`${dgPlan(S.ex)?'Discussion générale en cours ou à venir · ':''}premier amendement appelé : <b>n° ${esc(a.numero)}</b> · `}${esc(a.place)} · ${esc((a.auteur||{}).libelle)}</span><button id="bGo">Afficher</button>`;$('#bGo').onclick=()=>{S.lastCur=null;scrollToUid(a.uid);};return;}
+  if(live&&a){b.innerHTML=`<span class="st"><span class="dot on"></span>${S.org===AN?'En séance':'En réunion'}</span><span class="bt">${S.org===AN&&vNow()&&vNow().sp?`Au micro : <b>${esc(vNow().sp.l)}</b> · `:''}${inDebate()?`Amendement <b>n° ${esc(a.numero)}</b> en discussion · `:`${dgPlan(S.ex)?'Discussion générale en cours ou à venir · ':''}premier amendement appelé : <b>n° ${esc(a.numero)}</b> · `}${esc(a.place)} · ${esc((a.auteur||{}).libelle)}</span><button id="bGo">Afficher</button>`;$('#bGo').onclick=()=>{S.lastCur=null;scrollToUid(a.uid);};return;}
   const ss=S.org===AN?seanceState():{st:'unknown'};
-  if(ss.st==='suspended'){b.classList.add('on');b.innerHTML=`<span class="st"><span class="dot warn"></span>Séance suspendue</span><span class="bt">depuis ${esc(hhmm(ss.since))} environ, d'après la Direction de la séance</span>`;return;}
+  if(ss.st==='suspended'){b.classList.add('on');b.innerHTML=`<span class="st"><span class="dot warn"></span>Séance suspendue</span><span class="bt">${ss.since?`depuis ${esc(hhmm(ss.since))}`:''}${ss.src==='video'?' · d\'après le direct vidéo de l\'Assemblée':' · d\'après la Direction de la séance'}</span>`;return;}
+  const vn=S.org===AN?vNow():null;
+  if(vn&&vn.sp){b.classList.add('on');b.innerHTML=`<span class="st"><span class="dot on"></span>Au micro</span><span class="bt"><b>${esc(vn.sp.l)}</b> depuis ${esc(hhmm(vn.sp.t))}${vn.ctx?` · ${esc(vn.ctx.l)}`:''} <span class="muted small">· direct vidéo</span></span>`;return;}
   const nx=st.next, today=parisNow().slice(0,10);
   const when=nx?`${nx.t.slice(0,10)===today?'aujourd\'hui':new Date(nx.t.slice(0,10)+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${nx.t.slice(11,16).replace(':','h')}`:'';
   const nxt=nx?(nx.p.flatMap(p=>p.d.map(d=>d.t))[0]||String((nx.p[0]||{}).o||'')).slice(0,160):'';
@@ -1634,7 +1652,7 @@ $('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=nul
 
 
 // ---------- mise à jour automatique de l'application (évite de devoir recharger à la main) ----------
-const APPV='1796759604';
+const APPV='1796759984';
 setInterval(async()=>{try{const r=await fetch('version.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
   if(v&&v!==APPV&&$('#drawer').hidden){location.reload();}}catch(e){}},5*60e3);
 // ---------- boot ----------
@@ -1642,8 +1660,8 @@ $('#dataAsOf').textContent=`Données ouvertes : scrutins jusqu'au ${D.asof.split
 {const fb=(window.FICHES||{}).built||'';const t=fb?`${fb.slice(8,10)}/${fb.slice(5,7)} à ${fb.slice(11,16).replace(':','h')}`:'';$('#dataAsOf').textContent+=t?` Texte des amendements préchargé le ${t} (UTC).`:'';
  document.querySelector('footer .inner').insertAdjacentHTML('beforeend',`<br>En direct toutes les 30 s : ordre d'appel, amendement en cours, sorts. Texte des amendements rechargé toutes les 15 min en semaine ; figés : avis probables et modèle de présence (${D.built.split('-').reverse().join('/')}).`);}
 route();renderAgenda();renderAlertsCard();
-(async()=>{try{await Promise.all([loadJaune(),loadLive()]);await refreshMeta();await refreshDer();}catch(e){fail(e);$('#list').innerHTML='<div class="empty">eLiasse ne répond pas. La page réessaie toutes les 30 secondes.</div>';}})();
-let tick=0;setInterval(async()=>{if(document.hidden)return;tick++;try{await Promise.all([loadJaune(),loadLive()]);if(tick%10===0)await refreshMeta();await refreshDer();}catch(e){fail(e);}},30000);
+(async()=>{try{await Promise.all([loadJaune(),loadLive(),loadVideo()]);await refreshMeta();await refreshDer();}catch(e){fail(e);$('#list').innerHTML='<div class="empty">eLiasse ne répond pas. La page réessaie toutes les 30 secondes.</div>';}})();
+let tick=0;setInterval(async()=>{if(document.hidden)return;tick++;try{await Promise.all([loadJaune(),loadLive(),loadVideo()]);if(tick%10===0)await refreshMeta();await refreshDer();}catch(e){fail(e);}},30000);
 setInterval(()=>{renderLive();renderFil();},15000);
 $('#fil').onclick=e=>{const b=e.target.closest('[data-goam]');if(!b)return;const a=S.flat.find(x=>x.uid===b.dataset.goam);if(!a)return;S.sel=a.uid;S.open.add(a.uid);renderList();renderSide();scrollToUid(a.uid);};
 </script>
