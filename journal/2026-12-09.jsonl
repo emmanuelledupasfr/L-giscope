@@ -369,3 +369,4 @@
 {"t": "2026-12-09T16:32:44", "prev": "2026-12-09T16:32:09", "k": "video", "at": "2026-12-09T16:29:24", "l": "Mme Marie-Charlotte Garin, rapporteure CMP", "ty": "Intervention"}
 {"t": "2026-12-09T16:35:35", "prev": "2026-12-09T16:35:04", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "METTRE FIN AU DEVOIR CONJUGAL (CMP)", "bib": ""}
 {"t": "2026-12-09T16:36:51", "prev": "2026-12-09T16:36:15", "k": "video", "at": "2026-12-09T16:34:50", "l": "Mme Camille Galliard-Minier, ministre", "ty": "Intervention"}
+{"t": "2026-12-09T16:43:47", "prev": "2026-12-09T16:43:17", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sophie BLANC", "grp": "Rassemblement National", "min": "5", "am": "", "phase": "DG", "lib": "METTRE FIN AU DEVOIR CONJUGAL (CMP)", "bib": ""}
