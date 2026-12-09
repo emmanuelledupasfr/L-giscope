@@ -387,3 +387,5 @@
 {"t": "2026-12-09T17:16:03", "prev": "2026-12-09T17:15:28", "k": "video", "at": "2026-12-09T17:12:06", "l": "M. Pierre Marle", "ty": "Intervention"}
 {"t": "2026-12-09T17:17:44", "prev": "2026-12-09T17:17:13", "k": "ligne", "type": "INSCRITDG", "who": "Mme Alix FRUCHON", "grp": "Libertés, Indépendants, Outre-mer et Territoires", "min": "5", "am": "", "phase": "DG", "lib": "METTRE FIN AU DEVOIR CONJUGAL (CMP)", "bib": ""}
 {"t": "2026-12-09T17:19:34", "prev": "2026-12-09T17:18:59", "k": "video", "at": "2026-12-09T17:17:36", "l": "Mme Alix Fruchon", "ty": "Intervention"}
+{"t": "2026-12-09T17:22:59", "prev": "2026-12-09T17:22:29", "k": "ligne", "type": "INSCRITDG", "who": "Mme Elsa FAUCILLON", "grp": "Gauche Démocrate et Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "METTRE FIN AU DEVOIR CONJUGAL (CMP) (scrutin public)", "bib": ""}
+{"t": "2026-12-09T17:22:59", "prev": "2026-12-09T17:22:29", "k": "etape-close", "phase": "DG", "lib": "METTRE FIN AU DEVOIR CONJUGAL"}
