@@ -302,3 +302,4 @@
 {"t": "2026-12-09T15:01:58", "prev": "2026-12-09T15:01:23", "k": "video", "at": "2026-12-09T15:00:05", "l": "PROTECTION DES ENFANTS (CMP)", "ty": "Texte"}
 {"t": "2026-12-09T15:01:58", "prev": "2026-12-09T15:01:23", "k": "video", "at": "2026-12-09T15:00:07", "l": "Mme la présidente de séance", "ty": "Mme la présidente de séance"}
 {"t": "2026-12-09T15:02:35", "prev": "2026-12-09T15:01:58", "k": "video", "at": "2026-12-09T15:00:28", "l": "Mme Nathalie Colin-Oesterlé, rapporteure CMP", "ty": "Intervention"}
+{"t": "2026-12-09T15:06:02", "prev": "2026-12-09T15:05:32", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Marianne MAXIMI, rap. CMP", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "PROTECTION DES ENFANTS (CMP)", "bib": ""}
