@@ -307,3 +307,4 @@
 {"t": "2026-12-09T15:11:20", "prev": "2026-12-09T15:10:49", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "PROTECTION DES ENFANTS (CMP)", "bib": ""}
 {"t": "2026-12-09T15:12:31", "prev": "2026-12-09T15:12:00", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "PROTECTION DES ENFANTS (CMP)", "bib": "3558"}
 {"t": "2026-12-09T15:13:46", "prev": "2026-12-09T15:13:11", "k": "video", "at": "2026-12-09T15:11:01", "l": "Mme Aurore Bergé, ministre", "ty": "Intervention"}
+{"t": "2026-12-09T15:18:20", "prev": "2026-12-09T15:17:50", "k": "ligne", "type": "INSCRITDG", "who": "Mme Gabrielle CATHALA", "grp": "La France insoumise - Nouveau Front Populaire", "min": "5", "am": "", "phase": "DG", "lib": "PROTECTION DES ENFANTS (CMP)", "bib": "3558"}
