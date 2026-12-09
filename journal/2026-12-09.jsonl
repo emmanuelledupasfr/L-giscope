@@ -239,3 +239,4 @@
 {"t": "2026-12-09T11:18:40", "prev": "2026-12-09T11:18:05", "k": "sort", "ex": "EXANR5L17PO59048B2518P0D1", "am": "AMANR5L17PO59048B2518P0D1N000003", "num": "CF3", "sort": "Retiré"}
 {"t": "2026-12-09T13:47:03", "prev": "2026-12-09T13:46:25", "k": "seance", "etat": "open", "src": "video"}
 {"t": "2026-12-09T14:01:35", "prev": "2026-12-09T14:01:04", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO"}
+{"t": "2026-12-09T14:02:51", "prev": "2026-12-09T14:02:21", "k": "ligne", "type": "INSCRITQAG", "who": "Mme Andrée TAURINYA", "grp": "La France insoumise - Nouveau Front Populaire", "min": "", "am": "", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT", "bib": ""}
