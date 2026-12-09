@@ -246,3 +246,5 @@
 {"t": "2026-12-09T14:05:34", "prev": "2026-12-09T14:04:55", "k": "video", "at": "2026-12-09T14:02:12", "l": "Mme Andrée Taurinya", "ty": "Question"}
 {"t": "2026-12-09T14:06:14", "prev": "2026-12-09T14:05:34", "k": "video", "at": "2026-12-09T14:04:27", "l": "M. Jean-Noël Barrot, ministre", "ty": "Réponse"}
 {"t": "2026-12-09T14:06:46", "prev": "2026-12-09T14:06:14", "k": "ligne", "type": "INSCRITQAG", "who": "M. Pierrick COURBON", "grp": "Socialistes et apparentés", "min": "", "am": "", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT", "bib": ""}
+{"t": "2026-12-09T14:10:05", "prev": "2026-12-09T14:09:27", "k": "video", "at": "2026-12-09T14:06:31", "l": "Vie associative", "ty": "Titre question"}
+{"t": "2026-12-09T14:10:05", "prev": "2026-12-09T14:09:27", "k": "video", "at": "2026-12-09T14:06:32", "l": "M. Pierrick Courbon", "ty": "Question"}
