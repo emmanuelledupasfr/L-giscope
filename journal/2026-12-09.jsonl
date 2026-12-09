@@ -240,3 +240,7 @@
 {"t": "2026-12-09T13:47:03", "prev": "2026-12-09T13:46:25", "k": "seance", "etat": "open", "src": "video"}
 {"t": "2026-12-09T14:01:35", "prev": "2026-12-09T14:01:04", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO"}
 {"t": "2026-12-09T14:02:51", "prev": "2026-12-09T14:02:21", "k": "ligne", "type": "INSCRITQAG", "who": "Mme Andrée TAURINYA", "grp": "La France insoumise - Nouveau Front Populaire", "min": "", "am": "", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT", "bib": ""}
+{"t": "2026-12-09T14:05:34", "prev": "2026-12-09T14:04:55", "k": "video", "at": "2026-12-09T14:01:06", "l": "QUESTIONS AU GOUVERNEMENT", "ty": "QUESTIONS AU GOUVERNEMENT"}
+{"t": "2026-12-09T14:05:34", "prev": "2026-12-09T14:04:55", "k": "video", "at": "2026-12-09T14:01:06", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
+{"t": "2026-12-09T14:05:34", "prev": "2026-12-09T14:04:55", "k": "video", "at": "2026-12-09T14:02:12", "l": "Situation à Gaza", "ty": "Titre question"}
+{"t": "2026-12-09T14:05:34", "prev": "2026-12-09T14:04:55", "k": "video", "at": "2026-12-09T14:02:12", "l": "Mme Andrée Taurinya", "ty": "Question"}
