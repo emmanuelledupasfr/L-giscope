@@ -468,3 +468,5 @@
 {"t": "2026-12-09T19:54:39", "prev": "2026-12-09T19:54:09", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 9 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO", "bib": ""}
 {"t": "2026-12-09T19:54:39", "prev": "2026-12-09T19:54:09", "k": "etape-close", "phase": "DG", "lib": "CONVENTION ET ACCORD INTERNATIONAUX"}
 {"t": "2026-12-09T19:54:40", "prev": "2026-12-09T19:54:09", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3543P0D1", "am": "AMANR5L17PO838901BTC3543P0D1N000001"}
+{"t": "2026-12-09T19:55:21", "prev": "2026-12-09T19:54:44", "k": "video", "at": "2026-12-09T19:48:47", "l": "M. Michel Criaud", "ty": "Intervention"}
+{"t": "2026-12-09T19:55:21", "prev": "2026-12-09T19:54:44", "k": "video", "at": "2026-12-09T19:52:37", "l": "Vote", "ty": "Vote"}
