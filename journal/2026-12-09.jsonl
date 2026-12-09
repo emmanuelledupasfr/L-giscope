@@ -276,3 +276,5 @@
 {"t": "2026-12-09T14:42:26", "prev": "2026-12-09T14:41:50", "k": "video", "at": "2026-12-09T14:31:59", "l": "Offre médicale à la Réunion", "ty": "Titre question"}
 {"t": "2026-12-09T14:42:26", "prev": "2026-12-09T14:41:50", "k": "video", "at": "2026-12-09T14:31:59", "l": "M. Frédéric Maillot", "ty": "Question"}
 {"t": "2026-12-09T14:44:11", "prev": "2026-12-09T14:43:37", "k": "video", "at": "2026-12-09T14:34:05", "l": "Mme Stéphanie Rist, ministre", "ty": "Réponse"}
+{"t": "2026-12-09T14:44:43", "prev": "2026-12-09T14:44:11", "k": "ligne", "type": "INSCRITQAG", "who": "Mme Prisca THEVENOT", "grp": "Ensemble pour la République", "min": "", "am": "", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT", "bib": ""}
+{"t": "2026-12-09T14:44:43", "prev": "2026-12-09T14:44:11", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3488P0D1", "am": "AMANR5L17PO838901B3488P0D1N001335"}
