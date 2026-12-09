@@ -437,3 +437,4 @@
 {"t": "2026-12-09T18:58:58", "prev": "2026-12-09T18:58:23", "k": "video", "at": "2026-12-09T18:56:23", "l": "Vote", "ty": "Vote"}
 {"t": "2026-12-09T18:59:34", "prev": "2026-12-09T18:58:58", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-09T18:57:16"}
 {"t": "2026-12-09T18:59:34", "prev": "2026-12-09T18:58:58", "k": "video", "at": "2026-12-09T18:57:16", "l": "Suspension", "ty": "Suspension"}
+{"t": "2026-12-09T19:01:51", "prev": "2026-12-09T19:01:21", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "ACCORD DE PROTECTION DES INVESTISSEMENTS UE-VIETNAM", "bib": ""}
