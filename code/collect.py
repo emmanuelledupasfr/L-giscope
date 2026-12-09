@@ -62,7 +62,7 @@ def video():
         for x in p.iter('synchro'):
             lb = n['lab'].get(x.get('id'))
             if lb and lb['l']: tl.append({'t': iso(st + int(x.get('timecode') or 0) / 1000), **lb})
-        tl.sort(key=lambda e: e['t'])
+        tl = list({(e['t'], e['l']): e for e in tl}.values()); tl.sort(key=lambda e: e['t'])
         out.update({'id': mid, 'title': n['title'], 'start': iso(st) if st else '', 'tl': tl})
     return out
 

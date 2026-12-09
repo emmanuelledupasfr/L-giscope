@@ -630,11 +630,11 @@ body.big .am.cur{outline:3px solid var(--accent);outline-offset:-3px}
 <dialog id="dlg"><div class="dlg-h"><h3 id="dlgT"></h3><button id="dlgX" aria-label="Fermer">Fermer</button></div><div class="dlg-b" id="dlgB"></div></dialog>
 <footer class="gut"><div class="inner">Sources : eLiasse et data.assemblee-nationale.fr (Licence Ouverte). Outil indépendant, non officiel. Les avis et pronostics sont des estimations.</div></footer>
 
-<script src="data.js?v=1796762090"></script>
-<script src="consolide.js?v=1796762090"></script>
-<script src="agenda.js?v=1796762090"></script>
-<script src="feuille.js?v=1796762090"></script>
-<script src="orateurs.js?v=1796762090"></script>
+<script src="data.js?v=1796822861"></script>
+<script src="consolide.js?v=1796822861"></script>
+<script src="agenda.js?v=1796822861"></script>
+<script src="feuille.js?v=1796822861"></script>
+<script src="orateurs.js?v=1796822861"></script>
 <script>
 const API='https://eliasse.assemblee-nationale.fr/api-eliasse/', AN='PO838901';
 const D=window.DATA, $=s=>document.querySelector(s);
@@ -937,7 +937,7 @@ function dgHtml(){
 // ---------- feuille jaune en direct (orateurs inscrits, orateur à la tribune) ----------
 const J={d:null,at:0};
 async function loadJaune(){try{const r=await fetch('jaune.json?t='+Date.now(),{cache:'no-store'});if(r.ok){J.d=await r.json();J.at=Date.now();}}catch(e){}}
-const PHL={DG:'Discussion générale',DA:'Discussion des articles',EV:'Explications de vote',MR:'Motion de rejet préalable',MRP:'Motion de rejet préalable',MOTION:'Motion'};
+const PHL={DG:'Discussion générale',DA:'Discussion des articles',EV:'Explications de vote',MR:'Motion de rejet préalable',MRP:'Motion de rejet préalable',MOTION:'Motion',QAG:'Questions au Gouvernement',QOSD:'Questions orales sans débat',IS:'Information'};
 const lbN=l=>String(l||'').replace(/\s*\([^)]*\)\s*$/,'');
 const SPK=l=>l.t!=='LIBRE'&&l.t!=='ARTICLE'&&l.t!=='ADT';
 const bib=s=>String(s||'').replace(/\D/g,'');
@@ -985,14 +985,14 @@ function renderSpk(){
   const ss=seanceState(), open=ss.st==='open', vn=vNow(), c=jd===today&&jFresh()?jCur():null, st=jState(all);
   // au micro : index vidéo en priorité (instant exact), sinon ligne surlignée de la feuille jaune
   let now='';
-  if(open&&vn&&vn.sp)now=`<span class="spk-now"><span class="dot on"></span><b>${esc(vn.sp.l)}</b><span class="muted"> depuis ${esc(hhmm(vn.sp.t))}${vn.ctx?' · '+esc(vn.ctx.l):''}</span></span>`;
-  else if(open&&c&&SPK(c.l)){const k=gIdx(c.l.g);now=`<span class="spk-now"><span class="dot on"></span><b>${esc(spkName(c.l).nm)}</b>${k>=0?' '+gChip(k):''}<span class="muted"> · ${esc((PHL[c.p.type]||'').toLowerCase())}${c.l.m?' · '+esc(c.l.m)+' min':''}</span></span>`;}
+  if(open&&c&&SPK(c.l)){const k=gIdx(c.l.g), ev=((LV.d&&LV.d.events)||[]).filter(e=>e.k==='ligne'&&e.who===c.l.l).pop();now=`<span class="spk-now"><span class="dot on"></span><b>${esc(spkName(c.l).nm)}</b>${k>=0?' '+gChip(k):''}<span class="muted">${ev?' depuis '+esc(hhmm(ev.t)):''} · ${esc((PHL[c.p.type]||'').toLowerCase())}${c.l.m?' · '+esc(c.l.m)+' min':''}</span></span>`;}
+  else if(open&&vn&&vn.sp)now=`<span class="spk-now"><span class="dot on"></span><b>${esc(vn.sp.l)}</b><span class="muted"> depuis ${esc(hhmm(vn.sp.t))}${vn.ctx?' · '+esc(vn.ctx.l):''}</span></span>`;
   else if(ss.st==='suspended')now='<span class="spk-now"><span class="dot warn"></span><b>Séance suspendue</b></span>';
   // à venir : lignes de parole non encore atteintes
   const next=[]; all.talk.forEach(p=>p.l.forEach((l,k)=>{if(SPK(l)&&st(p,k)==='todo')next.push({p,l});}));
   const chipOf=l=>{const k=gIdx(l.g);return k>=0?`<span class="sw" style="background:${G[k].color}"></span>${esc(G[k].abbr)}`:(l.t==='INTERVGVT'?'Gouv.':'');};
-  let acc=open&&c&&SPK(c.l)?jMin(c.l)/2:0; const nowMs=Date.now();
-  const nx=next.slice(0,5).map(({p,l})=>{const eta=open?new Date(nowMs+acc*6e4).toLocaleTimeString('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'}).replace(':','h'):''; acc+=jMin(l);
+  let acc=open&&c&&SPK(c.l)?(c.l.t==='INSCRITQAG'?2:jMin(c.l)/2):0; const nowMs=Date.now();
+  const nx=next.slice(0,5).map(({p,l})=>{const eta=open?new Date(nowMs+acc*6e4).toLocaleTimeString('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'}).replace(':','h'):''; acc+=l.t==='INSCRITQAG'?4.5:jMin(l);
     return `<li><b>${esc(spkName(l).nm)}</b> <span class="spk-g">${chipOf(l)}${l.m?` · ${esc(l.m)}’`:''}${eta?` · vers ${eta}`:''}</span></li>`;}).join('');
   // déjà intervenus aujourd'hui (index vidéo)
   const past=vToday()?V.d.tl.filter(e=>isPers(e.l)||e.k==='Orateur').slice(-8).reverse():[];
@@ -1641,10 +1641,10 @@ function renderBanner(){
   const b=$('#banner'), live=isLive(), a=S.flat.find(x=>x.uid===S.cur), st=sitting(S.org), ex=S.examens.find(x=>x.uid===S.ex);
   b.classList.toggle('on',!!(live&&a));
   const jb=jBanner();
-  if(jb&&!(live&&a&&inDebate())){b.classList.add('on');const k=gIdx(jb.c.l.g),role=spkName(jb.c.l).role;
+  if(jb&&(jb.c.p.type!=='DA'||!(live&&a&&inDebate()))){b.classList.add('on');const k=gIdx(jb.c.l.g),role=spkName(jb.c.l).role;
     b.innerHTML=`<span class="st"><span class="dot on"></span>À la tribune</span><span class="bt"><b>${esc(jb.nm)}</b>${k>=0?` · ${esc(G[k].abbr)}`:''}${role?` · ${esc(ROLE(role))}`:''} · ${esc((PHL[jb.c.p.type]||jb.c.p.type).toLowerCase())}${jb.c.l.m?` · ${esc(jb.c.l.m)} min`:''}${jb.ex&&jb.ex.uid!==S.ex?` · ${esc(jb.ex.texte.libelle.slice(0,90))}`:''}</span>${jb.ex&&jb.ex.uid!==S.ex?'<button id="bGo">Afficher ce texte</button>':''}`;
     const bg=$('#bGo'); if(bg)bg.onclick=()=>{S.org=AN;S.ex=jb.ex.uid;S.sel=null;S.lastCur=null;$('#selOrg').value=S.org;fillEx();$('#selEx').value=S.ex;refreshDer().catch(fail);};return;}
-  if(live&&a){b.innerHTML=`<span class="st"><span class="dot on"></span>${S.org===AN?'En séance':'En réunion'}</span><span class="bt">${S.org===AN&&vNow()&&vNow().sp?`Au micro : <b>${esc(vNow().sp.l)}</b> · `:''}${inDebate()?`Amendement <b>n° ${esc(a.numero)}</b> en discussion · `:`${dgPlan(S.ex)?'Discussion générale en cours ou à venir · ':''}premier amendement appelé : <b>n° ${esc(a.numero)}</b> · `}${esc(a.place)} · ${esc((a.auteur||{}).libelle)}</span><button id="bGo">Afficher</button>`;$('#bGo').onclick=()=>{S.lastCur=null;scrollToUid(a.uid);};return;}
+  if(live&&a){b.innerHTML=`<span class="st"><span class="dot on"></span>${S.org===AN?'En séance':'En réunion'}</span><span class="bt">${S.org===AN&&!jBanner()&&vNow()&&vNow().sp?`Au micro : <b>${esc(vNow().sp.l)}</b> · `:''}${inDebate()?`Amendement <b>n° ${esc(a.numero)}</b> en discussion · `:`${dgPlan(S.ex)?'Discussion générale en cours ou à venir · ':''}premier amendement appelé : <b>n° ${esc(a.numero)}</b> · `}${esc(a.place)} · ${esc((a.auteur||{}).libelle)}</span><button id="bGo">Afficher</button>`;$('#bGo').onclick=()=>{S.lastCur=null;scrollToUid(a.uid);};return;}
   const ss=S.org===AN?seanceState():{st:'unknown'};
   if(ss.st==='suspended'){b.classList.add('on');b.innerHTML=`<span class="st"><span class="dot warn"></span>Séance suspendue</span><span class="bt">${ss.since?`depuis ${esc(hhmm(ss.since))}`:''}${ss.src==='video'?' · d\'après le direct vidéo de l\'Assemblée':' · d\'après la Direction de la séance'}</span>`;return;}
   const vn=S.org===AN?vNow():null;
@@ -1693,7 +1693,7 @@ $('#plX').onclick=()=>{const v=$('#plv');v.pause();if(hls){hls.destroy();hls=nul
 
 
 // ---------- mise à jour automatique de l'application (évite de devoir recharger à la main) ----------
-const APPV='1796762090';
+const APPV='1796822861';
 setInterval(async()=>{try{const r=await fetch('version.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
   if(v&&v!==APPV&&$('#drawer').hidden){location.reload();}}catch(e){}},5*60e3);
 // ---------- boot ----------
