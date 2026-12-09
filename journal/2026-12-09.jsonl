@@ -280,3 +280,8 @@
 {"t": "2026-12-09T14:44:43", "prev": "2026-12-09T14:44:11", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3488P0D1", "am": "AMANR5L17PO838901B3488P0D1N001335"}
 {"t": "2026-12-09T14:45:59", "prev": "2026-12-09T14:45:24", "k": "video", "at": "2026-12-09T14:36:21", "l": "Manquement au secret professionnel ou au devoir de réserve", "ty": "Titre question"}
 {"t": "2026-12-09T14:45:59", "prev": "2026-12-09T14:45:24", "k": "video", "at": "2026-12-09T14:36:21", "l": "M. Olivier Fayssat", "ty": "Question"}
+{"t": "2026-12-09T14:46:31", "prev": "2026-12-09T14:45:59", "k": "etape-close", "phase": "DA", "lib": "PROTECTION DES ENFANTS"}
+{"t": "2026-12-09T14:46:31", "prev": "2026-12-09T14:45:59", "k": "etape-close", "phase": "DG", "lib": "METTRE FIN AU DEVOIR CONJUGAL"}
+{"t": "2026-12-09T14:46:31", "prev": "2026-12-09T14:45:59", "k": "etape-close", "phase": "DG", "lib": "ACQUISITION D'UNE PLATEFORME CENTRALE COMMUNE POUR LE MÉNANISME D'AJUSTEMENT CARBONE AUX FRONTIÈRES"}
+{"t": "2026-12-09T14:46:31", "prev": "2026-12-09T14:45:59", "k": "etape-close", "phase": "DG", "lib": "ACCORD DE PROTECTION DES INVESTISSEMENTS UE-VIETNAM"}
+{"t": "2026-12-09T14:46:31", "prev": "2026-12-09T14:45:59", "k": "etape-close", "phase": "DG", "lib": "CONVENTION ET ACCORD INTERNATIONAUX"}
