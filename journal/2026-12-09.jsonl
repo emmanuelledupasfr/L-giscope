@@ -298,3 +298,6 @@
 {"t": "2026-12-09T14:55:29", "prev": "2026-12-09T14:54:55", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-09T14:48:52"}
 {"t": "2026-12-09T14:55:29", "prev": "2026-12-09T14:54:55", "k": "video", "at": "2026-12-09T14:48:52", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-09T15:00:42", "prev": "2026-12-09T15:00:12", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Nathalie COLIN-OESTERLÉ, rap. CMP", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "PROTECTION DES ENFANTS (CMP)", "bib": ""}
+{"t": "2026-12-09T15:01:58", "prev": "2026-12-09T15:01:23", "k": "seance", "etat": "open", "src": "video"}
+{"t": "2026-12-09T15:01:58", "prev": "2026-12-09T15:01:23", "k": "video", "at": "2026-12-09T15:00:05", "l": "PROTECTION DES ENFANTS (CMP)", "ty": "Texte"}
+{"t": "2026-12-09T15:01:58", "prev": "2026-12-09T15:01:23", "k": "video", "at": "2026-12-09T15:00:07", "l": "Mme la présidente de séance", "ty": "Mme la présidente de séance"}
