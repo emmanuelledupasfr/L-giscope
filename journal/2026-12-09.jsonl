@@ -463,27 +463,9 @@
 {"t": "2026-12-09T19:47:41", "prev": "2026-12-09T19:47:07", "k": "video", "at": "2026-12-09T19:41:32", "l": "Mme Julie Ozenne", "ty": "Intervention"}
 {"t": "2026-12-09T19:47:41", "prev": "2026-12-09T19:47:07", "k": "video", "at": "2026-12-09T19:45:53", "l": "Mme Carole Guillerm", "ty": "Intervention"}
 {"t": "2026-12-09T19:49:22", "prev": "2026-12-09T19:48:51", "k": "ligne", "type": "INSCRITDG", "who": "M. Michel CRIAUD", "grp": "Horizons & Indépendants", "min": "5", "am": "", "phase": "DG", "lib": "ACCORD DE PROTECTION DES INVESTISSEMENTS UE-VIETNAM", "bib": ""}
-{"t": "2026-12-09T19:53:28", "prev": "2026-12-09T19:52:56", "k": "etape-close", "phase": "DG", "lib": "ACCORD DE PROTECTION DES INVESTISSEMENTS UE-VIETNAM"}
-{"t": "2026-12-09T19:53:28", "prev": "2026-12-09T19:52:56", "k": "etape-close", "phase": "DA", "lib": "ACCORD DE PROTECTION DES INVESTISSEMENTS UE-VIETNAM"}
-{"t": "2026-12-09T19:54:39", "prev": "2026-12-09T19:54:09", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 9 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO", "bib": ""}
-{"t": "2026-12-09T19:54:39", "prev": "2026-12-09T19:54:09", "k": "etape-close", "phase": "DG", "lib": "CONVENTION ET ACCORD INTERNATIONAUX"}
-{"t": "2026-12-09T19:54:40", "prev": "2026-12-09T19:54:09", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3543P0D1", "am": "AMANR5L17PO838901BTC3543P0D1N000001"}
-{"t": "2026-12-09T19:55:21", "prev": "2026-12-09T19:54:44", "k": "video", "at": "2026-12-09T19:48:47", "l": "M. Michel Criaud", "ty": "Intervention"}
-{"t": "2026-12-09T19:55:21", "prev": "2026-12-09T19:54:44", "k": "video", "at": "2026-12-09T19:52:37", "l": "Vote", "ty": "Vote"}
-{"t": "2026-12-09T19:56:32", "prev": "2026-12-09T19:55:58", "k": "seance", "etat": "closed", "src": "video"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DG", "lib": "RECOUVREMENT DE LA CONTRIBUTION AUX FRAIS DE GARDERIE ET DE LA CONTRIBUTION ADDITIONNELLE VERSÉE À L'ONF"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DG", "lib": "CONFORTER LA FILIÈRE CINÉMATOGRAPHIQUE EN FRANCE"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DA", "lib": "CONFORTER LA FILIÈRE CINÉMATOGRAPHIQUE EN FRANCE"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DG", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DA", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DG", "lib": "PROTÉGER, GÉRER ET VALORISER LA FORÊT ET SES PRODUITS"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DG", "lib": "INSTAURER UNE MOTION DE CENSURE CONSTRUCTIVE"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DA", "lib": "INSTAURER UNE MOTION DE CENSURE CONSTRUCTIVE"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DG", "lib": "AMÉLIORER L'EFFICACITÉ DE L'ETAT AU NIVEAU LOCAL"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DA", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DG", "lib": "RENFORCER LA PROTECTION ET L'ACCOMPAGNEMENT DES DIRIGEANTS D'ENTREPRISE CONFRONTÉS À LA MALADIE"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DA", "lib": "RENFORCER LA PROTECTION ET L’ACCOMPAGNEMENT DES DIRIGEANTS D’ENTREPRISE CONFRONTÉS À LA MALADIE"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DG", "lib": "INSTAURER UNE NÉGOCIATION OBLIGATOIRE SUR LA SITUATION DES PARENTS ISOLÉS"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DA", "lib": "INSTAURER UNE NÉGOCIATION OBLIGATOIRE SUR LA SITUATION DES PARENTS ISOLÉS"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DG", "lib": "SÉCURISER LES MARCHÉS PUBLICS NUMÉRIQUES"}
-{"t": "2026-12-09T20:04:05", "prev": "2026-12-09T20:03:35", "k": "etape-close", "phase": "DA", "lib": "SÉCURISER LES MARCHÉS PUBLICS NUMÉRIQUES"}
+{"t": "2026-12-09T20:13:38", "prev": "2026-12-09T19:49:27", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 9 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO", "bib": ""}
+{"t": "2026-12-09T20:13:38", "prev": "2026-12-09T19:49:27", "k": "etape-close", "phase": "DG", "lib": "ACCORD DE PROTECTION DES INVESTISSEMENTS UE-VIETNAM"}
+{"t": "2026-12-09T20:13:38", "prev": "2026-12-09T19:49:27", "k": "etape-close", "phase": "DA", "lib": "ACCORD DE PROTECTION DES INVESTISSEMENTS UE-VIETNAM"}
+{"t": "2026-12-09T20:13:38", "prev": "2026-12-09T19:49:27", "k": "etape-close", "phase": "DG", "lib": "CONVENTION ET ACCORD INTERNATIONAUX"}
+{"t": "2026-12-09T20:13:38", "prev": "2026-12-09T19:49:27", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3543P0D1", "am": "AMANR5L17PO838901BTC3543P0D1N000001"}
+{"t": "2026-12-09T20:13:43", "prev": "2026-12-09T19:49:27", "k": "seance", "etat": "closed", "src": "video"}
