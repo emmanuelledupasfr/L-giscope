@@ -438,3 +438,8 @@
 {"t": "2026-12-09T18:59:34", "prev": "2026-12-09T18:58:58", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-09T18:57:16"}
 {"t": "2026-12-09T18:59:34", "prev": "2026-12-09T18:58:58", "k": "video", "at": "2026-12-09T18:57:16", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-09T19:01:51", "prev": "2026-12-09T19:01:21", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "ACCORD DE PROTECTION DES INVESTISSEMENTS UE-VIETNAM", "bib": ""}
+{"t": "2026-12-09T19:03:41", "prev": "2026-12-09T19:03:07", "k": "seance", "etat": "open", "src": "video"}
+{"t": "2026-12-09T19:03:41", "prev": "2026-12-09T19:03:07", "k": "video", "at": "2026-12-09T18:57:28", "l": "Suspension", "ty": "Suspension"}
+{"t": "2026-12-09T19:03:41", "prev": "2026-12-09T19:03:07", "k": "video", "at": "2026-12-09T19:00:53", "l": "ACCORD DE PROTECTION DES INVESTISSEMENTS UE-VIETNAM", "ty": "Texte"}
+{"t": "2026-12-09T19:03:41", "prev": "2026-12-09T19:03:07", "k": "video", "at": "2026-12-09T19:00:54", "l": "Mme la présidente de séance", "ty": "Mme la présidente de séance"}
+{"t": "2026-12-09T19:03:41", "prev": "2026-12-09T19:03:07", "k": "video", "at": "2026-12-09T19:01:14", "l": "M. Benjamin Haddad", "ty": "Intervention"}
