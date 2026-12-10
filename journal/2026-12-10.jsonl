@@ -292,3 +292,5 @@
 {"t": "2026-12-10T19:50:39", "prev": "2026-12-10T19:50:02", "k": "video", "at": "2026-12-10T19:48:33", "l": "Mme Karen Erodi", "ty": "Intervention"}
 {"t": "2026-12-10T19:54:17", "prev": "2026-12-10T19:53:46", "k": "ligne", "type": "INSCRITDG", "who": "M. Sébastien SAINT-PASTEUR", "grp": "Socialistes et apparentés", "min": "5", "am": "", "phase": "DG", "lib": "RENFORCER LA PROTECTION ET L’ACCOMPAGNEMENT DES DIRIGEANTS D’ENTREPRISE CONFRONTÉS À LA MALADIE", "bib": "3545"}
 {"t": "2026-12-10T19:58:05", "prev": "2026-12-10T19:57:28", "k": "video", "at": "2026-12-10T19:54:00", "l": "M. Sébastien Saint-Pasteur", "ty": "Intervention"}
+{"t": "2026-12-10T19:58:38", "prev": "2026-12-10T19:58:05", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 21 HEURES 30", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO - JEUDI 10 DÉCEMBRE - 21H30", "bib": ""}
+{"t": "2026-12-10T19:58:38", "prev": "2026-12-10T19:58:05", "k": "etape-close", "phase": "DG", "lib": "RENFORCER LA PROTECTION ET L’ACCOMPAGNEMENT DES DIRIGEANTS D’ENTREPRISE CONFRONTÉS À LA MALADIE"}
