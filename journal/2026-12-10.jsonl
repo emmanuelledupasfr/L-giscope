@@ -247,3 +247,6 @@
 {"t": "2026-12-10T18:14:06", "prev": "2026-12-10T18:13:28", "k": "video", "at": "2026-12-10T18:12:18", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-10T18:30:03", "prev": "2026-12-10T18:29:32", "k": "ligne", "type": "ADT", "who": "Adt n° 41 de Mme LAERNOES (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3541P0D1N000041", "phase": "DA", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL", "bib": "3541"}
 {"t": "2026-12-10T18:31:56", "prev": "2026-12-10T18:31:25", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3541P0D1", "am": "AMANR5L17PO838901BTC3541P0D1N000041"}
+{"t": "2026-12-10T18:32:42", "prev": "2026-12-10T18:32:02", "k": "seance", "etat": "open", "src": "video"}
+{"t": "2026-12-10T18:32:42", "prev": "2026-12-10T18:32:02", "k": "video", "at": "2026-12-10T18:29:23", "l": "Discussion des articles", "ty": "Discussion des articles"}
+{"t": "2026-12-10T18:32:42", "prev": "2026-12-10T18:32:02", "k": "video", "at": "2026-12-10T18:29:27", "l": "Article Premier", "ty": "Article"}
