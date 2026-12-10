@@ -4,3 +4,5 @@
 {"t": "2026-12-11T00:00:36", "prev": "2026-12-11T00:00:05", "k": "etape-close", "phase": "DA", "lib": "SÉCURISER LES MARCHÉS PUBLICS NUMÉRIQUES"}
 {"t": "2026-12-11T00:00:36", "prev": "2026-12-11T00:00:05", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3488P0D1", "am": "AMANR5L17PO838901B3488P0D1N001081"}
 {"t": "2026-12-11T00:00:41", "prev": "2026-12-11T00:00:05", "k": "sort", "ex": "EXANR5L17PO838901B3488P0D1", "am": "AMANR5L17PO838901B3488P0D1N001181", "num": "1181", "sort": "Aucun"}
+{"t": "2026-12-11T00:01:35", "prev": "2026-12-11T00:00:43", "k": "video", "at": "2026-12-10T23:58:31", "l": "Rappel au règlement", "ty": "Rappel au règlement"}
+{"t": "2026-12-11T00:01:35", "prev": "2026-12-11T00:00:43", "k": "video", "at": "2026-12-10T23:58:33", "l": "Intervention", "ty": "Intervention"}
