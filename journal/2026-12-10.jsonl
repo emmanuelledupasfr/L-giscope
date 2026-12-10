@@ -88,3 +88,8 @@
 {"t": "2026-12-10T12:35:39", "prev": "2026-12-10T12:35:02", "k": "video", "at": "2026-12-10T12:04:12", "l": "M. Kévin Mauvieux", "ty": "Intervention"}
 {"t": "2026-12-10T12:35:39", "prev": "2026-12-10T12:35:02", "k": "video", "at": "2026-12-10T12:08:42", "l": "Mme Marie Lebec", "ty": "Intervention"}
 {"t": "2026-12-10T12:35:39", "prev": "2026-12-10T12:35:02", "k": "video", "at": "2026-12-10T12:12:03", "l": "Mme Claire Lejeune", "ty": "Intervention"}
+{"t": "2026-12-10T12:36:50", "prev": "2026-12-10T12:36:19", "k": "ligne", "type": "ADT", "who": "Adt n° 1 de M. Jean-Philippe TANGUY", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3559P0D1N000001", "phase": "DA", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE PAR LES ÉCONOMIES D'ÉNERGIE", "bib": "3559"}
+{"t": "2026-12-10T12:36:50", "prev": "2026-12-10T12:36:19", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000001"}
+{"t": "2026-12-10T12:36:55", "prev": "2026-12-10T12:36:19", "k": "sort", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000015", "num": "15", "sort": "Rejeté"}
+{"t": "2026-12-10T12:36:57", "prev": "2026-12-10T12:36:19", "k": "video", "at": "2026-12-10T12:17:34", "l": "M. Jacques Oberti", "ty": "Intervention"}
+{"t": "2026-12-10T12:36:57", "prev": "2026-12-10T12:36:19", "k": "video", "at": "2026-12-10T12:22:39", "l": "M. Nicolas Ray", "ty": "Intervention"}
