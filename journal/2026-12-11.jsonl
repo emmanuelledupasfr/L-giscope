@@ -6,3 +6,4 @@
 {"t": "2026-12-11T00:00:41", "prev": "2026-12-11T00:00:05", "k": "sort", "ex": "EXANR5L17PO838901B3488P0D1", "am": "AMANR5L17PO838901B3488P0D1N001181", "num": "1181", "sort": "Aucun"}
 {"t": "2026-12-11T00:01:35", "prev": "2026-12-11T00:00:43", "k": "video", "at": "2026-12-10T23:58:31", "l": "Rappel au règlement", "ty": "Rappel au règlement"}
 {"t": "2026-12-11T00:01:35", "prev": "2026-12-11T00:00:43", "k": "video", "at": "2026-12-10T23:58:33", "l": "Intervention", "ty": "Intervention"}
+{"t": "2026-12-11T00:02:15", "prev": "2026-12-11T00:01:35", "k": "seance", "etat": "closed", "src": "video"}
