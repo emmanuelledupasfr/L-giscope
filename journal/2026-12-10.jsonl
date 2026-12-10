@@ -148,26 +148,9 @@
 {"t": "2026-12-10T12:59:17", "prev": "2026-12-10T12:58:37", "k": "seance", "etat": "closed", "src": "video"}
 {"t": "2026-12-10T13:25:40", "prev": "2026-12-10T13:25:09", "k": "etape-close", "phase": "DG", "lib": "AMÉLIORER L'EFFICACITÉ DE L'ETAT AU NIVEAU LOCAL"}
 {"t": "2026-12-10T13:25:40", "prev": "2026-12-10T13:25:09", "k": "etape-close", "phase": "DG", "lib": "RENFORCER LA PROTECTION ET L'ACCOMPAGNEMENT DES DIRIGEANTS D'ENTREPRISE CONFRONTÉS À LA MALADIE"}
-{"t": "2026-12-10T14:47:15", "prev": "2026-12-10T14:46:33", "k": "seance", "etat": "open", "src": "video"}
-{"t": "2026-12-10T15:00:38", "prev": "2026-12-10T15:00:07", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - JEUDI 10 DÉCEMBRE - 15H00"}
-{"t": "2026-12-10T15:01:18", "prev": "2026-12-10T15:00:45", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Geneviève DARRIEUSSECQ, rap. cion dev. dur.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "PROTÉGER, GÉRER ET VALORISER LA FORÊT ET SES PRODUITS", "bib": "3419"}
-{"t": "2026-12-10T15:02:07", "prev": "2026-12-10T15:01:25", "k": "video", "at": "2026-12-10T15:00:13", "l": "PROTEGER, GERER ET VALORISER LA FORET ET SES PRODUITS POUR REPONDRE AUX ENJEUX DE LUTTE CONTRE LE CHANGEMENT CLIMATIQUE", "ty": "Texte"}
-{"t": "2026-12-10T15:02:07", "prev": "2026-12-10T15:01:25", "k": "video", "at": "2026-12-10T15:00:14", "l": "M. le président de séance", "ty": "M. le président de séance"}
-{"t": "2026-12-10T15:02:07", "prev": "2026-12-10T15:01:25", "k": "video", "at": "2026-12-10T15:00:44", "l": "Mme Geneviève Darrieussecq, rapporteure cion dév. dur.", "ty": "Intervention"}
-{"t": "2026-12-10T15:11:04", "prev": "2026-12-10T15:10:32", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "PROTÉGER, GÉRER ET VALORISER LA FORÊT ET SES PRODUITS", "bib": "3419"}
-{"t": "2026-12-10T15:13:10", "prev": "2026-12-10T15:12:30", "k": "video", "at": "2026-12-10T15:10:16", "l": "M. Mathieu Lefèvre, ministre", "ty": "Intervention"}
-{"t": "2026-12-10T15:20:14", "prev": "2026-12-10T15:19:43", "k": "ligne", "type": "INSCRITDG", "who": "M. Marc FESNEAU", "grp": "Les Démocrates", "min": "10", "am": "", "phase": "DG", "lib": "PROTÉGER, GÉRER ET VALORISER LA FORÊT ET SES PRODUITS", "bib": "3419"}
-{"t": "2026-12-10T15:22:58", "prev": "2026-12-10T15:22:19", "k": "video", "at": "2026-12-10T15:19:53", "l": "Discussion générale", "ty": "Discussion générale"}
-{"t": "2026-12-10T15:22:58", "prev": "2026-12-10T15:22:19", "k": "video", "at": "2026-12-10T15:19:56", "l": "M. Marc Fesneau", "ty": "Intervention"}
-{"t": "2026-12-10T15:31:55", "prev": "2026-12-10T15:31:24", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Geneviève DARRIEUSSECQ, rap. cion dev. dur.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "PROTÉGER, GÉRER ET VALORISER LA FORÊT ET SES PRODUITS", "bib": "3419"}
-{"t": "2026-12-10T15:32:36", "prev": "2026-12-10T15:32:03", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Christophe BLANCHET, rap. cion lois", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "INSTAURER UNE MOTION DE CENSURE CONSTRUCTIVE (proposition de loi constitutionnelle)", "bib": "3395"}
-{"t": "2026-12-10T15:32:36", "prev": "2026-12-10T15:32:03", "k": "etape-close", "phase": "DG", "lib": "PROTÉGER, GÉRER ET VALORISER LA FORÊT ET SES PRODUITS"}
-{"t": "2026-12-10T15:32:36", "prev": "2026-12-10T15:32:03", "k": "etape-close", "phase": "DA", "lib": "PROTÉGER, GÉRER ET VALORISER LA FORÊT ET SES PRODUITS"}
-{"t": "2026-12-10T15:32:36", "prev": "2026-12-10T15:32:03", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3395P0D1", "am": "AMANR5L17PO838901B3395P0D1N000010"}
-{"t": "2026-12-10T15:34:39", "prev": "2026-12-10T15:34:02", "k": "video", "at": "2026-12-10T15:31:03", "l": "Mme Geneviève Darrieussecq, rapporteure cion dév. dur.", "ty": "Intervention"}
-{"t": "2026-12-10T15:34:39", "prev": "2026-12-10T15:34:02", "k": "video", "at": "2026-12-10T15:31:55", "l": "INSTAURER UNE MOTION DE CENSURE CONSTRUCTIVE", "ty": "Texte"}
-{"t": "2026-12-10T15:35:19", "prev": "2026-12-10T15:34:39", "k": "video", "at": "2026-12-10T15:31:55", "l": "M. le président de séance", "ty": "M. le président de séance"}
-{"t": "2026-12-10T15:35:19", "prev": "2026-12-10T15:34:39", "k": "video", "at": "2026-12-10T15:32:11", "l": "M. Vincent Caure, président cion lois", "ty": "Intervention"}
-{"t": "2026-12-10T15:36:38", "prev": "2026-12-10T15:36:00", "k": "video", "at": "2026-12-10T15:32:11", "l": "M. Christophe Blanchet, rapporteur cion  lois", "ty": "Intervention"}
-{"t": "2026-12-10T15:42:57", "prev": "2026-12-10T15:42:26", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "INSTAURER UNE MOTION DE CENSURE CONSTRUCTIVE (proposition de loi constitutionnelle)", "bib": "3395"}
-{"t": "2026-12-10T15:45:39", "prev": "2026-12-10T15:45:01", "k": "video", "at": "2026-12-10T15:42:30", "l": "M. Laurent Panifous, ministre", "ty": "Intervention"}
+{"t": "2026-12-10T15:49:44", "prev": "2026-12-10T13:56:46", "k": "ligne", "type": "INSCRITDG", "who": "Mme Anne BERGANTZ", "grp": "Les Démocrates", "min": "10", "am": "", "phase": "DG", "lib": "INSTAURER UNE MOTION DE CENSURE CONSTRUCTIVE (proposition de loi constitutionnelle)", "bib": "3395"}
+{"t": "2026-12-10T15:49:44", "prev": "2026-12-10T13:56:46", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - JEUDI 10 DÉCEMBRE - 15H00"}
+{"t": "2026-12-10T15:49:44", "prev": "2026-12-10T13:56:46", "k": "etape-close", "phase": "DG", "lib": "PROTÉGER, GÉRER ET VALORISER LA FORÊT ET SES PRODUITS"}
+{"t": "2026-12-10T15:49:44", "prev": "2026-12-10T13:56:46", "k": "etape-close", "phase": "DA", "lib": "PROTÉGER, GÉRER ET VALORISER LA FORÊT ET SES PRODUITS"}
+{"t": "2026-12-10T15:49:45", "prev": "2026-12-10T13:56:46", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3395P0D1", "am": "AMANR5L17PO838901B3395P0D1N000010"}
+{"t": "2026-12-10T15:49:51", "prev": "2026-12-10T13:56:46", "k": "seance", "etat": "open", "src": "video"}
