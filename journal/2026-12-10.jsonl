@@ -392,3 +392,6 @@
 {"t": "2026-12-10T22:47:18", "prev": "2026-12-10T22:46:42", "k": "ligne", "type": "ADT", "who": "Adt n° 17 de M. TIVOLI (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3545P0D1N000017", "phase": "DA", "lib": "RENFORCER LA PROTECTION ET L’ACCOMPAGNEMENT DES DIRIGEANTS D’ENTREPRISE CONFRONTÉS À LA MALADIE", "bib": "3545"}
 {"t": "2026-12-10T22:47:18", "prev": "2026-12-10T22:46:42", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3545P0D1", "am": "AMANR5L17PO838901BTC3545P0D1N000017"}
 {"t": "2026-12-10T22:47:24", "prev": "2026-12-10T22:46:42", "k": "sort", "ex": "EXANR5L17PO838901BTC3545P0D1", "am": "AMANR5L17PO838901BTC3545P0D1N000018", "num": "18", "sort": "Rejeté"}
+{"t": "2026-12-10T22:48:43", "prev": "2026-12-10T22:48:05", "k": "video", "at": "2026-12-10T22:44:25", "l": "Rappel au règlement", "ty": "Rappel au règlement"}
+{"t": "2026-12-10T22:48:43", "prev": "2026-12-10T22:48:05", "k": "video", "at": "2026-12-10T22:44:25", "l": "M. Rodrigo Arenas", "ty": "Intervention"}
+{"t": "2026-12-10T22:48:43", "prev": "2026-12-10T22:48:05", "k": "video", "at": "2026-12-10T22:45:03", "l": "M. le président de séance", "ty": "M. le président de séance"}
