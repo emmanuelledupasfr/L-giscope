@@ -352,3 +352,4 @@
 {"t": "2026-12-10T22:16:01", "prev": "2026-12-10T22:15:31", "k": "ligne", "type": "ADT", "who": "Adt n° 38 de M. FOURNIER", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3545P0D1N000038", "phase": "DA", "lib": "RENFORCER LA PROTECTION ET L’ACCOMPAGNEMENT DES DIRIGEANTS D’ENTREPRISE CONFRONTÉS À LA MALADIE", "bib": "3545"}
 {"t": "2026-12-10T22:16:02", "prev": "2026-12-10T22:15:31", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3545P0D1", "am": "AMANR5L17PO838901BTC3545P0D1N000038"}
 {"t": "2026-12-10T22:16:07", "prev": "2026-12-10T22:15:31", "k": "sort", "ex": "EXANR5L17PO838901BTC3545P0D1", "am": "AMANR5L17PO838901BTC3545P0D1N000023", "num": "23", "sort": "Rejeté"}
+{"t": "2026-12-10T22:16:53", "prev": "2026-12-10T22:16:09", "k": "video", "at": "2026-12-10T22:13:25", "l": "Après l'article Premier", "ty": "Après l'article"}
