@@ -32,3 +32,6 @@
 {"t": "2026-12-10T10:56:21", "prev": "2026-12-10T10:55:48", "k": "etape-close", "phase": "DG", "lib": "CONFORTER LA FILIÈRE CINÉMATOGRAPHIQUE EN FRANCE"}
 {"t": "2026-12-10T10:57:38", "prev": "2026-12-10T10:57:07", "k": "ligne", "type": "ADT", "who": "Adt n° 2 de M. CORBIÈRE (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3543P0D1N000002", "phase": "DA", "lib": "CONFORTER LA FILIÈRE CINÉMATOGRAPHIQUE EN FRANCE (scrutin public)", "bib": "3543"}
 {"t": "2026-12-10T10:58:18", "prev": "2026-12-10T10:57:44", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3543P0D1", "am": "AMANR5L17PO838901BTC3543P0D1N000002"}
+{"t": "2026-12-10T10:59:42", "prev": "2026-12-10T10:59:05", "k": "video", "at": "2026-12-10T10:54:56", "l": "Discussion des articles", "ty": "Discussion des articles"}
+{"t": "2026-12-10T10:59:42", "prev": "2026-12-10T10:59:05", "k": "video", "at": "2026-12-10T10:55:04", "l": "Mme Catherine Chabaud, ministre", "ty": "Intervention"}
+{"t": "2026-12-10T10:59:42", "prev": "2026-12-10T10:59:05", "k": "video", "at": "2026-12-10T10:55:49", "l": "Article Premier", "ty": "Article"}
