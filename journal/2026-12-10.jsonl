@@ -103,3 +103,9 @@
 {"t": "2026-12-10T12:42:10", "prev": "2026-12-10T12:41:31", "k": "sort", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000002", "num": "2", "sort": "Rejeté"}
 {"t": "2026-12-10T12:42:45", "prev": "2026-12-10T12:42:12", "k": "ligne", "type": "ADT", "who": "Adt n° 4 de M. Jean-Philippe TANGUY", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3559P0D1N000004", "phase": "DA", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE PAR LES ÉCONOMIES D'ÉNERGIE", "bib": "3559"}
 {"t": "2026-12-10T12:42:45", "prev": "2026-12-10T12:42:12", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000004"}
+{"t": "2026-12-10T12:43:25", "prev": "2026-12-10T12:42:52", "k": "ligne", "type": "ADT", "who": "Adt n° 5 de M. Jean-Philippe TANGUY", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3559P0D1N000005", "phase": "DA", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE PAR LES ÉCONOMIES D'ÉNERGIE", "bib": "3559"}
+{"t": "2026-12-10T12:43:25", "prev": "2026-12-10T12:42:52", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000011"}
+{"t": "2026-12-10T12:43:30", "prev": "2026-12-10T12:42:52", "k": "sort", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000004", "num": "4", "sort": "Rejeté"}
+{"t": "2026-12-10T12:43:30", "prev": "2026-12-10T12:42:52", "k": "sort", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000005", "num": "5", "sort": "Rejeté"}
+{"t": "2026-12-10T12:43:32", "prev": "2026-12-10T12:42:52", "k": "video", "at": "2026-12-10T12:31:22", "l": "Discussion des articles", "ty": "Discussion des articles"}
+{"t": "2026-12-10T12:43:32", "prev": "2026-12-10T12:42:52", "k": "video", "at": "2026-12-10T12:31:22", "l": "Article Premier", "ty": "Article"}
