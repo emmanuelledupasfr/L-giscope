@@ -223,3 +223,5 @@
 {"t": "2026-12-10T17:47:41", "prev": "2026-12-10T17:47:04", "k": "sort", "ex": "EXANR5L17PO838901BTC3541P0D1", "am": "AMANR5L17PO838901BTC3541P0D1N000096", "num": "96", "sort": "Aucun"}
 {"t": "2026-12-10T17:47:41", "prev": "2026-12-10T17:47:04", "k": "sort", "ex": "EXANR5L17PO838901BTC3541P0D1", "am": "AMANR5L17PO838901BTC3541P0D1N000095", "num": "95", "sort": "Aucun"}
 {"t": "2026-12-10T17:49:32", "prev": "2026-12-10T17:49:01", "k": "ligne", "type": "INSCRITDG", "who": "M. Aurélien TACHÉ", "grp": "La France insoumise - Nouveau Front Populaire", "min": "5", "am": "", "phase": "DG", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL", "bib": "3541"}
+{"t": "2026-12-10T17:50:17", "prev": "2026-12-10T17:49:38", "k": "video", "at": "2026-12-10T17:43:42", "l": "Mme Françoise Buffet", "ty": "Intervention"}
+{"t": "2026-12-10T17:50:17", "prev": "2026-12-10T17:49:38", "k": "video", "at": "2026-12-10T17:48:47", "l": "M. Aurélien Taché", "ty": "Intervention"}
