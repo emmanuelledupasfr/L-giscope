@@ -240,3 +240,4 @@
 {"t": "2026-12-10T18:01:39", "prev": "2026-12-10T18:01:00", "k": "video", "at": "2026-12-10T17:59:53", "l": "M. Nicolas Tryzna", "ty": "Intervention"}
 {"t": "2026-12-10T18:04:39", "prev": "2026-12-10T18:04:08", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sandrine ROUSSEAU", "grp": "Écologiste et Social", "min": "5", "am": "", "phase": "DG", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL", "bib": "3541"}
 {"t": "2026-12-10T18:09:37", "prev": "2026-12-10T18:09:06", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL", "bib": "3541"}
+{"t": "2026-12-10T18:13:22", "prev": "2026-12-10T18:12:50", "k": "etape-close", "phase": "DG", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL"}
