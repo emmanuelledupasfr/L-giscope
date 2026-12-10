@@ -126,3 +126,6 @@
 {"t": "2026-12-10T12:53:56", "prev": "2026-12-10T12:53:18", "k": "sort", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000016", "num": "16", "sort": "Adopté"}
 {"t": "2026-12-10T12:54:31", "prev": "2026-12-10T12:53:58", "k": "ligne", "type": "ADT", "who": "Adt n° 9 de M. Jean-Philippe TANGUY", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3559P0D1N000009", "phase": "DA", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE PAR LES ÉCONOMIES D'ÉNERGIE (scrutin public)", "bib": "3559"}
 {"t": "2026-12-10T12:54:32", "prev": "2026-12-10T12:53:58", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000009"}
+{"t": "2026-12-10T12:56:32", "prev": "2026-12-10T12:56:00", "k": "ligne", "type": "ARTICLE", "who": "ARTICLE 3", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE PAR LES ÉCONOMIES D'ÉNERGIE (scrutin public)", "bib": "3559"}
+{"t": "2026-12-10T12:56:32", "prev": "2026-12-10T12:56:00", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901B3419P0D1", "am": "AMANR5L17PO838901B3419P0D1N000110"}
+{"t": "2026-12-10T12:56:39", "prev": "2026-12-10T12:56:00", "k": "video", "at": "2026-12-10T12:54:08", "l": "Article 2 et 3", "ty": "Article"}
