@@ -123,3 +123,4 @@
 {"t": "2026-12-10T12:52:32", "prev": "2026-12-10T12:52:01", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000016"}
 {"t": "2026-12-10T12:52:37", "prev": "2026-12-10T12:52:01", "k": "sort", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000013", "num": "13", "sort": "Rejeté"}
 {"t": "2026-12-10T12:53:12", "prev": "2026-12-10T12:52:39", "k": "ligne", "type": "ADT", "who": "Adt n° 16 de M. MARTINEAU (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3559P0D1N000016", "phase": "DA", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE PAR LES ÉCONOMIES D'ÉNERGIE (scrutin public)", "bib": "3559"}
+{"t": "2026-12-10T12:53:56", "prev": "2026-12-10T12:53:18", "k": "sort", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000016", "num": "16", "sort": "Adopté"}
