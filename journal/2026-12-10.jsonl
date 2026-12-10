@@ -417,3 +417,6 @@
 {"t": "2026-12-10T23:03:20", "prev": "2026-12-10T23:02:38", "k": "video", "at": "2026-12-10T22:58:19", "l": "Mme Karen Erodi", "ty": "Intervention"}
 {"t": "2026-12-10T23:03:52", "prev": "2026-12-10T23:03:20", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "INSTAURER UNE NÉGOCIATION OBLIGATOIRE SUR LA SITUATION DES PARENTS ISOLÉS", "bib": "3549"}
 {"t": "2026-12-10T23:06:37", "prev": "2026-12-10T23:05:59", "k": "video", "at": "2026-12-10T23:00:56", "l": "Vote", "ty": "Vote"}
+{"t": "2026-12-10T23:07:17", "prev": "2026-12-10T23:06:37", "k": "video", "at": "2026-12-10T23:01:21", "l": "INSTAURER UNE NEGOCIATION OBLIGATOIRE SUR LA SITUATION DES PARENTS ISOLES", "ty": "Texte"}
+{"t": "2026-12-10T23:07:17", "prev": "2026-12-10T23:06:37", "k": "video", "at": "2026-12-10T23:01:22", "l": "M. le président de séance", "ty": "M. le président de séance"}
+{"t": "2026-12-10T23:07:17", "prev": "2026-12-10T23:06:37", "k": "video", "at": "2026-12-10T23:01:31", "l": "Mme Louise Morel, rapporteure cion aff. soc.", "ty": "Intervention"}
