@@ -257,3 +257,6 @@
 {"t": "2026-12-10T18:51:29", "prev": "2026-12-10T18:50:59", "k": "ligne", "type": "ADT", "who": "Adt n° 13 de M. BERNALICIS", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3541P0D1N000013", "phase": "DA", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL", "bib": "3541"}
 {"t": "2026-12-10T18:51:30", "prev": "2026-12-10T18:50:59", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3541P0D1", "am": "AMANR5L17PO838901BTC3541P0D1N000013"}
 {"t": "2026-12-10T18:51:34", "prev": "2026-12-10T18:50:59", "k": "sort", "ex": "EXANR5L17PO838901BTC3541P0D1", "am": "AMANR5L17PO838901BTC3541P0D1N000012", "num": "12", "sort": "Rejeté"}
+{"t": "2026-12-10T19:00:35", "prev": "2026-12-10T19:00:05", "k": "ligne", "type": "ADT", "who": "Adt n° 14 de M. Aurélien TACHÉ", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3541P0D1N000014", "phase": "DA", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL", "bib": "3541"}
+{"t": "2026-12-10T19:00:36", "prev": "2026-12-10T19:00:05", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3541P0D1", "am": "AMANR5L17PO838901BTC3541P0D1N000014"}
+{"t": "2026-12-10T19:00:40", "prev": "2026-12-10T19:00:05", "k": "sort", "ex": "EXANR5L17PO838901BTC3541P0D1", "am": "AMANR5L17PO838901BTC3541P0D1N000013", "num": "13", "sort": "Rejeté"}
