@@ -473,3 +473,4 @@
 {"t": "2026-12-10T23:57:24", "prev": "2026-12-10T23:56:48", "k": "sort", "ex": "EXANR5L17PO838901BTC3549P0D1", "am": "AMANR5L17PO838901BTC3549P0D1N000017", "num": "17", "sort": "Rejeté"}
 {"t": "2026-12-10T23:57:24", "prev": "2026-12-10T23:56:48", "k": "sort", "ex": "EXANR5L17PO838901BTC3549P0D1", "am": "AMANR5L17PO838901BTC3549P0D1N000018", "num": "18", "sort": "Rejeté"}
 {"t": "2026-12-10T23:57:24", "prev": "2026-12-10T23:56:48", "k": "sort", "ex": "EXANR5L17PO838901BTC3549P0D1", "am": "AMANR5L17PO838901BTC3549P0D1N000016", "num": "16", "sort": "Non soutenu"}
+{"t": "2026-12-10T23:57:58", "prev": "2026-12-10T23:57:26", "k": "ligne", "type": "ADT", "who": "Adt n° 20 de M. MONGARDIEN", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3549P0D1N000020", "phase": "DA", "lib": "INSTAURER UNE NÉGOCIATION OBLIGATOIRE SUR LA SITUATION DES PARENTS ISOLÉS", "bib": "3549"}
