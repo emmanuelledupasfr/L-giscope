@@ -60,3 +60,4 @@
 {"t": "2026-12-10T11:22:24", "prev": "2026-12-10T11:21:44", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-10T11:20:09"}
 {"t": "2026-12-10T11:22:24", "prev": "2026-12-10T11:21:44", "k": "video", "at": "2026-12-10T11:20:09", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-10T11:27:23", "prev": "2026-12-10T11:26:52", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Éric MARTINEAU, rap. cion fin.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE PAR LES ÉCONOMIES D'ÉNERGIE", "bib": "3559"}
+{"t": "2026-12-10T11:33:48", "prev": "2026-12-10T11:33:17", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE PAR LES ÉCONOMIES D'ÉNERGIE", "bib": "3559"}
