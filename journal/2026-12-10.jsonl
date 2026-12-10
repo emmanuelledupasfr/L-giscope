@@ -416,3 +416,4 @@
 {"t": "2026-12-10T23:02:38", "prev": "2026-12-10T23:01:56", "k": "video", "at": "2026-12-10T22:57:23", "l": "M. Jean-François Rousset", "ty": "Intervention"}
 {"t": "2026-12-10T23:03:20", "prev": "2026-12-10T23:02:38", "k": "video", "at": "2026-12-10T22:58:19", "l": "Mme Karen Erodi", "ty": "Intervention"}
 {"t": "2026-12-10T23:03:52", "prev": "2026-12-10T23:03:20", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "INSTAURER UNE NÉGOCIATION OBLIGATOIRE SUR LA SITUATION DES PARENTS ISOLÉS", "bib": "3549"}
+{"t": "2026-12-10T23:06:37", "prev": "2026-12-10T23:05:59", "k": "video", "at": "2026-12-10T23:00:56", "l": "Vote", "ty": "Vote"}
