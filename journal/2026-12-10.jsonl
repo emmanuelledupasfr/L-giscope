@@ -445,3 +445,5 @@
 {"t": "2026-12-10T23:42:30", "prev": "2026-12-10T23:41:50", "k": "video", "at": "2026-12-10T23:39:30", "l": "Mme Julie Ozenne", "ty": "Intervention"}
 {"t": "2026-12-10T23:43:03", "prev": "2026-12-10T23:42:30", "k": "ligne", "type": "ADT", "who": "Adt n° 3 de M. GABARRON", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3549P0D1N000003", "phase": "DA", "lib": "INSTAURER UNE NÉGOCIATION OBLIGATOIRE SUR LA SITUATION DES PARENTS ISOLÉS", "bib": "3549"}
 {"t": "2026-12-10T23:43:08", "prev": "2026-12-10T23:42:30", "k": "sort", "ex": "EXANR5L17PO838901BTC3549P0D1", "am": "AMANR5L17PO838901BTC3549P0D1N000003", "num": "3", "sort": "Rejeté"}
+{"t": "2026-12-10T23:43:42", "prev": "2026-12-10T23:43:10", "k": "ligne", "type": "ADT", "who": "Adt n° 8 de Mme HAMDANE", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3549P0D1N000008", "phase": "DA", "lib": "INSTAURER UNE NÉGOCIATION OBLIGATOIRE SUR LA SITUATION DES PARENTS ISOLÉS", "bib": "3549"}
+{"t": "2026-12-10T23:43:43", "prev": "2026-12-10T23:43:10", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3549P0D1", "am": "AMANR5L17PO838901BTC3549P0D1N000008"}
