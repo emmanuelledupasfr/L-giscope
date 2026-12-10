@@ -178,3 +178,4 @@
 {"t": "2026-12-10T16:51:02", "prev": "2026-12-10T16:50:31", "k": "etape-close", "phase": "DG", "lib": "INSTAURER UNE MOTION DE CENSURE CONSTRUCTIVE"}
 {"t": "2026-12-10T16:51:02", "prev": "2026-12-10T16:50:31", "k": "etape-close", "phase": "DA", "lib": "INSTAURER UNE MOTION DE CENSURE CONSTRUCTIVE"}
 {"t": "2026-12-10T16:51:02", "prev": "2026-12-10T16:50:31", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3541P0D1", "am": "AMANR5L17PO838901BTC3541P0D1N000008"}
+{"t": "2026-12-10T16:59:40", "prev": "2026-12-10T16:59:10", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL", "bib": "3541"}
