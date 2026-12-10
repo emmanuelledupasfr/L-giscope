@@ -298,9 +298,9 @@
 {"t": "2026-12-10T19:59:57", "prev": "2026-12-10T19:59:24", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 21 HEURES 30", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO - JEUDI 10 DÉCEMBRE - 21H30", "bib": ""}
 {"t": "2026-12-10T20:00:03", "prev": "2026-12-10T19:59:24", "k": "seance", "etat": "closed", "src": "video"}
 {"t": "2026-12-10T21:17:31", "prev": "2026-12-10T21:16:52", "k": "seance", "etat": "open", "src": "video"}
-{"t": "2026-12-10T21:30:57", "prev": "2026-12-10T21:30:26", "k": "ligne", "type": "INSCRITDG", "who": "M. Nicolas TRYZNA", "grp": "Droite Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "RENFORCER LA PROTECTION ET L’ACCOMPAGNEMENT DES DIRIGEANTS D’ENTREPRISE CONFRONTÉS À LA MALADIE", "bib": "3545"}
-{"t": "2026-12-10T21:30:57", "prev": "2026-12-10T21:30:26", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - JEUDI 10 DÉCEMBRE - 21H30"}
-{"t": "2026-12-10T21:32:17", "prev": "2026-12-10T21:31:40", "k": "video", "at": "2026-12-10T21:30:13", "l": "RENFORCER LA PROTECTION ET L'ACCOMPAGNEMENT DES DIRIGEANTS D'ENTREPRISE CONFRONTES A LA MALADIE", "ty": "Texte"}
-{"t": "2026-12-10T21:32:17", "prev": "2026-12-10T21:31:40", "k": "video", "at": "2026-12-10T21:30:13", "l": "M. le président de séance", "ty": "M. le président de séance"}
-{"t": "2026-12-10T21:32:55", "prev": "2026-12-10T21:32:17", "k": "video", "at": "2026-12-10T21:30:30", "l": "Discussion générale", "ty": "Discussion générale"}
-{"t": "2026-12-10T21:32:55", "prev": "2026-12-10T21:32:17", "k": "video", "at": "2026-12-10T21:30:33", "l": "M. Nicolas Tryzna", "ty": "Intervention"}
+{"t": "2026-12-10T21:34:57", "prev": "2026-12-10T21:17:31", "k": "ligne", "type": "INSCRITDG", "who": "Mme Julie OZENNE", "grp": "Écologiste et Social", "min": "5", "am": "", "phase": "DG", "lib": "RENFORCER LA PROTECTION ET L’ACCOMPAGNEMENT DES DIRIGEANTS D’ENTREPRISE CONFRONTÉS À LA MALADIE", "bib": "3545"}
+{"t": "2026-12-10T21:34:57", "prev": "2026-12-10T21:17:31", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - JEUDI 10 DÉCEMBRE - 21H30"}
+{"t": "2026-12-10T21:35:06", "prev": "2026-12-10T21:17:31", "k": "video", "at": "2026-12-10T21:30:13", "l": "RENFORCER LA PROTECTION ET L'ACCOMPAGNEMENT DES DIRIGEANTS D'ENTREPRISE CONFRONTES A LA MALADIE", "ty": "Texte"}
+{"t": "2026-12-10T21:35:06", "prev": "2026-12-10T21:17:31", "k": "video", "at": "2026-12-10T21:30:13", "l": "M. le président de séance", "ty": "M. le président de séance"}
+{"t": "2026-12-10T21:35:06", "prev": "2026-12-10T21:17:31", "k": "video", "at": "2026-12-10T21:30:30", "l": "Discussion générale", "ty": "Discussion générale"}
+{"t": "2026-12-10T21:35:06", "prev": "2026-12-10T21:17:31", "k": "video", "at": "2026-12-10T21:30:33", "l": "M. Nicolas Tryzna", "ty": "Intervention"}
