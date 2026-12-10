@@ -263,3 +263,8 @@
 {"t": "2026-12-10T19:07:33", "prev": "2026-12-10T19:07:02", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Delphine LINGEMANN, rap. cion aff. soc.", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "RENFORCER LA PROTECTION ET L’ACCOMPAGNEMENT DES DIRIGEANTS D’ENTREPRISE CONFRONTÉS À LA MALADIE", "bib": "3545"}
 {"t": "2026-12-10T19:07:33", "prev": "2026-12-10T19:07:02", "k": "etape-close", "phase": "DA", "lib": "AMÉLIORER L’EFFICACITÉ DE L’ÉTAT AU NIVEAU LOCAL"}
 {"t": "2026-12-10T19:07:33", "prev": "2026-12-10T19:07:02", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3545P0D1", "am": "AMANR5L17PO838901BTC3545P0D1N000006"}
+{"t": "2026-12-10T19:18:03", "prev": "2026-12-10T19:17:33", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "RENFORCER LA PROTECTION ET L’ACCOMPAGNEMENT DES DIRIGEANTS D’ENTREPRISE CONFRONTÉS À LA MALADIE", "bib": "3545"}
+{"t": "2026-12-10T19:18:11", "prev": "2026-12-10T19:17:33", "k": "video", "at": "2026-12-10T19:04:04", "l": "Rappel au règlement", "ty": "Rappel au règlement"}
+{"t": "2026-12-10T19:18:11", "prev": "2026-12-10T19:17:33", "k": "video", "at": "2026-12-10T19:04:10", "l": "M. Marc Fesneau", "ty": "Intervention"}
+{"t": "2026-12-10T19:18:11", "prev": "2026-12-10T19:17:33", "k": "video", "at": "2026-12-10T19:04:41", "l": "M. le président de séance", "ty": "M. le président de séance"}
+{"t": "2026-12-10T19:18:11", "prev": "2026-12-10T19:17:33", "k": "video", "at": "2026-12-10T19:05:02", "l": "Mme Françoise Gatel, ministre", "ty": "Intervention"}
