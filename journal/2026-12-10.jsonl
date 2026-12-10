@@ -5,3 +5,6 @@
 {"t": "2026-12-10T10:04:19", "prev": "2026-12-10T01:59:08", "k": "seance", "etat": "open", "src": "video"}
 {"t": "2026-12-10T10:04:52", "prev": "2026-12-10T10:04:19", "k": "ligne", "type": "INSCRITDG", "who": "M. Jérémie PATRIER-LEITUS", "grp": "Horizons & Indépendants", "min": "5", "am": "", "phase": "DG", "lib": "CONFORTER LA FILIÈRE CINÉMATOGRAPHIQUE EN FRANCE", "bib": "3543"}
 {"t": "2026-12-10T10:10:43", "prev": "2026-12-10T10:10:10", "k": "ligne", "type": "INSCRITDG", "who": "M. Denis MASSÉGLIA", "grp": "Ensemble pour la République", "min": "5", "am": "", "phase": "DG", "lib": "CONFORTER LA FILIÈRE CINÉMATOGRAPHIQUE EN FRANCE", "bib": "3543"}
+{"t": "2026-12-10T10:13:24", "prev": "2026-12-10T10:12:46", "k": "video", "at": "2026-12-10T10:04:36", "l": "M. Jérémie Patrier-Leitus", "ty": "Intervention"}
+{"t": "2026-12-10T10:13:24", "prev": "2026-12-10T10:12:46", "k": "video", "at": "2026-12-10T10:10:20", "l": "M. le président de séance", "ty": "M. le président de séance"}
+{"t": "2026-12-10T10:13:24", "prev": "2026-12-10T10:12:46", "k": "video", "at": "2026-12-10T10:10:45", "l": "M. Denis Masséglia", "ty": "Intervention"}
