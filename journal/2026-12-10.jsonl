@@ -96,3 +96,4 @@
 {"t": "2026-12-10T12:38:12", "prev": "2026-12-10T12:37:36", "k": "sort", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000001", "num": "1", "sort": "Rejeté"}
 {"t": "2026-12-10T12:38:48", "prev": "2026-12-10T12:38:15", "k": "ligne", "type": "ADT", "who": "Adt n° 10 de M. MARTINEAU (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3559P0D1N000010", "phase": "DA", "lib": "FACILITER LE FINANCEMENT DE LA RÉNOVATION ÉNERGÉTIQUE PAR LES ÉCONOMIES D'ÉNERGIE", "bib": "3559"}
 {"t": "2026-12-10T12:38:48", "prev": "2026-12-10T12:38:15", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3559P0D1", "am": "AMANR5L17PO838901BTC3559P0D1N000010"}
+{"t": "2026-12-10T12:40:13", "prev": "2026-12-10T12:39:35", "k": "video", "at": "2026-12-10T12:26:31", "l": "Mme Julie Ozenne", "ty": "Intervention"}
