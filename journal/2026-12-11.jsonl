@@ -52,3 +52,4 @@
 {"t": "2026-12-11T15:01:28", "prev": "2026-12-11T15:00:56", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - VENDREDI 11 DÉCEMBRE - 15H00"}
 {"t": "2026-12-11T15:02:08", "prev": "2026-12-11T15:01:36", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "PROJET DE LOI DE FINANCES POUR 2027 (nouvelle lecture)", "bib": ""}
 {"t": "2026-12-11T15:02:55", "prev": "2026-12-11T15:02:15", "k": "video", "at": "2026-12-11T15:01:10", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
+{"t": "2026-12-11T15:06:14", "prev": "2026-12-11T15:05:34", "k": "video", "at": "2026-12-11T15:01:42", "l": "M. Roland Lescure, ministre", "ty": "Intervention"}
