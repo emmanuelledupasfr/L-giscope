@@ -31,3 +31,5 @@
 {"t": "2026-12-11T11:11:59", "prev": "2026-12-11T11:11:21", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-11T11:10:03"}
 {"t": "2026-12-11T11:11:59", "prev": "2026-12-11T11:11:21", "k": "video", "at": "2026-12-11T11:09:33", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
 {"t": "2026-12-11T11:11:59", "prev": "2026-12-11T11:11:21", "k": "video", "at": "2026-12-11T11:10:03", "l": "Suspension", "ty": "Suspension"}
+{"t": "2026-12-11T11:36:23", "prev": "2026-12-11T11:35:53", "k": "etape-close", "phase": "DG", "lib": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; nlle lect. art. liminaire et 1ère partie du PLFSS pour 2027)"}
+{"t": "2026-12-11T11:36:23", "prev": "2026-12-11T11:35:53", "k": "etape-close", "phase": "DG", "lib": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR MME PANOT, MME CHATELAIN, M. PEU ET 115 DÉPUTÉS"}
