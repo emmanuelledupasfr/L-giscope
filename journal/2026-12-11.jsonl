@@ -38,3 +38,10 @@
 {"t": "2026-12-11T11:43:14", "prev": "2026-12-11T11:42:36", "k": "video", "at": "2026-12-11T11:36:26", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-11T11:59:34", "prev": "2026-12-11T11:59:02", "k": "etape-close", "phase": "DG", "lib": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 59 DÉPUTÉS"}
 {"t": "2026-12-11T12:00:14", "prev": "2026-12-11T11:59:41", "k": "etape-close", "phase": "DA", "lib": "PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ SOCIALE POUR 2027 (nouvelle lecture)"}
+{"t": "2026-12-11T12:00:53", "prev": "2026-12-11T12:00:20", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 15 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO - VENDREDI 11 DÉCEMBRE - 15H00", "bib": ""}
+{"t": "2026-12-11T12:00:53", "prev": "2026-12-11T12:00:20", "k": "etape-close", "phase": "DA", "lib": "PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ SOCIALE POUR 2027"}
+{"t": "2026-12-11T12:01:00", "prev": "2026-12-11T12:00:20", "k": "seance", "etat": "open", "src": "video"}
+{"t": "2026-12-11T12:01:00", "prev": "2026-12-11T12:00:20", "k": "video", "at": "2026-12-11T11:58:26", "l": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 59 DÉPUTÉS", "ty": "Texte"}
+{"t": "2026-12-11T12:01:00", "prev": "2026-12-11T12:00:20", "k": "video", "at": "2026-12-11T11:58:27", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
+{"t": "2026-12-11T12:01:00", "prev": "2026-12-11T12:00:20", "k": "video", "at": "2026-12-11T11:58:48", "l": "PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ SOCIALE POUR 2027 (nouvelle lecture) (suite)", "ty": "Texte"}
+{"t": "2026-12-11T12:01:00", "prev": "2026-12-11T12:00:20", "k": "video", "at": "2026-12-11T11:58:48", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
