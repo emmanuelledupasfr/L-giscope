@@ -83,3 +83,4 @@
 {"t": "2026-12-14T16:02:04", "prev": "2026-12-14T16:01:29", "k": "video", "at": "2026-12-14T16:00:15", "l": "Mme la présidente de séance", "ty": "Mme la présidente de séance"}
 {"t": "2026-12-14T16:02:36", "prev": "2026-12-14T16:02:04", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Laure MILLER, rap. CMP", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "bib": ""}
 {"t": "2026-12-14T16:03:51", "prev": "2026-12-14T16:03:17", "k": "video", "at": "2026-12-14T16:02:00", "l": "Mme Laure Miller, rapporteure CMP", "ty": "Intervention"}
+{"t": "2026-12-14T16:07:16", "prev": "2026-12-14T16:06:46", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "bib": ""}
