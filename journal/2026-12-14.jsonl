@@ -199,3 +199,6 @@
 {"t": "2026-12-14T19:31:33", "prev": "2026-12-14T19:31:00", "k": "sort", "ex": "EXANR5L17PO838901BTC3611P0D1", "am": "AMANR5L17PO838901BTC3611P0D1N000004", "num": "4", "sort": "Adopté"}
 {"t": "2026-12-14T19:31:33", "prev": "2026-12-14T19:31:00", "k": "sort", "ex": "EXANR5L17PO838901BTC3611P0D1", "am": "AMANR5L17PO838901BTC3611P0D1N000006", "num": "6", "sort": "Adopté"}
 {"t": "2026-12-14T19:31:34", "prev": "2026-12-14T19:31:00", "k": "video", "at": "2026-12-14T19:28:27", "l": "Discussion des amendements", "ty": "Discussion des amendements"}
+{"t": "2026-12-14T19:32:40", "prev": "2026-12-14T19:32:10", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 15 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO - MARDI 15 DÉCEMBRE 15 H 00", "bib": ""}
+{"t": "2026-12-14T19:32:40", "prev": "2026-12-14T19:32:10", "k": "etape-close", "phase": "DA", "lib": "RÉSILIENCE DES INFRASTRUCTURES CRITIQUES ET RENFORCEMENT DE LA CYBERSÉCURITÉ (CMP)"}
+{"t": "2026-12-14T19:32:41", "prev": "2026-12-14T19:32:10", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000213"}
