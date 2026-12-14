@@ -94,3 +94,6 @@
 {"t": "2026-12-14T16:39:25", "prev": "2026-12-14T16:38:55", "k": "ligne", "type": "INSCRITDG", "who": "Mme Céline HERVIEU", "grp": "Socialistes et apparentés", "min": "5", "am": "", "phase": "DG", "lib": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "bib": "3598"}
 {"t": "2026-12-14T16:42:56", "prev": "2026-12-14T16:42:23", "k": "ligne", "type": "INSCRITDG", "who": "Mme Virginie DUBY-MULLER", "grp": "App. Droite Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "bib": "3598"}
 {"t": "2026-12-14T16:47:26", "prev": "2026-12-14T16:46:55", "k": "ligne", "type": "INSCRITDG", "who": "M. Arnaud BONNET", "grp": "Écologiste et Social", "min": "5", "am": "", "phase": "DG", "lib": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "bib": "3598"}
+{"t": "2026-12-14T16:50:25", "prev": "2026-12-14T16:49:51", "k": "video", "at": "2026-12-14T16:38:52", "l": "Mme Céline Hervieu", "ty": "Intervention"}
+{"t": "2026-12-14T16:50:25", "prev": "2026-12-14T16:49:51", "k": "video", "at": "2026-12-14T16:42:34", "l": "Mme Virginie Duby-Muller", "ty": "Intervention"}
+{"t": "2026-12-14T16:50:25", "prev": "2026-12-14T16:49:51", "k": "video", "at": "2026-12-14T16:47:10", "l": "M. Arnaud Bonnet", "ty": "Intervention"}
