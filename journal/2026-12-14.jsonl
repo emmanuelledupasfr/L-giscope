@@ -80,3 +80,5 @@
 {"t": "2026-12-14T16:15:05", "prev": "2026-12-14T14:38:53", "k": "etape-close", "phase": "DG", "lib": "RÉSILIENCE DES INFRASTRUCTURES CRITIQUES ET RENFORCEMENT DE LA CYBERSÉCURITÉ"}
 {"t": "2026-12-14T16:15:06", "prev": "2026-12-14T14:38:53", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3598P0D1", "am": "AMANR5L17PO838901BTC3598P0D1N000003"}
 {"t": "2026-12-14T16:15:10", "prev": "2026-12-14T14:38:53", "k": "seance", "etat": "open", "src": "video"}
+{"t": "2026-12-14T16:16:21", "prev": "2026-12-14T16:15:46", "k": "video", "at": "2026-12-14T16:14:23", "l": "Discussion générale", "ty": "Discussion générale"}
+{"t": "2026-12-14T16:16:21", "prev": "2026-12-14T16:15:46", "k": "video", "at": "2026-12-14T16:14:28", "l": "Mme Elsa Faucillon", "ty": "Intervention"}
