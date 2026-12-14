@@ -151,3 +151,7 @@
 {"t": "2026-12-14T18:23:55", "prev": "2026-12-14T18:23:20", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-14T18:19:51"}
 {"t": "2026-12-14T18:23:55", "prev": "2026-12-14T18:23:20", "k": "video", "at": "2026-12-14T18:19:51", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-14T18:25:36", "prev": "2026-12-14T18:25:06", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Éric BOTHOREL, rap. CMP", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "RÉSILIENCE DES INFRASTRUCTURES CRITIQUES ET RENFORCEMENT DE LA CYBERSÉCURITÉ (CMP)", "bib": ""}
+{"t": "2026-12-14T18:29:09", "prev": "2026-12-14T18:28:35", "k": "seance", "etat": "open", "src": "video"}
+{"t": "2026-12-14T18:29:09", "prev": "2026-12-14T18:28:35", "k": "video", "at": "2026-12-14T18:25:09", "l": "RÉSILIENCE DES INFRASTRUCTURES CRITIQUES ET RENFORCEMENT DE LA CYBERSÉCURITÉ (CMP)", "ty": "Texte"}
+{"t": "2026-12-14T18:29:09", "prev": "2026-12-14T18:28:35", "k": "video", "at": "2026-12-14T18:25:10", "l": "Mme la présidente de séance", "ty": "Mme la présidente de séance"}
+{"t": "2026-12-14T18:29:09", "prev": "2026-12-14T18:28:35", "k": "video", "at": "2026-12-14T18:25:25", "l": "M. Éric Bothorel, rapporteur CMP", "ty": "Intervention"}
