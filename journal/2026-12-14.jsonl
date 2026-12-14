@@ -53,3 +53,5 @@
 {"t": "2026-12-14T13:23:38", "prev": "2026-12-14T13:23:04", "k": "video", "at": "2026-12-14T13:21:46", "l": "M. Paul Midy", "ty": "Intervention"}
 {"t": "2026-12-14T13:29:24", "prev": "2026-12-14T13:28:52", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; nlle lect. 1ère partie du PLF pour 2027) (discussion commune)", "bib": ""}
 {"t": "2026-12-14T13:30:00", "prev": "2026-12-14T13:29:28", "k": "etape-close", "phase": "DG", "lib": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; nlle lect. 1ère partie du PLF pour 2027)"}
+{"t": "2026-12-14T13:30:41", "prev": "2026-12-14T13:30:04", "k": "video", "at": "2026-12-14T13:29:05", "l": "M. Sébastien Lecornu, Premier ministre", "ty": "Intervention"}
+{"t": "2026-12-14T13:30:41", "prev": "2026-12-14T13:30:04", "k": "video", "at": "2026-12-14T13:29:31", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
