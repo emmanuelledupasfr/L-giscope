@@ -66,3 +66,10 @@
 {"t": "2026-12-14T14:20:39", "prev": "2026-12-14T14:20:09", "k": "etape-close", "phase": "DG", "lib": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 60 DÉPUTÉS"}
 {"t": "2026-12-14T14:21:51", "prev": "2026-12-14T14:21:20", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 16 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO - LUNDI 14 DÉCEMBRE 16 H 00", "bib": ""}
 {"t": "2026-12-14T14:21:51", "prev": "2026-12-14T14:21:20", "k": "etape-close", "phase": "DA", "lib": "PROJET DE LOI DE FINANCES POUR 2027 (nouvelle lecture)"}
+{"t": "2026-12-14T14:22:31", "prev": "2026-12-14T14:21:56", "k": "seance", "etat": "open", "src": "video"}
+{"t": "2026-12-14T14:22:31", "prev": "2026-12-14T14:21:56", "k": "video", "at": "2026-12-14T14:20:07", "l": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 60 DÉPUTÉS", "ty": "Texte"}
+{"t": "2026-12-14T14:22:31", "prev": "2026-12-14T14:21:56", "k": "video", "at": "2026-12-14T14:20:07", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
+{"t": "2026-12-14T14:22:31", "prev": "2026-12-14T14:21:56", "k": "video", "at": "2026-12-14T14:20:25", "l": "PROJET DE LOI DE FINANCES POUR 2027 (nouvelle lecture) (suite)", "ty": "Texte"}
+{"t": "2026-12-14T14:22:31", "prev": "2026-12-14T14:21:56", "k": "video", "at": "2026-12-14T14:20:25", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
+{"t": "2026-12-14T14:22:31", "prev": "2026-12-14T14:21:56", "k": "video", "at": "2026-12-14T14:20:37", "l": "Engagement de responsabilité du Gouvernement (Art 49 alinéa 3 de la Constitution)", "ty": "Intervention"}
+{"t": "2026-12-14T14:22:31", "prev": "2026-12-14T14:21:56", "k": "video", "at": "2026-12-14T14:20:37", "l": "M. Sébastien Lecornu, Premier ministre", "ty": "Intervention"}
