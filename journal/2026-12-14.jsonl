@@ -74,16 +74,9 @@
 {"t": "2026-12-14T14:22:31", "prev": "2026-12-14T14:21:56", "k": "video", "at": "2026-12-14T14:20:37", "l": "Engagement de responsabilité du Gouvernement (Art 49 alinéa 3 de la Constitution)", "ty": "Intervention"}
 {"t": "2026-12-14T14:22:31", "prev": "2026-12-14T14:21:56", "k": "video", "at": "2026-12-14T14:20:37", "l": "M. Sébastien Lecornu, Premier ministre", "ty": "Intervention"}
 {"t": "2026-12-14T14:23:07", "prev": "2026-12-14T14:22:31", "k": "seance", "etat": "closed", "src": "video"}
-{"t": "2026-12-14T15:47:10", "prev": "2026-12-14T15:46:34", "k": "seance", "etat": "open", "src": "video"}
-{"t": "2026-12-14T15:53:36", "prev": "2026-12-14T15:53:05", "k": "etape-close", "phase": "DG", "lib": "MODERNISER ET RÉÉQUILIBRER LE FONCTIONNEMENT DU TITRE-RESTAURANT"}
-{"t": "2026-12-14T15:53:36", "prev": "2026-12-14T15:53:05", "k": "etape-close", "phase": "DG", "lib": "RÉSILIENCE DES INFRASTRUCTURES CRITIQUES ET RENFORCEMENT DE LA CYBERSÉCURITÉ"}
-{"t": "2026-12-14T15:53:36", "prev": "2026-12-14T15:53:05", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3598P0D1", "am": "AMANR5L17PO838901BTC3598P0D1N000003"}
-{"t": "2026-12-14T16:00:13", "prev": "2026-12-14T15:59:43", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - LUNDI 14 DÉCEMBRE 16 H 00"}
-{"t": "2026-12-14T16:02:04", "prev": "2026-12-14T16:01:29", "k": "video", "at": "2026-12-14T16:00:15", "l": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "ty": "Texte"}
-{"t": "2026-12-14T16:02:04", "prev": "2026-12-14T16:01:29", "k": "video", "at": "2026-12-14T16:00:15", "l": "Mme la présidente de séance", "ty": "Mme la présidente de séance"}
-{"t": "2026-12-14T16:02:36", "prev": "2026-12-14T16:02:04", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Laure MILLER, rap. CMP", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "bib": ""}
-{"t": "2026-12-14T16:03:51", "prev": "2026-12-14T16:03:17", "k": "video", "at": "2026-12-14T16:02:00", "l": "Mme Laure Miller, rapporteure CMP", "ty": "Intervention"}
-{"t": "2026-12-14T16:07:16", "prev": "2026-12-14T16:06:46", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "bib": ""}
-{"t": "2026-12-14T16:09:07", "prev": "2026-12-14T16:08:31", "k": "video", "at": "2026-12-14T16:06:57", "l": "Mme Aurore Bergé, ministre", "ty": "Intervention"}
-{"t": "2026-12-14T16:09:07", "prev": "2026-12-14T16:08:31", "k": "video", "at": "2026-12-14T16:06:57", "l": "Mme Marie-Pierre Vedrenne, ministre", "ty": "Intervention"}
-{"t": "2026-12-14T16:14:50", "prev": "2026-12-14T16:14:18", "k": "ligne", "type": "INSCRITDG", "who": "Mme Elsa FAUCILLON", "grp": "Gauche Démocrate et Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "bib": ""}
+{"t": "2026-12-14T16:15:05", "prev": "2026-12-14T14:38:53", "k": "ligne", "type": "INSCRITDG", "who": "Mme Elsa FAUCILLON", "grp": "Gauche Démocrate et Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "INFORMATION ET PROTECTION DES VICTIMES DE VIOLENCES SEXISTES ET SEXUELLES (CMP)", "bib": ""}
+{"t": "2026-12-14T16:15:05", "prev": "2026-12-14T14:38:53", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - LUNDI 14 DÉCEMBRE 16 H 00"}
+{"t": "2026-12-14T16:15:05", "prev": "2026-12-14T14:38:53", "k": "etape-close", "phase": "DG", "lib": "MODERNISER ET RÉÉQUILIBRER LE FONCTIONNEMENT DU TITRE-RESTAURANT"}
+{"t": "2026-12-14T16:15:05", "prev": "2026-12-14T14:38:53", "k": "etape-close", "phase": "DG", "lib": "RÉSILIENCE DES INFRASTRUCTURES CRITIQUES ET RENFORCEMENT DE LA CYBERSÉCURITÉ"}
+{"t": "2026-12-14T16:15:06", "prev": "2026-12-14T14:38:53", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3598P0D1", "am": "AMANR5L17PO838901BTC3598P0D1N000003"}
+{"t": "2026-12-14T16:15:10", "prev": "2026-12-14T14:38:53", "k": "seance", "etat": "open", "src": "video"}
