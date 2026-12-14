@@ -64,3 +64,5 @@
 {"t": "2026-12-14T13:55:09", "prev": "2026-12-14T13:54:31", "k": "video", "at": "2026-12-14T13:53:28", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
 {"t": "2026-12-14T13:55:09", "prev": "2026-12-14T13:54:31", "k": "video", "at": "2026-12-14T13:54:10", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-14T14:20:39", "prev": "2026-12-14T14:20:09", "k": "etape-close", "phase": "DG", "lib": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 60 DÉPUTÉS"}
+{"t": "2026-12-14T14:21:51", "prev": "2026-12-14T14:21:20", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 16 HEURES", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO - LUNDI 14 DÉCEMBRE 16 H 00", "bib": ""}
+{"t": "2026-12-14T14:21:51", "prev": "2026-12-14T14:21:20", "k": "etape-close", "phase": "DA", "lib": "PROJET DE LOI DE FINANCES POUR 2027 (nouvelle lecture)"}
