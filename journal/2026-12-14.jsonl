@@ -180,3 +180,5 @@
 {"t": "2026-12-14T19:15:05", "prev": "2026-12-14T19:14:33", "k": "etape-close", "phase": "DG", "lib": "RÉSILIENCE DES INFRASTRUCTURES CRITIQUES ET RENFORCEMENT DE LA CYBERSÉCURITÉ"}
 {"t": "2026-12-14T19:15:44", "prev": "2026-12-14T19:15:09", "k": "sort", "ex": "EXANR5L17PO838901BTC3611P0D1", "am": "AMANR5L17PO838901BTC3611P0D1N000007", "num": "7", "sort": "Aucun"}
 {"t": "2026-12-14T19:17:31", "prev": "2026-12-14T19:16:56", "k": "video", "at": "2026-12-14T19:14:13", "l": "Mme Virginie Duby-Muller", "ty": "Intervention"}
+{"t": "2026-12-14T19:19:46", "prev": "2026-12-14T19:19:16", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sandra REGOL", "grp": "Écologiste et Social", "min": "5", "am": "", "phase": "DG", "lib": "RÉSILIENCE DES INFRASTRUCTURES CRITIQUES ET RENFORCEMENT DE LA CYBERSÉCURITÉ (CMP) (scrutin public)", "bib": ""}
+{"t": "2026-12-14T19:19:46", "prev": "2026-12-14T19:19:16", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3611P0D1", "am": "AMANR5L17PO838901BTC3611P0D1N000007"}
