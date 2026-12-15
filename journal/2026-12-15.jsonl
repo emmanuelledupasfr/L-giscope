@@ -556,3 +556,7 @@
 {"t": "2026-12-15T23:28:49", "prev": "2026-12-15T23:28:16", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000122"}
 {"t": "2026-12-15T23:28:54", "prev": "2026-12-15T23:28:16", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000183", "num": "183", "sort": "Non soutenu"}
 {"t": "2026-12-15T23:29:28", "prev": "2026-12-15T23:28:56", "k": "ligne", "type": "ADT", "who": "Adt n° 227 de Mme CHATELAIN (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000227", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-15T23:30:58", "prev": "2026-12-15T23:30:15", "k": "video", "at": "2026-12-15T23:16:10", "l": "Article 2 Bis A", "ty": "Article"}
+{"t": "2026-12-15T23:30:58", "prev": "2026-12-15T23:30:15", "k": "video", "at": "2026-12-15T23:21:44", "l": "Articles 2 Bis C, 2 Bis, 2 Quater , et article 3 Bis", "ty": "Article"}
+{"t": "2026-12-15T23:30:58", "prev": "2026-12-15T23:30:15", "k": "video", "at": "2026-12-15T23:28:39", "l": "Article 4", "ty": "Article"}
+{"t": "2026-12-15T23:30:58", "prev": "2026-12-15T23:30:15", "k": "video", "at": "2026-12-15T23:28:43", "l": "Adts 122 à", "ty": "Adt"}
