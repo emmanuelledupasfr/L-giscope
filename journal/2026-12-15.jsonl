@@ -160,3 +160,4 @@
 {"t": "2026-12-15T17:45:18", "prev": "2026-12-15T17:44:44", "k": "sort", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000002", "num": "AC2", "sort": "Rejeté"}
 {"t": "2026-12-15T17:45:18", "prev": "2026-12-15T17:44:44", "k": "sort", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000008", "num": "AC8", "sort": "Rejeté"}
 {"t": "2026-12-15T17:47:07", "prev": "2026-12-15T17:46:36", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000016"}
+{"t": "2026-12-15T17:47:44", "prev": "2026-12-15T17:47:12", "k": "ligne", "type": "INSCRITDG", "who": "M. Louis BOYARD", "grp": "La France insoumise - Nouveau Front Populaire", "min": "5", "am": "", "phase": "DG", "lib": "RENFORCEMENT DE L'ATTRACTIVITÉ DE L'ÉPARGNE SALARIALE (CMP)", "bib": "3599"}
