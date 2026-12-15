@@ -298,3 +298,6 @@
 {"t": "2026-12-15T19:47:17", "prev": "2026-12-15T19:46:46", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000014"}
 {"t": "2026-12-15T19:47:55", "prev": "2026-12-15T19:47:22", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sandrine NOSBÉ", "grp": "La France insoumise - Nouveau Front Populaire", "min": "5", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-15T19:49:17", "prev": "2026-12-15T19:48:41", "k": "video", "at": "2026-12-15T19:47:34", "l": "Mme Sandrine Nosbé", "ty": "Intervention"}
+{"t": "2026-12-15T19:49:50", "prev": "2026-12-15T19:49:17", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000016"}
+{"t": "2026-12-15T19:49:51", "prev": "2026-12-15T19:49:17", "k": "sort", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000014", "num": "AC14", "sort": "Rejeté"}
+{"t": "2026-12-15T19:49:51", "prev": "2026-12-15T19:49:17", "k": "sort", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000025", "num": "AC25", "sort": "Rejeté"}
