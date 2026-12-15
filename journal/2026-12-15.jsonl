@@ -231,3 +231,5 @@
 {"t": "2026-12-15T18:30:06", "prev": "2026-12-15T18:29:33", "k": "sort", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000022", "num": "AC22", "sort": "Retiré"}
 {"t": "2026-12-15T18:30:43", "prev": "2026-12-15T18:30:11", "k": "ligne", "type": "MOTION", "who": "MOTION DE REJET PRÉALABLE", "grp": "Mme Shéhérazade BENTORKI", "min": "", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-15T18:31:23", "prev": "2026-12-15T18:30:50", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000013"}
+{"t": "2026-12-15T18:35:49", "prev": "2026-12-15T18:35:12", "k": "video", "at": "2026-12-15T18:29:59", "l": "Motion de rejet préalable", "ty": "Motion de rejet préalable"}
+{"t": "2026-12-15T18:35:49", "prev": "2026-12-15T18:35:12", "k": "video", "at": "2026-12-15T18:30:14", "l": "Mme Shéhérazade Bentorki", "ty": "Intervention"}
