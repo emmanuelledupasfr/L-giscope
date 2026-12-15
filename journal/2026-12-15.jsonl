@@ -180,3 +180,7 @@
 {"t": "2026-12-15T18:06:10", "prev": "2026-12-15T18:05:35", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000306", "num": "306", "sort": "Aucun"}
 {"t": "2026-12-15T18:06:10", "prev": "2026-12-15T18:05:35", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000144", "num": "144", "sort": "Aucun"}
 {"t": "2026-12-15T18:06:44", "prev": "2026-12-15T18:06:12", "k": "etape-close", "phase": "DA", "lib": "RENFORCEMENT DE L'ATTRACTIVITÉ DE L'ÉPARGNE SALARIALE"}
+{"t": "2026-12-15T18:08:05", "prev": "2026-12-15T18:07:28", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-15T18:06:31"}
+{"t": "2026-12-15T18:08:05", "prev": "2026-12-15T18:07:28", "k": "video", "at": "2026-12-15T18:02:36", "l": "Discussion des amendements", "ty": "Discussion des amendements"}
+{"t": "2026-12-15T18:08:05", "prev": "2026-12-15T18:07:28", "k": "video", "at": "2026-12-15T18:05:59", "l": "Vote", "ty": "Vote"}
+{"t": "2026-12-15T18:08:05", "prev": "2026-12-15T18:07:28", "k": "video", "at": "2026-12-15T18:06:31", "l": "Suspension", "ty": "Suspension"}
