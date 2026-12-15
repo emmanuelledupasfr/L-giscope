@@ -100,3 +100,4 @@
 {"t": "2026-12-15T16:27:18", "prev": "2026-12-15T16:26:41", "k": "video", "at": "2026-12-15T16:24:59", "l": "Mme Béatrice Roullaud", "ty": "Réponse"}
 {"t": "2026-12-15T16:27:55", "prev": "2026-12-15T16:27:18", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-15T16:25:22"}
 {"t": "2026-12-15T16:27:55", "prev": "2026-12-15T16:27:18", "k": "video", "at": "2026-12-15T16:25:22", "l": "Suspension", "ty": "Suspension"}
+{"t": "2026-12-15T16:33:19", "prev": "2026-12-15T16:32:48", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Sylvie BONNET, rap. CMP", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "RENFORCEMENT DE L'ATTRACTIVITÉ DE L'ÉPARGNE SALARIALE (CMP)", "bib": ""}
