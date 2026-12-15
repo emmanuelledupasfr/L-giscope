@@ -354,3 +354,4 @@
 {"t": "2026-12-15T21:26:35", "prev": "2026-12-15T21:06:32", "k": "seance", "etat": "open", "src": "video"}
 {"t": "2026-12-15T21:29:02", "prev": "2026-12-15T21:28:31", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3234P0D1", "am": "AMANR5L17PO59051B3234P0D1N000001"}
 {"t": "2026-12-15T21:30:20", "prev": "2026-12-15T21:29:49", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - MARDI 15 DÉCEMBRE 21 H 30"}
+{"t": "2026-12-15T21:30:59", "prev": "2026-12-15T21:30:27", "k": "ligne", "type": "ADT", "who": "Adt n° 149 de M. TAVERNIER", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000149", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture) (suite)", "bib": "3604"}
