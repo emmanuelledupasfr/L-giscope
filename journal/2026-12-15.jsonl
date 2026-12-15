@@ -290,3 +290,7 @@
 {"t": "2026-12-15T19:44:08", "prev": "2026-12-15T19:43:35", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000014"}
 {"t": "2026-12-15T19:44:08", "prev": "2026-12-15T19:43:35", "k": "sort", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000002", "num": "AC2", "sort": "Rejeté"}
 {"t": "2026-12-15T19:44:45", "prev": "2026-12-15T19:44:13", "k": "ligne", "type": "INSCRITDG", "who": "Mme Marie LEBEC", "grp": "Ensemble pour la République", "min": "5", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-15T19:45:29", "prev": "2026-12-15T19:44:51", "k": "video", "at": "2026-12-15T19:28:52", "l": "M. Stéphane Peu", "ty": "Intervention"}
+{"t": "2026-12-15T19:45:29", "prev": "2026-12-15T19:44:51", "k": "video", "at": "2026-12-15T19:34:12", "l": "M. Éric Michoux", "ty": "Intervention"}
+{"t": "2026-12-15T19:45:29", "prev": "2026-12-15T19:44:51", "k": "video", "at": "2026-12-15T19:39:20", "l": "M. Frédéric Falcon", "ty": "Intervention"}
+{"t": "2026-12-15T19:45:29", "prev": "2026-12-15T19:44:51", "k": "video", "at": "2026-12-15T19:44:06", "l": "Mme Marie Lebec", "ty": "Intervention"}
