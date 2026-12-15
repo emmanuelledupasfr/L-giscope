@@ -265,3 +265,8 @@
 {"t": "2026-12-15T19:14:43", "prev": "2026-12-15T19:14:13", "k": "ligne", "type": "INSCRITDG", "who": "M. Romain DAUBIÉ", "grp": "App. Les Démocrates", "min": "5", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-15T19:19:00", "prev": "2026-12-15T19:18:29", "k": "ligne", "type": "INSCRITDG", "who": "M. François JOLIVET", "grp": "Horizons & Indépendants", "min": "5", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-15T19:23:56", "prev": "2026-12-15T19:23:25", "k": "ligne", "type": "INSCRITDG", "who": "Mme Valérie LÉTARD", "grp": "Libertés, Indépendants, Outre-mer et Territoires", "min": "5", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-15T19:26:29", "prev": "2026-12-15T19:25:53", "k": "video", "at": "2026-12-15T19:05:05", "l": "Mme Emeline Rey-Rinchet", "ty": "Intervention"}
+{"t": "2026-12-15T19:26:29", "prev": "2026-12-15T19:25:53", "k": "video", "at": "2026-12-15T19:09:29", "l": "M. Boris Tavernier", "ty": "Intervention"}
+{"t": "2026-12-15T19:26:29", "prev": "2026-12-15T19:25:53", "k": "video", "at": "2026-12-15T19:14:17", "l": "M. Romain Daubié", "ty": "Intervention"}
+{"t": "2026-12-15T19:26:29", "prev": "2026-12-15T19:25:53", "k": "video", "at": "2026-12-15T19:18:42", "l": "M. François Jolivet", "ty": "Intervention"}
+{"t": "2026-12-15T19:26:29", "prev": "2026-12-15T19:25:53", "k": "video", "at": "2026-12-15T19:23:21", "l": "Mme Valérie Létard", "ty": "Intervention"}
