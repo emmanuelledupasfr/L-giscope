@@ -575,3 +575,4 @@
 {"t": "2026-12-15T23:46:56", "prev": "2026-12-15T23:46:24", "k": "ligne", "type": "ADT", "who": "Adt n° 224 de Mme NOSBÉ (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000224", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-15T23:46:56", "prev": "2026-12-15T23:46:24", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000230"}
 {"t": "2026-12-15T23:47:02", "prev": "2026-12-15T23:46:24", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000229", "num": "229", "sort": "Rejeté"}
+{"t": "2026-12-15T23:47:36", "prev": "2026-12-15T23:47:04", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000225"}
