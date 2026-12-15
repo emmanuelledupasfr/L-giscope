@@ -92,3 +92,6 @@
 {"t": "2026-12-15T16:22:17", "prev": "2026-12-15T16:21:35", "k": "video", "at": "2026-12-15T16:18:14", "l": "M. Édouard Geffray; ministre", "ty": "Réponse"}
 {"t": "2026-12-15T16:22:54", "prev": "2026-12-15T16:22:17", "k": "video", "at": "2026-12-15T16:18:14", "l": "M. Édouard Geffray, ministre", "ty": "Réponse"}
 {"t": "2026-12-15T16:22:54", "prev": "2026-12-15T16:22:17", "k": "video", "at": "2026-12-15T16:20:19", "l": "M. Hervé Saulignac", "ty": "Réponse"}
+{"t": "2026-12-15T16:23:31", "prev": "2026-12-15T16:22:54", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000094", "num": "94", "sort": "Aucun"}
+{"t": "2026-12-15T16:23:33", "prev": "2026-12-15T16:22:54", "k": "video", "at": "2026-12-15T16:20:35", "l": "Frais bancaires", "ty": "Titre question"}
+{"t": "2026-12-15T16:23:33", "prev": "2026-12-15T16:22:54", "k": "video", "at": "2026-12-15T16:20:35", "l": "Mme Béatrice Roullaud", "ty": "Question"}
