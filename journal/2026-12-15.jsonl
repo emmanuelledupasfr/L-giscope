@@ -221,3 +221,6 @@
 {"t": "2026-12-15T18:25:36", "prev": "2026-12-15T18:25:03", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000012"}
 {"t": "2026-12-15T18:25:36", "prev": "2026-12-15T18:25:03", "k": "sort", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000010", "num": "AC10", "sort": "Rejeté"}
 {"t": "2026-12-15T18:25:49", "prev": "2026-12-15T18:25:03", "k": "video", "at": "2026-12-15T18:24:00", "l": "M. Stéphane Travert, président cion aff. éco.", "ty": "Intervention"}
+{"t": "2026-12-15T18:26:22", "prev": "2026-12-15T18:25:49", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000011"}
+{"t": "2026-12-15T18:26:22", "prev": "2026-12-15T18:25:49", "k": "sort", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000012", "num": "AC12", "sort": "Rejeté"}
+{"t": "2026-12-15T18:26:22", "prev": "2026-12-15T18:25:49", "k": "sort", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000013", "num": "AC13", "sort": "Rejeté"}
