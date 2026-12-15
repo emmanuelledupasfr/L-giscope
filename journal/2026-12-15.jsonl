@@ -306,3 +306,6 @@
 {"t": "2026-12-15T19:52:56", "prev": "2026-12-15T19:52:25", "k": "ligne", "type": "ADT", "who": "Adt n° 172 de M. PEU", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000172", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-15T19:52:56", "prev": "2026-12-15T19:52:25", "k": "etape-close", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT"}
 {"t": "2026-12-15T19:53:43", "prev": "2026-12-15T19:53:10", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000148"}
+{"t": "2026-12-15T19:54:21", "prev": "2026-12-15T19:53:48", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000026"}
+{"t": "2026-12-15T19:54:21", "prev": "2026-12-15T19:53:48", "k": "sort", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000007", "num": "AC7", "sort": "Rejeté"}
+{"t": "2026-12-15T19:54:21", "prev": "2026-12-15T19:53:48", "k": "sort", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000008", "num": "AC8", "sort": "Rejeté"}
