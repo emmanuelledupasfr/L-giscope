@@ -296,3 +296,4 @@
 {"t": "2026-12-15T19:45:29", "prev": "2026-12-15T19:44:51", "k": "video", "at": "2026-12-15T19:44:06", "l": "Mme Marie Lebec", "ty": "Intervention"}
 {"t": "2026-12-15T19:46:02", "prev": "2026-12-15T19:45:29", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000025"}
 {"t": "2026-12-15T19:47:17", "prev": "2026-12-15T19:46:46", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000014"}
+{"t": "2026-12-15T19:47:55", "prev": "2026-12-15T19:47:22", "k": "ligne", "type": "INSCRITDG", "who": "Mme Sandrine NOSBÉ", "grp": "La France insoumise - Nouveau Front Populaire", "min": "5", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
