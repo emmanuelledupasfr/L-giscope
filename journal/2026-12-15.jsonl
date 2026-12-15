@@ -214,3 +214,4 @@
 {"t": "2026-12-15T18:22:30", "prev": "2026-12-15T18:21:54", "k": "video", "at": "2026-12-15T18:14:22", "l": "Mme la présidente de séance", "ty": "Mme la présidente de séance"}
 {"t": "2026-12-15T18:22:30", "prev": "2026-12-15T18:21:54", "k": "video", "at": "2026-12-15T18:18:16", "l": "Mme Annaïg Le Meur, rapporteure cion aff. éco.", "ty": "Intervention"}
 {"t": "2026-12-15T18:23:03", "prev": "2026-12-15T18:22:30", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Annaïg LE MEUR, rap. cion aff. éco", "grp": "", "min": "10", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-15T18:24:18", "prev": "2026-12-15T18:23:47", "k": "ligne", "type": "INTERVCOMMISS", "who": "M. Stéphane TRAVERT, pdt cion aff. éco", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
