@@ -545,3 +545,4 @@
 {"t": "2026-12-15T23:26:10", "prev": "2026-12-15T23:25:37", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000121"}
 {"t": "2026-12-15T23:26:15", "prev": "2026-12-15T23:25:37", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000120", "num": "120", "sort": "Rejeté"}
 {"t": "2026-12-15T23:26:15", "prev": "2026-12-15T23:25:37", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000272", "num": "272", "sort": "Rejeté"}
+{"t": "2026-12-15T23:26:50", "prev": "2026-12-15T23:26:17", "k": "ligne", "type": "ADT", "who": "Adt n° 121 de Mme BENTORKI (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000121", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
