@@ -353,3 +353,4 @@
 {"t": "2026-12-15T20:19:55", "prev": "2026-12-15T20:19:23", "k": "sort", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000039", "num": "AC39", "sort": "Adopté"}
 {"t": "2026-12-15T21:26:35", "prev": "2026-12-15T21:06:32", "k": "seance", "etat": "open", "src": "video"}
 {"t": "2026-12-15T21:29:02", "prev": "2026-12-15T21:28:31", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3234P0D1", "am": "AMANR5L17PO59051B3234P0D1N000001"}
+{"t": "2026-12-15T21:30:20", "prev": "2026-12-15T21:29:49", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - MARDI 15 DÉCEMBRE 21 H 30"}
