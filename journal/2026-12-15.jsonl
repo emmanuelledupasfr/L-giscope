@@ -289,3 +289,4 @@
 {"t": "2026-12-15T19:43:30", "prev": "2026-12-15T19:42:57", "k": "sort", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000015", "num": "AC15", "sort": "Rejeté"}
 {"t": "2026-12-15T19:44:08", "prev": "2026-12-15T19:43:35", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000014"}
 {"t": "2026-12-15T19:44:08", "prev": "2026-12-15T19:43:35", "k": "sort", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000002", "num": "AC2", "sort": "Rejeté"}
+{"t": "2026-12-15T19:44:45", "prev": "2026-12-15T19:44:13", "k": "ligne", "type": "INSCRITDG", "who": "Mme Marie LEBEC", "grp": "Ensemble pour la République", "min": "5", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
