@@ -323,3 +323,7 @@
 {"t": "2026-12-15T20:01:18", "prev": "2026-12-15T20:00:43", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000213", "num": "213", "sort": "Rejeté"}
 {"t": "2026-12-15T20:01:18", "prev": "2026-12-15T20:00:43", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000148", "num": "148", "sort": "Rejeté"}
 {"t": "2026-12-15T20:01:18", "prev": "2026-12-15T20:00:43", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000172", "num": "172", "sort": "Rejeté"}
+{"t": "2026-12-15T20:01:52", "prev": "2026-12-15T20:01:20", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 21 HEURES 30", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO - MARDI 15 DÉCEMBRE 21 H 30", "bib": ""}
+{"t": "2026-12-15T20:01:52", "prev": "2026-12-15T20:01:20", "k": "etape-close", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT"}
+{"t": "2026-12-15T20:01:52", "prev": "2026-12-15T20:01:20", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000149"}
+{"t": "2026-12-15T20:01:58", "prev": "2026-12-15T20:01:20", "k": "video", "at": "2026-12-15T19:52:34", "l": "Adts 213 à 172", "ty": "Adt"}
