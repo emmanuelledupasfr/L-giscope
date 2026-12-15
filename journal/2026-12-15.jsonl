@@ -174,3 +174,5 @@
 {"t": "2026-12-15T17:55:53", "prev": "2026-12-15T17:55:15", "k": "video", "at": "2026-12-15T17:52:42", "l": "Mme Océane Godard", "ty": "Intervention"}
 {"t": "2026-12-15T17:58:13", "prev": "2026-12-15T17:57:42", "k": "ligne", "type": "INSCRITDG", "who": "M. Thibault BAZIN", "grp": "Droite Républicaine", "min": "5", "am": "", "phase": "DG", "lib": "RENFORCEMENT DE L'ATTRACTIVITÉ DE L'ÉPARGNE SALARIALE (CMP)", "bib": "3599"}
 {"t": "2026-12-15T17:59:33", "prev": "2026-12-15T17:58:57", "k": "video", "at": "2026-12-15T17:57:55", "l": "M. Thibault Bazin", "ty": "Intervention"}
+{"t": "2026-12-15T18:03:14", "prev": "2026-12-15T18:02:44", "k": "ligne", "type": "ADT", "who": "Adt n° 1 de Mme Sylvie BONNET", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3599P0D1N000001", "phase": "DA", "lib": "RENFORCEMENT DE L'ATTRACTIVITÉ DE L'ÉPARGNE SALARIALE (CMP)", "bib": "3599"}
+{"t": "2026-12-15T18:03:14", "prev": "2026-12-15T18:02:44", "k": "etape-close", "phase": "DG", "lib": "RENFORCEMENT DE L'ATTRACTIVITÉ DE L'ÉPARGNE SALARIALE"}
