@@ -233,3 +233,4 @@
 {"t": "2026-12-15T18:31:23", "prev": "2026-12-15T18:30:50", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3517P0D1", "am": "AMANR5L17PO419604B3517P0D1N000013"}
 {"t": "2026-12-15T18:35:49", "prev": "2026-12-15T18:35:12", "k": "video", "at": "2026-12-15T18:29:59", "l": "Motion de rejet préalable", "ty": "Motion de rejet préalable"}
 {"t": "2026-12-15T18:35:49", "prev": "2026-12-15T18:35:12", "k": "video", "at": "2026-12-15T18:30:14", "l": "Mme Shéhérazade Bentorki", "ty": "Intervention"}
+{"t": "2026-12-15T18:40:00", "prev": "2026-12-15T18:39:29", "k": "ligne", "type": "EXPLVOTEDG", "who": "M. Iñaki ECHANIZ", "grp": "Socialistes et apparentés", "min": "2", "am": "", "phase": "DG", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
