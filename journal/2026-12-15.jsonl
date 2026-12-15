@@ -9,3 +9,5 @@
 {"t": "2026-12-15T14:47:09", "prev": "2026-12-15T14:46:30", "k": "seance", "etat": "open", "src": "video"}
 {"t": "2026-12-15T15:03:18", "prev": "2026-12-15T15:02:23", "k": "video", "at": "2026-12-15T15:00:42", "l": "QUESTIONS AU GOUVERNEMENT", "ty": "QUESTIONS AU GOUVERNEMENT"}
 {"t": "2026-12-15T15:03:18", "prev": "2026-12-15T15:02:23", "k": "video", "at": "2026-12-15T15:00:45", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
+{"t": "2026-12-15T15:06:05", "prev": "2026-12-15T15:05:33", "k": "ligne", "type": "INSCRITQAG", "who": "M. Sylvain CARRIÈRE", "grp": "La France insoumise - Nouveau Front Populaire", "min": "", "am": "", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT", "bib": ""}
+{"t": "2026-12-15T15:06:05", "prev": "2026-12-15T15:05:33", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - MARDI 15 DÉCEMBRE 15 H 00"}
