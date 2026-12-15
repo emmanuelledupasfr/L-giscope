@@ -103,3 +103,4 @@
 {"t": "2026-12-15T16:33:19", "prev": "2026-12-15T16:32:48", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Sylvie BONNET, rap. CMP", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "RENFORCEMENT DE L'ATTRACTIVITÉ DE L'ÉPARGNE SALARIALE (CMP)", "bib": ""}
 {"t": "2026-12-15T16:39:26", "prev": "2026-12-15T16:38:55", "k": "ligne", "type": "INTERVCOMMISS", "who": "Mme Sylvie BONNET, rap. CMP", "grp": "", "min": "5", "am": "", "phase": "DG", "lib": "RENFORCEMENT DE L'ATTRACTIVITÉ DE L'ÉPARGNE SALARIALE (CMP)", "bib": "3599"}
 {"t": "2026-12-15T16:39:26", "prev": "2026-12-15T16:38:55", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3599P0D1", "am": "AMANR5L17PO838901BTC3599P0D1N000001"}
+{"t": "2026-12-15T16:40:29", "prev": "2026-12-15T16:39:56", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "RENFORCEMENT DE L'ATTRACTIVITÉ DE L'ÉPARGNE SALARIALE (CMP)", "bib": "3599"}
