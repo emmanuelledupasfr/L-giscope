@@ -512,3 +512,6 @@
 {"t": "2026-12-15T22:56:03", "prev": "2026-12-15T22:55:32", "k": "ligne", "type": "ADT", "who": "Adt n° 145 de Mme IBLED", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000145", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-15T22:56:09", "prev": "2026-12-15T22:55:32", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000162", "num": "162", "sort": "Non soutenu"}
 {"t": "2026-12-15T22:56:09", "prev": "2026-12-15T22:55:32", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000292", "num": "292", "sort": "Non soutenu"}
+{"t": "2026-12-15T23:06:34", "prev": "2026-12-15T23:05:58", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000170", "num": "170", "sort": "Rejeté"}
+{"t": "2026-12-15T23:06:34", "prev": "2026-12-15T23:05:58", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000176", "num": "176", "sort": "Rejeté"}
+{"t": "2026-12-15T23:06:34", "prev": "2026-12-15T23:05:58", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000223", "num": "223", "sort": "Rejeté"}
