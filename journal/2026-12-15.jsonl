@@ -57,3 +57,5 @@
 {"t": "2026-12-15T15:53:49", "prev": "2026-12-15T15:53:10", "k": "video", "at": "2026-12-15T15:50:20", "l": "M. Thibault Bazin", "ty": "Question"}
 {"t": "2026-12-15T15:54:29", "prev": "2026-12-15T15:53:49", "k": "video", "at": "2026-12-15T15:52:24", "l": "M. Sébastien Martin, ministre", "ty": "Réponse"}
 {"t": "2026-12-15T15:55:02", "prev": "2026-12-15T15:54:29", "k": "ligne", "type": "INSCRITQAG", "who": "M. Emmanuel MAUREL", "grp": "Gauche Démocrate et Républicaine", "min": "", "am": "", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT", "bib": ""}
+{"t": "2026-12-15T15:56:26", "prev": "2026-12-15T15:55:55", "k": "appel", "org": "PO419604", "ex": "EXANR5L17PO419604B3514P0D1", "am": "AMANR5L17PO419604B3514P0D1N000001"}
+{"t": "2026-12-15T15:56:32", "prev": "2026-12-15T15:55:55", "k": "video", "at": "2026-12-15T15:54:31", "l": "M. Thibault Bazin", "ty": "Réponse"}
