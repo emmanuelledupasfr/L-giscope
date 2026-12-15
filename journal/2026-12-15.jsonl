@@ -533,3 +533,5 @@
 {"t": "2026-12-15T23:16:17", "prev": "2026-12-15T23:15:44", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000251"}
 {"t": "2026-12-15T23:16:22", "prev": "2026-12-15T23:15:44", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000191", "num": "191", "sort": "Rejeté"}
 {"t": "2026-12-15T23:16:56", "prev": "2026-12-15T23:16:23", "k": "ligne", "type": "INSCRIT", "who": "Mme Pascale GOT", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-15T23:20:56", "prev": "2026-12-15T23:20:18", "k": "video", "at": "2026-12-15T23:16:10", "l": "Article 2 bis A", "ty": "Article"}
+{"t": "2026-12-15T23:20:56", "prev": "2026-12-15T23:20:18", "k": "video", "at": "2026-12-15T23:16:13", "l": "Mme Pascale Got", "ty": "Intervention"}
