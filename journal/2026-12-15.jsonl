@@ -327,3 +327,4 @@
 {"t": "2026-12-15T20:01:52", "prev": "2026-12-15T20:01:20", "k": "etape-close", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT"}
 {"t": "2026-12-15T20:01:52", "prev": "2026-12-15T20:01:20", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000149"}
 {"t": "2026-12-15T20:01:58", "prev": "2026-12-15T20:01:20", "k": "video", "at": "2026-12-15T19:52:34", "l": "Adts 213 à 172", "ty": "Adt"}
+{"t": "2026-12-15T20:03:14", "prev": "2026-12-15T20:02:35", "k": "seance", "etat": "closed", "src": "video"}
