@@ -794,3 +794,4 @@
 {"t": "2026-12-16T18:33:38", "prev": "2026-12-16T18:33:00", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000212", "num": "212", "sort": "Rejeté"}
 {"t": "2026-12-16T18:33:38", "prev": "2026-12-16T18:33:00", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000273", "num": "273", "sort": "Adopté"}
 {"t": "2026-12-16T18:34:14", "prev": "2026-12-16T18:33:40", "k": "ligne", "type": "SSADT", "who": "S/Adt n° 302 de M. CORDIER", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000302", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T18:35:11", "prev": "2026-12-16T18:34:20", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000300"}
