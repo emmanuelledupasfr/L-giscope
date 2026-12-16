@@ -332,3 +332,6 @@
 {"t": "2026-12-16T14:57:21", "prev": "2026-12-16T14:56:42", "k": "video", "at": "2026-12-16T14:54:22", "l": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR MME CHATELAIN, MME PANOT, M. PEU ET 115 DÉPUTÉS", "ty": "Texte"}
 {"t": "2026-12-16T14:57:21", "prev": "2026-12-16T14:56:42", "k": "video", "at": "2026-12-16T14:54:28", "l": "M. le président de séance", "ty": "M. le président de séance"}
 {"t": "2026-12-16T14:57:21", "prev": "2026-12-16T14:56:42", "k": "video", "at": "2026-12-16T14:55:15", "l": "Suspension", "ty": "Suspension"}
+{"t": "2026-12-16T14:57:54", "prev": "2026-12-16T14:57:21", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000024"}
+{"t": "2026-12-16T14:57:57", "prev": "2026-12-16T14:57:21", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000004", "num": "CL4", "sort": "Rejeté"}
+{"t": "2026-12-16T14:57:57", "prev": "2026-12-16T14:57:21", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000027", "num": "CL27", "sort": "Adopté"}
