@@ -805,3 +805,5 @@
 {"t": "2026-12-16T18:44:32", "prev": "2026-12-16T18:43:55", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000303", "num": "303", "sort": "Rejeté"}
 {"t": "2026-12-16T18:44:32", "prev": "2026-12-16T18:43:55", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000302", "num": "302", "sort": "Rejeté"}
 {"t": "2026-12-16T18:45:08", "prev": "2026-12-16T18:44:36", "k": "ligne", "type": "ADT", "who": "Adt n° 107 de M. FALCON", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000107", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T18:45:48", "prev": "2026-12-16T18:45:15", "k": "ligne", "type": "EXPLVOTE", "who": "Mme Emeline REY-RINCHET", "grp": "App. Droite Républicaine", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": ""}
+{"t": "2026-12-16T18:45:53", "prev": "2026-12-16T18:45:15", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000107", "num": "107", "sort": "Rejeté"}
