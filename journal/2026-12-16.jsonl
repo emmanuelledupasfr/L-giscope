@@ -385,3 +385,5 @@
 {"t": "2026-12-16T15:38:48", "prev": "2026-12-16T15:38:14", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000013", "num": "CL13", "sort": "Rejeté"}
 {"t": "2026-12-16T15:39:25", "prev": "2026-12-16T15:38:52", "k": "ligne", "type": "INSCRIT", "who": "Mme Valérie LÉTARD", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T15:41:23", "prev": "2026-12-16T15:40:53", "k": "ligne", "type": "ADT", "who": "Adt n° 258 de Mme LAERNOES (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000258", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T15:42:11", "prev": "2026-12-16T15:41:31", "k": "video", "at": "2026-12-16T15:38:44", "l": "Mme Valérie Létard", "ty": "Intervention"}
+{"t": "2026-12-16T15:42:11", "prev": "2026-12-16T15:41:31", "k": "video", "at": "2026-12-16T15:40:45", "l": "Adts 180 à 75", "ty": "Adt"}
