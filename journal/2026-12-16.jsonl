@@ -295,3 +295,7 @@
 {"t": "2026-12-16T12:49:27", "prev": "2026-12-16T12:48:56", "k": "ligne", "type": "INSCRITDG", "who": "M. Arthur DELAPORTE", "grp": "Socialistes et apparentés", "min": "10", "am": "", "phase": "DG", "lib": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; nlle lect. seconde partie et ensemble du PLF pour 2027) (discussion commune)", "bib": ""}
 {"t": "2026-12-16T12:50:43", "prev": "2026-12-16T12:50:08", "k": "video", "at": "2026-12-16T12:48:49", "l": "M. Arthur Delaporte", "ty": "Intervention"}
 {"t": "2026-12-16T12:53:40", "prev": "2026-12-16T12:53:07", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000006", "num": "CL6", "sort": "Rejeté"}
+{"t": "2026-12-16T12:54:14", "prev": "2026-12-16T12:53:42", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000005"}
+{"t": "2026-12-16T12:54:16", "prev": "2026-12-16T12:53:42", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000007", "num": "CL7", "sort": "Rejeté"}
+{"t": "2026-12-16T12:54:16", "prev": "2026-12-16T12:53:42", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000009", "num": "CL9", "sort": "Rejeté"}
+{"t": "2026-12-16T12:54:16", "prev": "2026-12-16T12:53:42", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000016", "num": "CL16", "sort": "Rejeté"}
