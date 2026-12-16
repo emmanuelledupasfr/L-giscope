@@ -125,3 +125,5 @@
 {"t": "2026-12-16T10:44:20", "prev": "2026-12-16T10:43:43", "k": "sort", "ex": "EXANR5L17PO420120B3516P0D1", "am": "AMANR5L17PO420120B3516P0D1N000026", "num": "AS26", "sort": "Rejeté"}
 {"t": "2026-12-16T10:44:57", "prev": "2026-12-16T10:44:22", "k": "sort", "ex": "EXANR5L17PO420120B3516P0D1", "am": "AMANR5L17PO420120B3516P0D1N000008", "num": "AS8", "sort": "Rejeté"}
 {"t": "2026-12-16T10:45:15", "prev": "2026-12-16T10:44:22", "k": "video", "at": "2026-12-16T10:43:10", "l": "M. Charles de Courson", "ty": "Intervention"}
+{"t": "2026-12-16T10:45:47", "prev": "2026-12-16T10:45:15", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3516P0D1", "am": "AMANR5L17PO420120B3516P0D1N000013"}
+{"t": "2026-12-16T10:45:49", "prev": "2026-12-16T10:45:15", "k": "sort", "ex": "EXANR5L17PO420120B3516P0D1", "am": "AMANR5L17PO420120B3516P0D1N000012", "num": "AS12", "sort": "Rejeté"}
