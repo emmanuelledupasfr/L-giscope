@@ -65,3 +65,6 @@
 {"t": "2026-12-16T10:06:47", "prev": "2026-12-16T10:06:13", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000014", "num": "CL14", "sort": "Rejeté"}
 {"t": "2026-12-16T10:10:23", "prev": "2026-12-16T10:09:50", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000045", "num": "CL45", "sort": "Rejeté"}
 {"t": "2026-12-16T10:10:57", "prev": "2026-12-16T10:10:25", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000017"}
+{"t": "2026-12-16T10:12:44", "prev": "2026-12-16T10:12:14", "k": "ligne", "type": "INSCRITDG", "who": "M. Benjamin LUCAS-LUNDY", "grp": "Écologiste et Social", "min": "10", "am": "", "phase": "DG", "lib": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; nlle lect. 3ème partie et ensemble du PLFSS pour 2027) (discussion commune)", "bib": ""}
+{"t": "2026-12-16T10:12:44", "prev": "2026-12-16T10:12:14", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000005"}
+{"t": "2026-12-16T10:12:47", "prev": "2026-12-16T10:12:14", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000017", "num": "CL17", "sort": "Rejeté"}
