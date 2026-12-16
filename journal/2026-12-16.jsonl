@@ -49,3 +49,8 @@
 {"t": "2026-12-16T09:51:20", "prev": "2026-12-16T09:50:49", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000013"}
 {"t": "2026-12-16T09:53:08", "prev": "2026-12-16T09:52:38", "k": "ligne", "type": "INSCRITDG", "who": "M. Pierre-Yves CADALEN", "grp": "La France insoumise - Nouveau Front Populaire", "min": "10", "am": "", "phase": "DG", "lib": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; nlle lect. 3ème partie et ensemble du PLFSS pour 2027) (discussion commune)", "bib": ""}
 {"t": "2026-12-16T09:55:02", "prev": "2026-12-16T09:54:31", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3516P0D1", "am": "AMANR5L17PO420120B3516P0D1N000001"}
+{"t": "2026-12-16T09:57:25", "prev": "2026-12-16T09:56:54", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000004"}
+{"t": "2026-12-16T09:57:28", "prev": "2026-12-16T09:56:54", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000003", "num": "CL3", "sort": "Rejeté"}
+{"t": "2026-12-16T09:57:28", "prev": "2026-12-16T09:56:54", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000011", "num": "CL11", "sort": "Rejeté"}
+{"t": "2026-12-16T09:57:28", "prev": "2026-12-16T09:56:54", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000013", "num": "CL13", "sort": "Rejeté"}
+{"t": "2026-12-16T09:57:28", "prev": "2026-12-16T09:56:54", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000027", "num": "CL27", "sort": "Rejeté"}
