@@ -407,3 +407,4 @@
 {"t": "2026-12-16T15:58:28", "prev": "2026-12-16T15:57:48", "k": "video", "at": "2026-12-16T15:52:32", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-16T15:58:28", "prev": "2026-12-16T15:57:48", "k": "video", "at": "2026-12-16T15:56:20", "l": "Adts 280 à 75", "ty": "Adt"}
 {"t": "2026-12-16T15:59:00", "prev": "2026-12-16T15:58:28", "k": "ligne", "type": "ADT", "who": "Adt n° 295 (rect.) de Mme LE MEUR (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000295", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T15:59:40", "prev": "2026-12-16T15:59:07", "k": "ligne", "type": "ADT", "who": "Adt n° 280 (rect.) de M. MICHOUX (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000280", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
