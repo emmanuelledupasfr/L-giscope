@@ -146,3 +146,12 @@
 {"t": "2026-12-16T10:54:14", "prev": "2026-12-16T10:53:41", "k": "appel", "org": "PO420120", "ex": "EXANR5L17PO420120B3516P0D1", "am": "AMANR5L17PO420120B3516P0D1N000020"}
 {"t": "2026-12-16T10:54:16", "prev": "2026-12-16T10:53:41", "k": "sort", "ex": "EXANR5L17PO420120B3516P0D1", "am": "AMANR5L17PO420120B3516P0D1N000017", "num": "AS17", "sort": "Rejeté"}
 {"t": "2026-12-16T10:54:52", "prev": "2026-12-16T10:54:18", "k": "sort", "ex": "EXANR5L17PO420120B3516P0D1", "am": "AMANR5L17PO420120B3516P0D1N000020", "num": "AS20", "sort": "Tombé"}
+{"t": "2026-12-16T10:56:08", "prev": "2026-12-16T10:55:35", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000044"}
+{"t": "2026-12-16T10:56:10", "prev": "2026-12-16T10:55:35", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000006", "num": "CL6", "sort": "Rejeté"}
+{"t": "2026-12-16T10:56:10", "prev": "2026-12-16T10:55:35", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000012", "num": "CL12", "sort": "Rejeté"}
+{"t": "2026-12-16T10:56:10", "prev": "2026-12-16T10:55:35", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000016", "num": "CL16", "sort": "Rejeté"}
+{"t": "2026-12-16T10:56:10", "prev": "2026-12-16T10:55:35", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000028", "num": "CL28", "sort": "Rejeté"}
+{"t": "2026-12-16T10:56:10", "prev": "2026-12-16T10:55:35", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000042", "num": "CL42", "sort": "Rejeté"}
+{"t": "2026-12-16T10:56:12", "prev": "2026-12-16T10:55:35", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-16T10:53:34"}
+{"t": "2026-12-16T10:56:12", "prev": "2026-12-16T10:55:35", "k": "video", "at": "2026-12-16T10:52:19", "l": "M. Sébastien Lecornu, Premier ministre", "ty": "Intervention"}
+{"t": "2026-12-16T10:56:12", "prev": "2026-12-16T10:55:35", "k": "video", "at": "2026-12-16T10:53:34", "l": "Suspension", "ty": "Suspension"}
