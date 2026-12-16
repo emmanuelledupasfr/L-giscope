@@ -578,3 +578,5 @@
 {"t": "2026-12-16T17:01:02", "prev": "2026-12-16T17:00:24", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000075", "num": "75", "sort": "Rejeté"}
 {"t": "2026-12-16T17:01:36", "prev": "2026-12-16T17:01:04", "k": "ligne", "type": "ADT", "who": "Adt n° 233 (rect.) de Mme NOSBÉ (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000233", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T17:02:17", "prev": "2026-12-16T17:01:44", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B2163P0D1", "am": "AMANR5L17PO59051B2163P0D1N000057"}
+{"t": "2026-12-16T17:03:51", "prev": "2026-12-16T17:03:13", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-16T17:01:12"}
+{"t": "2026-12-16T17:03:51", "prev": "2026-12-16T17:03:13", "k": "video", "at": "2026-12-16T17:01:12", "l": "Suspension", "ty": "Suspension"}
