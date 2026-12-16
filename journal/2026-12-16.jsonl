@@ -371,3 +371,13 @@
 {"t": "2026-12-16T15:34:16", "prev": "2026-12-16T15:33:39", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000014", "num": "CL14", "sort": "Rejeté"}
 {"t": "2026-12-16T15:34:51", "prev": "2026-12-16T15:34:18", "k": "ligne", "type": "INSCRIT", "who": "Mme Sandrine NOSBÉ", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T15:36:47", "prev": "2026-12-16T15:36:17", "k": "ligne", "type": "INSCRIT", "who": "M. Iñaki ECHANIZ", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T15:37:28", "prev": "2026-12-16T15:36:54", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000013"}
+{"t": "2026-12-16T15:37:31", "prev": "2026-12-16T15:36:54", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000015", "num": "CL15", "sort": "Rejeté"}
+{"t": "2026-12-16T15:37:34", "prev": "2026-12-16T15:36:54", "k": "video", "at": "2026-12-16T15:30:14", "l": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture) (suite)", "ty": "Texte"}
+{"t": "2026-12-16T15:37:34", "prev": "2026-12-16T15:36:54", "k": "video", "at": "2026-12-16T15:30:15", "l": "M. le président de séance", "ty": "M. le président de séance"}
+{"t": "2026-12-16T15:37:34", "prev": "2026-12-16T15:36:54", "k": "video", "at": "2026-12-16T15:30:21", "l": "Discussion des articles", "ty": "Discussion des amendements"}
+{"t": "2026-12-16T15:37:34", "prev": "2026-12-16T15:36:54", "k": "video", "at": "2026-12-16T15:30:26", "l": "Article 6 (examen prioritaire)", "ty": "Article"}
+{"t": "2026-12-16T15:37:34", "prev": "2026-12-16T15:36:54", "k": "video", "at": "2026-12-16T15:30:37", "l": "M. Boris Tavernier", "ty": "Intervention"}
+{"t": "2026-12-16T15:37:34", "prev": "2026-12-16T15:36:54", "k": "video", "at": "2026-12-16T15:32:37", "l": "M. Bastien Marchive", "ty": "Intervention"}
+{"t": "2026-12-16T15:37:34", "prev": "2026-12-16T15:36:54", "k": "video", "at": "2026-12-16T15:34:42", "l": "Mme Sandrine Nosbé", "ty": "Intervention"}
+{"t": "2026-12-16T15:37:34", "prev": "2026-12-16T15:36:54", "k": "video", "at": "2026-12-16T15:36:24", "l": "M. Iñaki Echaniz", "ty": "Intervention"}
