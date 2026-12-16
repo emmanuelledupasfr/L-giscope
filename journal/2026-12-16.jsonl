@@ -364,3 +364,4 @@
 {"t": "2026-12-16T15:31:19", "prev": "2026-12-16T15:30:48", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - MERCREDI 16 DÉCEMBRE 15H"}
 {"t": "2026-12-16T15:32:03", "prev": "2026-12-16T15:31:30", "k": "ligne", "type": "INSCRIT", "who": "M. Boris TAVERNIER", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T15:32:03", "prev": "2026-12-16T15:31:30", "k": "etape-close", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)"}
+{"t": "2026-12-16T15:32:50", "prev": "2026-12-16T15:32:17", "k": "ligne", "type": "INSCRIT", "who": "M. Bastien MARCHIVE", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
