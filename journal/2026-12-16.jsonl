@@ -322,3 +322,7 @@
 {"t": "2026-12-16T14:35:03", "prev": "2026-12-16T13:36:24", "k": "video", "at": "2026-12-16T14:31:11", "l": "M. le président de séance", "ty": "M. le président de séance"}
 {"t": "2026-12-16T14:35:03", "prev": "2026-12-16T13:36:24", "k": "video", "at": "2026-12-16T14:31:46", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-16T14:49:50", "prev": "2026-12-16T14:49:18", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000008"}
+{"t": "2026-12-16T14:52:26", "prev": "2026-12-16T14:51:54", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000021"}
+{"t": "2026-12-16T14:52:29", "prev": "2026-12-16T14:51:54", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000005", "num": "CL5", "sort": "Rejeté"}
+{"t": "2026-12-16T14:52:29", "prev": "2026-12-16T14:51:54", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000008", "num": "CL8", "sort": "Rejeté"}
+{"t": "2026-12-16T14:52:29", "prev": "2026-12-16T14:51:54", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000025", "num": "CL25", "sort": "Retiré"}
