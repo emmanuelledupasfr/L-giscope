@@ -730,3 +730,6 @@
 {"t": "2026-12-16T17:51:03", "prev": "2026-12-16T17:50:30", "k": "ligne", "type": "ADT", "who": "Adt n° 262 de Mme LAERNOES (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000262", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T17:51:04", "prev": "2026-12-16T17:50:30", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000262"}
 {"t": "2026-12-16T17:55:32", "prev": "2026-12-16T17:55:01", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000279"}
+{"t": "2026-12-16T17:56:11", "prev": "2026-12-16T17:55:38", "k": "ligne", "type": "ADT", "who": "Adt n° 279 de M. PIQUEMAL (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000279", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T17:56:16", "prev": "2026-12-16T17:55:38", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000124", "num": "124", "sort": "Rejeté"}
+{"t": "2026-12-16T17:56:16", "prev": "2026-12-16T17:55:38", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000262", "num": "262", "sort": "Rejeté"}
