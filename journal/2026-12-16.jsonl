@@ -553,3 +553,9 @@
 {"t": "2026-12-16T16:54:27", "prev": "2026-12-16T16:53:51", "k": "sort", "ex": "EXANR5L17PO59051B2163P0D1", "am": "AMANR5L17PO59051B2163P0D1N000016", "num": "CL16", "sort": "Adopté"}
 {"t": "2026-12-16T16:54:28", "prev": "2026-12-16T16:53:51", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000069", "num": "69", "sort": "Rejeté"}
 {"t": "2026-12-16T16:54:28", "prev": "2026-12-16T16:53:51", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000070", "num": "70", "sort": "Rejeté"}
+{"t": "2026-12-16T16:55:03", "prev": "2026-12-16T16:54:30", "k": "ligne", "type": "ADT", "who": "Adt n° 267 de Mme LAERNOES", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000267", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T16:55:03", "prev": "2026-12-16T16:54:30", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000267"}
+{"t": "2026-12-16T16:55:08", "prev": "2026-12-16T16:54:30", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000071", "num": "71", "sort": "Rejeté"}
+{"t": "2026-12-16T16:55:08", "prev": "2026-12-16T16:54:30", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000072", "num": "72", "sort": "Rejeté"}
+{"t": "2026-12-16T16:55:08", "prev": "2026-12-16T16:54:30", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000073", "num": "73", "sort": "Rejeté"}
+{"t": "2026-12-16T16:55:08", "prev": "2026-12-16T16:54:30", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000074", "num": "74", "sort": "Rejeté"}
