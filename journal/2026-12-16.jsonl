@@ -545,3 +545,4 @@
 {"t": "2026-12-16T16:52:10", "prev": "2026-12-16T16:51:38", "k": "ligne", "type": "ADT", "who": "Adt n° 74 de M. FALCON", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000074", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T16:52:11", "prev": "2026-12-16T16:51:38", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000074"}
 {"t": "2026-12-16T16:52:15", "prev": "2026-12-16T16:51:38", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000065", "num": "65", "sort": "Rejeté"}
+{"t": "2026-12-16T16:53:00", "prev": "2026-12-16T16:52:23", "k": "sort", "ex": "EXANR5L17PO59051B2163P0D1", "am": "AMANR5L17PO59051B2163P0D1N000029", "num": "CL29", "sort": "Adopté"}
