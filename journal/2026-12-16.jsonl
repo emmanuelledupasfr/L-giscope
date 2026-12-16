@@ -345,3 +345,4 @@
 {"t": "2026-12-16T15:19:00", "prev": "2026-12-16T15:18:29", "k": "etape-close", "phase": "DG", "lib": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 60 DÉPUTÉS"}
 {"t": "2026-12-16T15:19:00", "prev": "2026-12-16T15:18:29", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000180"}
 {"t": "2026-12-16T15:20:25", "prev": "2026-12-16T15:19:48", "k": "seance", "etat": "closed", "src": "video", "at": "2026-12-16T14:55:15"}
+{"t": "2026-12-16T15:20:59", "prev": "2026-12-16T15:20:25", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000010"}
