@@ -69,3 +69,4 @@
 {"t": "2026-12-16T10:12:44", "prev": "2026-12-16T10:12:14", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000005"}
 {"t": "2026-12-16T10:12:47", "prev": "2026-12-16T10:12:14", "k": "sort", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000017", "num": "CL17", "sort": "Rejeté"}
 {"t": "2026-12-16T10:15:08", "prev": "2026-12-16T10:14:37", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B3515P0D1", "am": "AMANR5L17PO59051B3515P0D1N000015"}
+{"t": "2026-12-16T10:16:26", "prev": "2026-12-16T10:15:50", "k": "video", "at": "2026-12-16T10:12:26", "l": "M. Benjamin Lucas-Lundy", "ty": "Intervention"}
