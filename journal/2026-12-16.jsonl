@@ -365,3 +365,5 @@
 {"t": "2026-12-16T15:32:03", "prev": "2026-12-16T15:31:30", "k": "ligne", "type": "INSCRIT", "who": "M. Boris TAVERNIER", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T15:32:03", "prev": "2026-12-16T15:31:30", "k": "etape-close", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)"}
 {"t": "2026-12-16T15:32:50", "prev": "2026-12-16T15:32:17", "k": "ligne", "type": "INSCRIT", "who": "M. Bastien MARCHIVE", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T15:33:33", "prev": "2026-12-16T15:33:00", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000014"}
+{"t": "2026-12-16T15:33:37", "prev": "2026-12-16T15:33:00", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000011", "num": "CL11", "sort": "Rejeté"}
