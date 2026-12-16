@@ -696,3 +696,8 @@
 {"t": "2026-12-16T17:37:06", "prev": "2026-12-16T17:36:28", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000228", "num": "228", "sort": "Rejeté"}
 {"t": "2026-12-16T17:38:21", "prev": "2026-12-16T17:37:50", "k": "ligne", "type": "ADT", "who": "Adt n° 29 de M. FALCON", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000029", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T17:38:21", "prev": "2026-12-16T17:37:50", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000029"}
+{"t": "2026-12-16T17:39:03", "prev": "2026-12-16T17:38:29", "k": "ligne", "type": "ADT", "who": "Adt n° 236 de M. PIQUEMAL (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000236", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T17:39:04", "prev": "2026-12-16T17:38:29", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000108"}
+{"t": "2026-12-16T17:39:08", "prev": "2026-12-16T17:38:29", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000026", "num": "26", "sort": "Rejeté"}
+{"t": "2026-12-16T17:39:08", "prev": "2026-12-16T17:38:29", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000028", "num": "28", "sort": "Rejeté"}
+{"t": "2026-12-16T17:39:08", "prev": "2026-12-16T17:38:29", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000029", "num": "29", "sort": "Rejeté"}
