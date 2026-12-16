@@ -807,3 +807,6 @@
 {"t": "2026-12-16T18:45:08", "prev": "2026-12-16T18:44:36", "k": "ligne", "type": "ADT", "who": "Adt n° 107 de M. FALCON", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000107", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T18:45:48", "prev": "2026-12-16T18:45:15", "k": "ligne", "type": "EXPLVOTE", "who": "Mme Emeline REY-RINCHET", "grp": "App. Droite Républicaine", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": ""}
 {"t": "2026-12-16T18:45:53", "prev": "2026-12-16T18:45:15", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000107", "num": "107", "sort": "Rejeté"}
+{"t": "2026-12-16T18:48:34", "prev": "2026-12-16T18:47:55", "k": "video", "at": "2026-12-16T18:15:54", "l": "Article 8 à Article 10 Bis", "ty": "Article"}
+{"t": "2026-12-16T18:48:34", "prev": "2026-12-16T18:47:55", "k": "video", "at": "2026-12-16T18:45:23", "l": "Explications de vote", "ty": "Explications de vote"}
+{"t": "2026-12-16T18:48:34", "prev": "2026-12-16T18:47:55", "k": "video", "at": "2026-12-16T18:45:27", "l": "Mme Emeline Rey-Rinchet", "ty": "Intervention"}
