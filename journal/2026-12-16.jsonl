@@ -474,3 +474,8 @@
 {"t": "2026-12-16T16:36:31", "prev": "2026-12-16T16:35:58", "k": "ligne", "type": "ADT", "who": "Adt n° 110 de M. ECHANIZ (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000110", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
 {"t": "2026-12-16T16:36:31", "prev": "2026-12-16T16:35:58", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000110"}
 {"t": "2026-12-16T16:36:35", "prev": "2026-12-16T16:35:58", "k": "sort", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000266", "num": "266", "sort": "Rejeté"}
+{"t": "2026-12-16T16:37:11", "prev": "2026-12-16T16:36:38", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B2163P0D1", "am": "AMANR5L17PO59051B2163P0D1N000039"}
+{"t": "2026-12-16T16:37:15", "prev": "2026-12-16T16:36:38", "k": "sort", "ex": "EXANR5L17PO59051B2163P0D1", "am": "AMANR5L17PO59051B2163P0D1N000002", "num": "CL2", "sort": "Rejeté"}
+{"t": "2026-12-16T16:37:15", "prev": "2026-12-16T16:36:38", "k": "sort", "ex": "EXANR5L17PO59051B2163P0D1", "am": "AMANR5L17PO59051B2163P0D1N000009", "num": "CL9", "sort": "Rejeté"}
+{"t": "2026-12-16T16:37:15", "prev": "2026-12-16T16:36:38", "k": "sort", "ex": "EXANR5L17PO59051B2163P0D1", "am": "AMANR5L17PO59051B2163P0D1N000024", "num": "CL24", "sort": "Rejeté"}
+{"t": "2026-12-16T16:37:15", "prev": "2026-12-16T16:36:38", "k": "sort", "ex": "EXANR5L17PO59051B2163P0D1", "am": "AMANR5L17PO59051B2163P0D1N000051", "num": "CL51", "sort": "Rejeté"}
