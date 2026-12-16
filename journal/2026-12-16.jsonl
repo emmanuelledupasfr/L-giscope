@@ -37,3 +37,9 @@
 {"t": "2026-12-16T09:41:34", "prev": "2026-12-16T09:41:00", "k": "sort", "ex": "EXANR5L17PO59048B3192P0D1", "am": "AMANR5L17PO59048B3192P0D1N000018", "num": "CF18", "sort": "Adopté"}
 {"t": "2026-12-16T09:41:34", "prev": "2026-12-16T09:41:00", "k": "sort", "ex": "EXANR5L17PO59048B3192P0D1", "am": "AMANR5L17PO59048B3192P0D1N000007", "num": "CF7", "sort": "Non soutenu"}
 {"t": "2026-12-16T09:41:34", "prev": "2026-12-16T09:41:00", "k": "sort", "ex": "EXANR5L17PO59048B3192P0D1", "am": "AMANR5L17PO59048B3192P0D1N000008", "num": "CF8", "sort": "Non soutenu"}
+{"t": "2026-12-16T09:42:10", "prev": "2026-12-16T09:41:37", "k": "appel", "org": "PO59048", "ex": "EXANR5L17PO59048B3192P0D1", "am": "AMANR5L17PO59048B3192P0D1N000020"}
+{"t": "2026-12-16T09:42:12", "prev": "2026-12-16T09:41:37", "k": "sort", "ex": "EXANR5L17PO59048B3192P0D1", "am": "AMANR5L17PO59048B3192P0D1N000019", "num": "CF19", "sort": "Adopté"}
+{"t": "2026-12-16T09:42:12", "prev": "2026-12-16T09:41:37", "k": "sort", "ex": "EXANR5L17PO59048B3192P0D1", "am": "AMANR5L17PO59048B3192P0D1N000009", "num": "CF9", "sort": "Non soutenu"}
+{"t": "2026-12-16T09:42:12", "prev": "2026-12-16T09:41:37", "k": "sort", "ex": "EXANR5L17PO59048B3192P0D1", "am": "AMANR5L17PO59048B3192P0D1N000011", "num": "CF11", "sort": "Non soutenu"}
+{"t": "2026-12-16T09:42:12", "prev": "2026-12-16T09:41:37", "k": "sort", "ex": "EXANR5L17PO59048B3192P0D1", "am": "AMANR5L17PO59048B3192P0D1N000012", "num": "CF12", "sort": "Non soutenu"}
+{"t": "2026-12-16T09:42:12", "prev": "2026-12-16T09:41:37", "k": "sort", "ex": "EXANR5L17PO59048B3192P0D1", "am": "AMANR5L17PO59048B3192P0D1N000020", "num": "CF20", "sort": "Adopté"}
