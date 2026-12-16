@@ -283,3 +283,5 @@
 {"t": "2026-12-16T12:36:15", "prev": "2026-12-16T12:35:41", "k": "sort", "ex": "EXANR5L17PO420120B3518P0D1", "am": "AMANR5L17PO420120B3518P0D1N000027", "num": "AS27", "sort": "Rejeté"}
 {"t": "2026-12-16T12:36:15", "prev": "2026-12-16T12:35:41", "k": "sort", "ex": "EXANR5L17PO420120B3518P0D1", "am": "AMANR5L17PO420120B3518P0D1N000029", "num": "AS29", "sort": "Non soutenu"}
 {"t": "2026-12-16T12:37:27", "prev": "2026-12-16T12:36:55", "k": "sort", "ex": "EXANR5L17PO420120B3518P0D1", "am": "AMANR5L17PO420120B3518P0D1N000007", "num": "AS7", "sort": "Rejeté"}
+{"t": "2026-12-16T12:39:19", "prev": "2026-12-16T12:38:47", "k": "ligne", "type": "INSCRITDG", "who": "M. Arnaud BONNET", "grp": "Écologiste et Social", "min": "10", "am": "", "phase": "DG", "lib": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; nlle lect. seconde partie et ensemble du PLF pour 2027) (discussion commune)", "bib": ""}
+{"t": "2026-12-16T12:39:19", "prev": "2026-12-16T12:38:47", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000006"}
