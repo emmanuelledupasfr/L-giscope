@@ -837,7 +837,4 @@
 {"t": "2026-12-16T19:34:54", "prev": "2026-12-16T19:34:16", "k": "video", "at": "2026-12-16T19:26:48", "l": "Vote", "ty": "Vote"}
 {"t": "2026-12-16T19:34:54", "prev": "2026-12-16T19:34:16", "k": "video", "at": "2026-12-16T19:27:18", "l": "M. le président de séance", "ty": "M. le président de séance"}
 {"t": "2026-12-16T19:34:54", "prev": "2026-12-16T19:34:16", "k": "video", "at": "2026-12-16T19:27:26", "l": "Suspension", "ty": "Suspension"}
-{"t": "2026-12-16T20:09:39", "prev": "2026-12-16T20:09:08", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ SOCIALE POUR 2027 (lecture définitive)", "bib": ""}
-{"t": "2026-12-16T20:11:08", "prev": "2026-12-16T20:10:36", "k": "ligne", "type": "INTERVGVT", "who": "GOUVERNEMENT", "grp": "", "min": "", "am": "", "phase": "DG", "lib": "PROJET DE LOI DE FINANCES POUR 2027 (lecture définitive)", "bib": ""}
-{"t": "2026-12-16T20:11:08", "prev": "2026-12-16T20:10:36", "k": "etape-close", "phase": "DG", "lib": "PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ SOCIALE POUR 2027"}
-{"t": "2026-12-16T20:13:12", "prev": "2026-12-16T20:12:34", "k": "seance", "etat": "closed", "src": "video", "at": "2026-12-16T19:27:26"}
+{"t": "2026-12-16T20:20:49", "prev": "2026-12-16T19:34:54", "k": "seance", "etat": "closed", "src": "video"}
