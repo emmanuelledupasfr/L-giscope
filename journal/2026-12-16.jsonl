@@ -341,3 +341,6 @@
 {"t": "2026-12-16T15:13:04", "prev": "2026-12-16T15:12:29", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000023", "num": "CL23", "sort": "Rejeté"}
 {"t": "2026-12-16T15:13:04", "prev": "2026-12-16T15:12:29", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000026", "num": "CL26", "sort": "Rejeté"}
 {"t": "2026-12-16T15:16:27", "prev": "2026-12-16T15:15:39", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000031"}
+{"t": "2026-12-16T15:19:00", "prev": "2026-12-16T15:18:29", "k": "ligne", "type": "NEXTSEANCEL3", "who": "À 15 HEURES 30", "grp": "", "min": "", "am": "", "phase": "IS", "lib": "PROVIDÉO - MERCREDI 16 DÉCEMBRE 15H", "bib": ""}
+{"t": "2026-12-16T15:19:00", "prev": "2026-12-16T15:18:29", "k": "etape-close", "phase": "DG", "lib": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 60 DÉPUTÉS"}
+{"t": "2026-12-16T15:19:00", "prev": "2026-12-16T15:18:29", "k": "appel", "org": "PO838901", "ex": "EXANR5L17PO838901BTC3604P0D1", "am": "AMANR5L17PO838901BTC3604P0D1N000180"}
