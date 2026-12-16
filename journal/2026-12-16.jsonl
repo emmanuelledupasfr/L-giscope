@@ -384,3 +384,4 @@
 {"t": "2026-12-16T15:38:45", "prev": "2026-12-16T15:38:14", "k": "appel", "org": "PO59051", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000012"}
 {"t": "2026-12-16T15:38:48", "prev": "2026-12-16T15:38:14", "k": "sort", "ex": "EXANR5L17PO59051B0880P0D1", "am": "AMANR5L17PO59051B0880P0D1N000013", "num": "CL13", "sort": "Rejeté"}
 {"t": "2026-12-16T15:39:25", "prev": "2026-12-16T15:38:52", "k": "ligne", "type": "INSCRIT", "who": "Mme Valérie LÉTARD", "grp": "", "min": "", "am": "", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
+{"t": "2026-12-16T15:41:23", "prev": "2026-12-16T15:40:53", "k": "ligne", "type": "ADT", "who": "Adt n° 258 de Mme LAERNOES (scrutin public)", "grp": "", "min": "", "am": "AMANR5L17PO838901BTC3604P0D1N000258", "phase": "DA", "lib": "RELANCE ET DÉCENTRALISATION DU LOGEMENT (nouvelle lecture)", "bib": "3604"}
