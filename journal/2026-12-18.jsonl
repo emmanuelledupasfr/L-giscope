@@ -1,3 +1,7 @@
 {"t": "2026-12-18T15:47:21", "prev": "2026-12-18T15:46:46", "k": "seance", "etat": "open", "src": "video"}
 {"t": "2026-12-18T16:01:46", "prev": "2026-12-18T16:01:15", "k": "etape-close", "phase": "IS", "lib": "PROVIDÉO - VENDREDI 18 DÉCEMBRE 16H"}
 {"t": "2026-12-18T16:02:25", "prev": "2026-12-18T16:01:50", "k": "ligne", "type": "INSCRITDG", "who": "M. Hadrien CLOUET", "grp": "La France insoumise - Nouveau Front Populaire", "min": "10", "am": "", "phase": "DG", "lib": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; lect. déf. PLFSS pour 2027) (discussion commune)", "bib": ""}
+{"t": "2026-12-18T16:03:05", "prev": "2026-12-18T16:02:29", "k": "video", "at": "2026-12-18T16:01:00", "l": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; nouvelle lecture définitive du PLFSS pour 2027) (discussion commune)", "ty": "Texte"}
+{"t": "2026-12-18T16:03:05", "prev": "2026-12-18T16:02:29", "k": "video", "at": "2026-12-18T16:01:00", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
+{"t": "2026-12-18T16:03:05", "prev": "2026-12-18T16:02:29", "k": "video", "at": "2026-12-18T16:01:37", "l": "Discussion générale", "ty": "Discussion générale"}
+{"t": "2026-12-18T16:03:05", "prev": "2026-12-18T16:02:29", "k": "video", "at": "2026-12-18T16:01:37", "l": "M. Hadrien Clouet", "ty": "Intervention"}
