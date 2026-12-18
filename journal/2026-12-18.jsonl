@@ -73,3 +73,6 @@
 {"t": "2026-12-18T20:49:18", "prev": "2026-12-18T20:48:38", "k": "seance", "etat": "suspended", "src": "video", "at": "2026-12-18T20:46:40"}
 {"t": "2026-12-18T20:49:18", "prev": "2026-12-18T20:48:38", "k": "video", "at": "2026-12-18T20:46:40", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-18T21:03:35", "prev": "2026-12-18T21:02:53", "k": "etape-close", "phase": "DG", "lib": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR MME PANOT, MME CHATELAIN, M. PEU ET 113 DÉPUTÉS PLF POUR 2027"}
+{"t": "2026-12-18T21:06:37", "prev": "2026-12-18T21:05:59", "k": "video", "at": "2026-12-18T21:02:08", "l": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR MME PANOT, MME CHATELAIN, M. PEU ET 113 DÉPUTÉS PLF POUR 2027", "ty": "Texte"}
+{"t": "2026-12-18T21:06:37", "prev": "2026-12-18T21:05:59", "k": "video", "at": "2026-12-18T21:02:08", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
+{"t": "2026-12-18T21:06:37", "prev": "2026-12-18T21:05:59", "k": "video", "at": "2026-12-18T21:02:43", "l": "Suspension", "ty": "Suspension"}
