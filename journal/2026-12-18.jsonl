@@ -82,3 +82,8 @@
 {"t": "2026-12-18T21:21:33", "prev": "2026-12-18T21:20:55", "k": "video", "at": "2026-12-18T21:19:06", "l": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 60 DÉPUTÉS PLF POUR 2027", "ty": "Texte"}
 {"t": "2026-12-18T21:21:33", "prev": "2026-12-18T21:20:55", "k": "video", "at": "2026-12-18T21:19:06", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
 {"t": "2026-12-18T21:22:12", "prev": "2026-12-18T21:21:33", "k": "seance", "etat": "closed", "src": "video"}
+{"t": "2026-12-18T22:54:58", "prev": "2026-12-18T22:54:28", "k": "etape-close", "phase": "QAG", "lib": "QUESTIONS AU GOUVERNEMENT"}
+{"t": "2026-12-18T22:54:58", "prev": "2026-12-18T22:54:28", "k": "etape-close", "phase": "DG", "lib": "DÉBAT SUR LE THÈME : \"LE COÛT DE L'IMMIGRATION EN FRANCE\""}
+{"t": "2026-12-18T22:54:58", "prev": "2026-12-18T22:54:28", "k": "etape-close", "phase": "QAUM", "lib": "DÉBAT SUR LE THÈME : \"LE COÛT DE L'IMMIGRATION EN FRANCE\""}
+{"t": "2026-12-18T22:54:58", "prev": "2026-12-18T22:54:28", "k": "etape-close", "phase": "DG", "lib": "DÉBAT SUR LE THÈME : \"POUR UN EMPRUNT CITOYEN NATIONAL AFIN DE DESSERRER L'ÉTAU DE LA DETTE\""}
+{"t": "2026-12-18T22:54:58", "prev": "2026-12-18T22:54:28", "k": "etape-close", "phase": "QAUM", "lib": "DÉBAT SUR LE THÈME : \"POUR UN EMPRUNT CITOYEN NATIONAL AFIN DE DESSERRER L'ÉTAU DE LA DETTE\""}
