@@ -33,3 +33,8 @@
 {"t": "2026-12-18T18:09:40", "prev": "2026-12-18T18:09:05", "k": "video", "at": "2026-12-18T18:04:03", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
 {"t": "2026-12-18T18:09:40", "prev": "2026-12-18T18:09:05", "k": "video", "at": "2026-12-18T18:04:29", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-18T18:18:29", "prev": "2026-12-18T18:17:57", "k": "ligne", "type": "INSCRITDG", "who": "M. Éric COQUEREL", "grp": "La France insoumise - Nouveau Front Populaire", "min": "10", "am": "", "phase": "DG", "lib": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ; lect. déf. PLF pour 2027) (discussion commune)", "bib": ""}
+{"t": "2026-12-18T18:20:20", "prev": "2026-12-18T18:19:44", "k": "seance", "etat": "open", "src": "video"}
+{"t": "2026-12-18T18:20:20", "prev": "2026-12-18T18:19:44", "k": "video", "at": "2026-12-18T18:16:56", "l": "DEUX MOTIONS DE CENSURE (art. 49, al. 3, de la Constitution ;  lecture définitive du PLF pour 2027) (discussion commune)", "ty": "Texte"}
+{"t": "2026-12-18T18:20:20", "prev": "2026-12-18T18:19:44", "k": "video", "at": "2026-12-18T18:16:56", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
+{"t": "2026-12-18T18:20:20", "prev": "2026-12-18T18:19:44", "k": "video", "at": "2026-12-18T18:17:29", "l": "Discussion générale", "ty": "Discussion générale"}
+{"t": "2026-12-18T18:20:20", "prev": "2026-12-18T18:19:44", "k": "video", "at": "2026-12-18T18:17:30", "l": "M. Éric Coquerel", "ty": "Intervention"}
