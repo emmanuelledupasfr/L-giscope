@@ -67,3 +67,6 @@
 {"t": "2026-12-18T20:30:07", "prev": "2026-12-18T20:29:28", "k": "video", "at": "2026-12-18T20:27:42", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
 {"t": "2026-12-18T20:30:07", "prev": "2026-12-18T20:29:28", "k": "video", "at": "2026-12-18T20:28:01", "l": "Suspension", "ty": "Suspension"}
 {"t": "2026-12-18T20:47:51", "prev": "2026-12-18T20:47:15", "k": "etape-close", "phase": "DG", "lib": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 60 DÉPUTÉS PLFSS POUR 2027"}
+{"t": "2026-12-18T20:48:38", "prev": "2026-12-18T20:47:59", "k": "seance", "etat": "open", "src": "video"}
+{"t": "2026-12-18T20:48:38", "prev": "2026-12-18T20:47:59", "k": "video", "at": "2026-12-18T20:45:51", "l": "VOTE SUR LA MOTION DE CENSURE DÉPOSÉE PAR M. VALLAUD ET 60 DÉPUTÉS PLFSS POUR 2027", "ty": "Texte"}
+{"t": "2026-12-18T20:48:38", "prev": "2026-12-18T20:47:59", "k": "video", "at": "2026-12-18T20:45:54", "l": "Mme la Présidente de l’Assemblée nationale", "ty": "Mme la Présidente de l’Assemblée nationale"}
